@@ -1,4 +1,29 @@
 title: Abhishek Kumar, Software Developer
+description: Personal website and technical software engineering blog of Abhishek Kumar — Indie Software Developer, AI/ML Engineer, Quantum Computing Software Engineer, and Systems Builder.
+lang: en_US
+url: "https://mr-kumar-abhishek.github.io"
+repository: Mr-Kumar-Abhishek/Mr-Kumar-Abhishek.github.io
+logo: /img/apple-touch-icon.png
+
+author:
+  name: Abhishek Kumar
+  email: mr.kumar.abhishek@outlook.in
+  url: https://mr-kumar-abhishek.github.io
+  job_title: Software Developer, AI/ML & Quantum Computing Software Engineer
+  twitter: Mr_Kumar_
+
+twitter:
+  username: Mr_Kumar_
+  card: summary_large_image
+
+social:
+  name: Abhishek Kumar
+  links:
+    - https://github.com/Mr-Kumar-Abhishek
+    - https://x.com/mr_kumar_
+    - https://www.linkedin.com/in/mr-kumar-abhishek/
+    - https://www.youtube.com/channel/UCwgo_qfoD9j4SfphPLJ0rkQ
+
 markdown: kramdown
 kramdown:
   math_engine: mathjax
@@ -7,8 +32,6 @@ kramdown:
   syntax_highlighter_opts:
     disable: true
 permalink: /blog/:year/:month/:day/:title
-url: "https://mr-kumar-abhishek.github.io"
-repository: Mr-Kumar-Abhishek/Mr-Kumar-Abhishek.github.io
 
 paginate_path: "/blog/page:num/"
 paginate: 5

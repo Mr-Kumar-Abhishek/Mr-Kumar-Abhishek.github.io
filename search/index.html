@@ -31,12 +31,20 @@ keywords: abhishek kumar blog , abhishek's blog, kumar blog, software blogs, sof
                 
             <!-- Configuration -->
                 <script>
+                    var searchInputEl = document.getElementById('search-input');
                     SimpleJekyllSearch({
-                        searchInput: document.getElementById('search-input'),
+                        searchInput: searchInputEl,
                         resultsContainer: document.getElementById('results-container'),
                         json: '{{site.url}}{{site.baseurl}}/search.json',
                         searchResultTemplate: '<li class="list-group-item list-group-item-action flex-column align-items-start"><a class="d-flex w-100 justify-content-between" href="{url}"><h5 class="mb-1">{title}</h5></a><br><small><p>{discription}</p></small><br><span class="post-meta"><small>{date}</small></span></li>'
-                    })
+                    });
+                    (function () {
+                        var q = new URLSearchParams(window.location.search).get('q');
+                        if (q && searchInputEl) {
+                            searchInputEl.value = q;
+                            setTimeout(function () { searchInputEl.dispatchEvent(new Event('keyup')); }, 250);
+                        }
+                    })();
                 </script>
             </div>
     </section>
