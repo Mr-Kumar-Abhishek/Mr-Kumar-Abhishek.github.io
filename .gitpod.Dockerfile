@@ -2,7 +2,7 @@ FROM gitpod/workspace-full
                     
 USER gitpod 
 
-RUN bash -lc "gem install jekyll bundler jekyll-mentions jemoji jekyll-redirect-from jekyll-sitemap jekyll-feed jekyll-coffeescript jekyll-gist jekyll-github-metadata jekyll-paginate jekyll-relative-links jekyll-optional-front-matter jekyll-readme-index jekyll-titles-from-headings jekyll-feed jekyll-redirect-from jekyll-sitemap jekyll-avatar jekyll-mentions jekyll-include-cache jekyll-coffeescript jekyll-seo-tag"
+RUN bash -lc "gem install jekyll bundler ostruct faraday-retry jekyll-mentions jemoji jekyll-redirect-from jekyll-sitemap jekyll-feed jekyll-github-metadata jekyll-paginate jekyll-relative-links jekyll-optional-front-matter jekyll-readme-index jekyll-titles-from-headings jekyll-avatar jekyll-include-cache jekyll-seo-tag jekyll-spaceship"
 
 # Install custom tools, runtime, etc. using apt-get
 # For example, the command below would install "bastet" - a command line tetris clone:
