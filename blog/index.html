@@ -18,7 +18,7 @@ keywords: abhishek kumar blog , abhishek's blog, kumar blog, software blogs, sof
 
 	<p> Below you would find a list of my blog posts sorted by date. Have any questions to a topic posted here? Maybe some doubts or just need a bit more help? Feel free to comment if it is related to the topic of the blog post. Critics are welcome!</p>
 
-	<p>Otherwise, if you know something which is wrong send me a <a href="https://github.com/Mr-Kumar-Abhishek/Mr-Kumar-Abhishek.github.io" title="Mr-Kumar-Abhishek.github.io">pull request here.</a>
+	<p>Otherwise, if you know something which is wrong send me a <a href="https://github.com/Mr-Kumar-Abhishek/Mr-Kumar-Abhishek.github.io" title="Mr-Kumar-Abhishek.github.io">pull request here.</a></p>
 
 	<section>
 		<h3> How to comment in this blog? </h3>
@@ -37,7 +37,7 @@ keywords: abhishek kumar blog , abhishek's blog, kumar blog, software blogs, sof
 	  <nav>
 		  <ul class="pagination justify-content-center">
 			  {% if paginator.previous_page %}
-				<li class="page-item"><a  class="page-link" href="{{ paginator.previous_page_path }}" class="previous">
+				<li class="page-item"><a class="page-link previous" href="{{ paginator.previous_page_path }}">
 				  Previous
 				</a></li>
 			  {% else %}
@@ -50,13 +50,13 @@ keywords: abhishek kumar blog , abhishek's blog, kumar blog, software blogs, sof
 			  </li>
 			  {% if paginator.next_page %}
 			   <li class="page-item">
-				<a  class="page-link" href="{{ paginator.next_page_path }}" class="next">Next</a>
+				<a class="page-link next" href="{{ paginator.next_page_path }}">Next</a>
 			  </li>
 			  {% else %}
 			  <li class="page-item">
 				<span class="next page-link">Next</span>
-			  {% endif %}
 			  </li>
+			  {% endif %}
 		  </ul>
 	  </nav>
 </main>

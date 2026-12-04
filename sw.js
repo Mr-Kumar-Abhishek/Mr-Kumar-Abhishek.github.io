@@ -1,4 +1,4 @@
-importScripts('https://storage.googleapis.com/workbox-cdn/releases/6.4.1/workbox-sw.js');
+importScripts('https://storage.googleapis.com/workbox-cdn/releases/7.3.0/workbox-sw.js');
 if (workbox) {
     console.log("Yay! Workbox is loaded !");
     workbox.precaching.precacheAndRoute([]);
@@ -21,8 +21,8 @@ if (workbox) {
   while making sure they are updated in the background for the next use.
   */
     workbox.routing.registerRoute(
-    // cache js, css, scc files
-        /.*\.(?:css|js|scss|)/,
+    // cache js and css files
+        /.*\.(?:css|js)$/,
         // use cache but update in the background ASAP
         new workbox.strategies.StaleWhileRevalidate({
             // use a custom cache name
