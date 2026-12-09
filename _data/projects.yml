@@ -1,276 +1,645 @@
 featured:
-  - name: Alestia
-    subtitle: Memory-Safe Rust & WebAssembly Port of Celestia v1.7.0
-    date: "2026-12-09"
-    stack:
-      - Rust (Edition 2024)
-      - WebAssembly
-      - wgpu / WGSL
-      - Lua (piccolo)
-    summary: >-
-      A clean, modular, Test-Driven Development (TDD) Rust re-engineering of the Celestia v1.7.0
-      real-time 3D astronomical visualization and space simulation engine across a 14-crate Cargo
-      workspace with Tier-1 #![forbid(unsafe_code)] crates, double-precision astrodynamics
-      (VSOP87, TASS17, JPL DE, 128-bit R128), wgpu/WGSL shaders, sandboxed .cel/.celx scripting,
-      CLI asset compilers, and live WebAssembly browser bindings.
-    highlights:
-      - "14-crate acyclic Cargo workspace with #![forbid(unsafe_code)] across Tier-1 domain crates"
-      - "17 WGSL shaders (PBR planets, atmospheres, rings, irradiance PSF stars, DSOs, warp mesh)"
-      - "87.09% workspace line coverage verified via cargo llvm-cov across Linux, Windows, macOS & wasm32"
-      - "Full Basic/Intermediate COCOMO-81 & COCOMO II.2000 report (42.984 KSLOC, 117.97 PM / 92.33 PM)"
-    metrics: "42.984 KSLOC · 87.09% CI Coverage · 117.97 PM (C81-I) / 92.33 PM (COCOMO II)"
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/Alestia"
-    live_url: "https://mr-kumar-abhishek.github.io/Alestia/"
-    cocomo_url: "https://mr-kumar-abhishek.github.io/Alestia/cocomo.html"
-    extra_label: "Markdown COCOMO"
-    extra_url: "https://github.com/Mr-Kumar-Abhishek/Alestia/blob/master/docs/developer/07-COCOMO-REPORT.md"
-
-  - name: alpine-tui-desktop (os-desktop)
-    subtitle: Native C11 ncursesw/panelw Full-OS Terminal Desktop Environment
-    date: "2026-12-08"
-    stack:
-      - C11
-      - libncursesw / libpanelw
-      - POSIX PTY
-      - Alpine Linux
-    summary: >-
-      A native C11 full-OS terminal desktop environment for Alpine Linux compiled directly against
-      ncurses-dev (Full RELRO, Stack Canary, NX, PIE). Features 8 integrated workspaces, a floating
-      libpanelw [ Choose App ] launcher, full mouse & keyboard navigation, and an embedded POSIX
-      PTY terminal emulator — documented via os-desktop(1), desktop-tui(1), and os-desktop.conf(5).
-    highlights:
-      - "8 workspaces: Overview, two-pane File Manager (CRUD + ClamAV/rootkit scan), SecTools, ManPages, Services, Packages, System, and PTY Terminal"
-      - "Embedded POSIX PTY terminal with ANSI color rendering, 600-line scrollback (Ctrl+]), and File Manager shell-here handoff"
-      - "Interactive man-db browser with section filters (All, Custom/Local, 1, 5, 7, 8) and live rendered preview"
-      - "Full keyboard/mouse navigation with fast 25ms Escape handling and floating [ Choose App ] Open-With modal"
-    metrics: "4,067 Code/Build SLOC (4,609 Total) · 14.44 PM (C81 Semi-Detached) / 13.75 PM (COCOMO II)"
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop"
-    live_url: "https://mr-kumar-abhishek.github.io/alpine-tui-desktop/"
-    cocomo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop/blob/main/COCOMO_REPORT.md"
-    extra_label: "os-desktop(1) Manpage"
-    extra_url: "https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop/blob/main/man/os-desktop.1"
-
-  - name: alpine-os-ss-ranked
-    subtitle: Hardened Alpine Linux 3.24.4 (aarch64) Cybersecurity & Engineering OS
-    date: "2026-12-08"
-    stack:
-      - Alpine Linux 3.24.4
-      - OpenRC
-      - Shell / Python / Roff
-      - UEFI aarch64 ISO
-    summary: >-
-      A complete sanitized, reproducible copy of a heavily customized Alpine Linux 3.24.4
-      (aarch64/musl) cybersecurity and polyglot engineering workstation — published both as a
-      reproducible Git + Git LFS repository and as a 3.32 GiB bootable UEFI ARM64 live ISO
-      (v2.0-iso) with 995 APK packages, defense-in-depth hardening, and 95+ custom man pages.
-    highlights:
-      - "Hardened baseline: umask 027, disabled core dumps, blacklisted kernel modules, AIDE SHA-256/512 FIM, Lynis, Trivy, ClamAV, rkhunter & chkrootkit"
-      - "Always-on file-watch-scanner OpenRC daemon (inotifywait) + offline loopback Gitea forge (127.0.0.1:3000)"
-      - "4-layer Kali/Parrot CLI security toolkit (/opt/sectools) with automated 90-sectools-upgrade APK commit hook"
-      - "3.32 GiB bootable UEFI ARM64 ISO (v2.0-iso) + 95+ custom offline man pages (sectools(7), file-watch-scanner(8), gitea(8))"
-    metrics: "3,554 Unique Code/Config SLOC (10,175 w/ Manpages) · 12.41 PM (C81) · 3.32 GiB ISO v2.0"
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked"
-    live_url: "https://mr-kumar-abhishek.github.io/alpine-os-ss-ranked/"
-    cocomo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/blob/main/COCOMO_REPORT.md"
-    extra_label: "Release v2.0-iso"
-    extra_url: "https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/releases/tag/v2.0-iso"
-
+- name: Alestia
+  subtitle: Memory-Safe Rust & WebAssembly Port of Celestia v1.7.0
+  date: '2026-12-09'
+  stack:
+  - Rust (Edition 2024)
+  - WebAssembly
+  - wgpu / WGSL
+  - Lua (piccolo)
+  summary: 'A clean, modular, Test-Driven Development (TDD) Rust re-engineering of the Celestia v1.7.0 real-time
+    3D astronomical visualization and space simulation engine across a 14-crate Cargo workspace with Tier-1 #![forbid(unsafe_code)]
+    crates, double-precision astrodynamics (VSOP87, TASS17, JPL DE, 128-bit R128), wgpu/WGSL shaders, sandboxed
+    .cel/.celx scripting, CLI asset compilers, and live WebAssembly browser bindings.'
+  highlights:
+  - '14-crate acyclic Cargo workspace with #![forbid(unsafe_code)] across Tier-1 domain crates'
+  - 17 WGSL shaders (PBR planets, atmospheres, rings, irradiance PSF stars, DSOs, warp mesh)
+  - 87.09% workspace line coverage verified via cargo llvm-cov across Linux, Windows, macOS & wasm32
+  - Full Basic/Intermediate COCOMO-81 & COCOMO II.2000 report (42.984 KSLOC, 117.97 PM / 92.33 PM)
+  metrics: 42.984 KSLOC · 87.09% CI Coverage · 117.97 PM (C81-I) / 92.33 PM (COCOMO II)
+  repo_url: https://github.com/Mr-Kumar-Abhishek/Alestia
+  live_url: https://mr-kumar-abhishek.github.io/Alestia/
+  cocomo_url: https://mr-kumar-abhishek.github.io/Alestia/cocomo.html
+  extra_label: Markdown COCOMO
+  extra_url: https://github.com/Mr-Kumar-Abhishek/Alestia/blob/master/docs/developer/07-COCOMO-REPORT.md
+- name: alpine-tui-desktop (os-desktop)
+  subtitle: Native C11 ncursesw/panelw Full-OS Terminal Desktop Environment
+  date: '2026-12-08'
+  stack:
+  - C11
+  - libncursesw / libpanelw
+  - POSIX PTY
+  - Alpine Linux
+  summary: A native C11 full-OS terminal desktop environment for Alpine Linux compiled directly against ncurses-dev
+    (Full RELRO, Stack Canary, NX, PIE). Features 8 integrated workspaces, a floating libpanelw [ Choose App ] launcher,
+    full mouse & keyboard navigation, and an embedded POSIX PTY terminal emulator — documented via os-desktop(1),
+    desktop-tui(1), and os-desktop.conf(5).
+  highlights:
+  - '8 workspaces: Overview, two-pane File Manager (CRUD + ClamAV/rootkit scan), SecTools, ManPages, Services, Packages,
+    System, and PTY Terminal'
+  - Embedded POSIX PTY terminal with ANSI color rendering, 600-line scrollback (Ctrl+]), and File Manager shell-here
+    handoff
+  - Interactive man-db browser with section filters (All, Custom/Local, 1, 5, 7, 8) and live rendered preview
+  - Full keyboard/mouse navigation with fast 25ms Escape handling and floating [ Choose App ] Open-With modal
+  metrics: 4,067 Code/Build SLOC (4,609 Total) · 14.44 PM (C81 Semi-Detached) / 13.75 PM (COCOMO II)
+  repo_url: https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop
+  live_url: https://mr-kumar-abhishek.github.io/alpine-tui-desktop/
+  cocomo_url: https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop/blob/main/COCOMO_REPORT.md
+  extra_label: os-desktop(1) Manpage
+  extra_url: https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop/blob/main/man/os-desktop.1
+- name: alpine-os-ss-ranked
+  subtitle: Hardened Alpine Linux 3.24.4 (aarch64) Cybersecurity & Engineering OS
+  date: '2026-12-08'
+  stack:
+  - Alpine Linux 3.24.4
+  - OpenRC
+  - Shell / Python / Roff
+  - UEFI aarch64 ISO
+  summary: A complete sanitized, reproducible copy of a heavily customized Alpine Linux 3.24.4 (aarch64/musl) cybersecurity
+    and polyglot engineering workstation — published both as a reproducible Git + Git LFS repository and as a 3.32
+    GiB bootable UEFI ARM64 live ISO (v2.0-iso) with 995 APK packages, defense-in-depth hardening, and 95+ custom
+    man pages.
+  highlights:
+  - 'Hardened baseline: umask 027, disabled core dumps, blacklisted kernel modules, AIDE SHA-256/512 FIM, Lynis,
+    Trivy, ClamAV, rkhunter & chkrootkit'
+  - Always-on file-watch-scanner OpenRC daemon (inotifywait) + offline loopback Gitea forge (127.0.0.1:3000)
+  - 4-layer Kali/Parrot CLI security toolkit (/opt/sectools) with automated 90-sectools-upgrade APK commit hook
+  - 3.32 GiB bootable UEFI ARM64 ISO (v2.0-iso) + 95+ custom offline man pages (sectools(7), file-watch-scanner(8),
+    gitea(8))
+  metrics: 3,554 Unique Code/Config SLOC (10,175 w/ Manpages) · 12.41 PM (C81) · 3.32 GiB ISO v2.0
+  repo_url: https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked
+  live_url: https://mr-kumar-abhishek.github.io/alpine-os-ss-ranked/
+  cocomo_url: https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/blob/main/COCOMO_REPORT.md
+  extra_label: Release v2.0-iso
+  extra_url: https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/releases/tag/v2.0-iso
 original:
-  - name: mpc-rs
-    language: Rust
-    date: "2026-11-22"
-    summary: "A Rust port of the Micro Parser Combinators (MPC) library."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/mpc-rs"
-
-  - name: speedcoding
-    language: Rust
-    date: "2026-11-22"
-    summary: "Rust implementation of the 1953 IBM 701 Speedcoding System (SpeedCo I)."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/speedcoding"
-    live_url: "https://mr-kumar-abhishek.github.io/speedcoding/"
-    release_label: "Release v0.1.0"
-    release_url: "https://github.com/Mr-Kumar-Abhishek/speedcoding/releases/tag/v0.1.0"
-
-  - name: Relativistic-Particle-Accelerator-Simulator
-    language: Rust
-    date: "2026-11-19"
-    summary: "High-accuracy double-precision relativistic particle accelerator simulator in Rust with WebAssembly and GitHub Pages builder."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/Relativistic-Particle-Accelerator-Simulator"
-    live_url: "https://mr-kumar-abhishek.github.io/Relativistic-Particle-Accelerator-Simulator/"
-
-  - name: mhq-reports
-    language: JavaScript
-    date: "2026-11-18"
-    summary: "Offline-First Mental Health Quotient (MHQ) Report Generation PWA with IEEE SRS & SDLC."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/mhq-reports"
-    live_url: "https://mr-kumar-abhishek.github.io/mhq-reports/"
-
-  - name: long-lat-clock
-    language: JavaScript
-    date: "2026-11-17"
-    summary: "Offline-capable Longitude & Latitude Based Astronomical Clock PWA."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/long-lat-clock"
-    live_url: "https://mr-kumar-abhishek.github.io/long-lat-clock/"
-
-  - name: federated-rocket
-    language: Rust
-    date: "2026-08-10"
-    summary: "A federated rocket simulation and optimization workspace built in Rust."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/federated-rocket"
-
-  - name: personal-portfolio-fcc
-    language: CSS
-    date: "2026-08-03"
-    summary: "Personal developer portfolio web application deployed on Netlify."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/personal-portfolio-fcc"
-    live_url: "https://abhishek-kumar-portfolio.netlify.app/"
-
-  - name: context-board
-    language: PHP
-    date: "2026-06-07"
-    summary: "A simple text board for federated discussions."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/context-board"
-
-  - name: Mr-Kumar-Abhishek.github.io
-    language: HTML / Jekyll
-    date: "2026-12-09"
-    summary: "Personal website, projects showcase, and technical software engineering blog powered by Jekyll & Bootstrap."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/Mr-Kumar-Abhishek.github.io"
-    live_url: "https://mr-kumar-abhishek.github.io/"
-
-  - name: Mr-Kumar-Abhishek
-    language: Markdown
-    date: "2020-10-11"
-    summary: "GitHub profile README and introduction."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/Mr-Kumar-Abhishek"
-
+- name: Mr-Kumar-Abhishek.github.io
+  language: HTML / Jekyll
+  date: '2026-12-09'
+  summary: Personal website and blog.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/Mr-Kumar-Abhishek.github.io
+  live_url: https://mr-kumar-abhishek.github.io/
+- name: mpc-rs
+  language: Rust
+  date: '2026-11-22'
+  summary: A test port of MPC
+  repo_url: https://github.com/Mr-Kumar-Abhishek/mpc-rs
+- name: speedcoding
+  language: Rust
+  date: '2026-11-22'
+  summary: Rust implementation of the 1953 IBM 701 Speedcoding System (SpeedCo I)
+  repo_url: https://github.com/Mr-Kumar-Abhishek/speedcoding
+  live_url: https://mr-kumar-abhishek.github.io/speedcoding/
+  release_label: Release v0.1.0
+  release_url: https://github.com/Mr-Kumar-Abhishek/speedcoding/releases/tag/v0.1.0
+- name: Relativistic-Particle-Accelerator-Simulator
+  language: Rust
+  date: '2026-11-19'
+  summary: High-accuracy double-precision relativistic particle accelerator simulator in Rust with WebAssembly and
+    GitHub Pages builder
+  repo_url: https://github.com/Mr-Kumar-Abhishek/Relativistic-Particle-Accelerator-Simulator
+  live_url: https://mr-kumar-abhishek.github.io/Relativistic-Particle-Accelerator-Simulator/
+- name: mhq-reports
+  language: JavaScript
+  date: '2026-11-18'
+  summary: Offline-First Mental Health Quotient (MHQ) Report Generation PWA with IEEE SRS & SDLC
+  repo_url: https://github.com/Mr-Kumar-Abhishek/mhq-reports
+  live_url: https://mr-kumar-abhishek.github.io/mhq-reports/
+- name: long-lat-clock
+  language: JavaScript
+  date: '2026-11-17'
+  summary: Offline-capable Longitude & Latitude Based Astronomical Clock PWA
+  repo_url: https://github.com/Mr-Kumar-Abhishek/long-lat-clock
+  live_url: https://mr-kumar-abhishek.github.io/long-lat-clock/
+- name: brain-beats-original
+  language: HTML
+  date: '2026-10-05'
+  summary: Original Brain Beats web audio & brainwave entrainment project.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/brain-beats-original
+  live_url: https://mr-kumar-abhishek.github.io/brain-beats-original/
+- name: abhishek-kumar.co.in
+  language: HTML
+  date: '2026-08-30'
+  summary: A personal website
+  repo_url: https://github.com/Mr-Kumar-Abhishek/abhishek-kumar.co.in
+  live_url: https://abhishek-kumar.co.in
+- name: federated-rocket
+  language: Rust
+  date: '2026-08-10'
+  summary: A federated rocket simulation and optimization workspace built in Rust.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/federated-rocket
+- name: personal-portfolio-fcc
+  language: CSS
+  date: '2026-08-03'
+  summary: Personal developer portfolio web application deployed on Netlify.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/personal-portfolio-fcc
+  live_url: https://abhishek-kumar-portfolio.netlify.app/
+- name: focus-master
+  language: JavaScript
+  date: '2026-07-16'
+  summary: JavaScript productivity & focus web application.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/focus-master
+  release_label: Release build-20260716015837-b0793f5
+  release_url: https://github.com/Mr-Kumar-Abhishek/focus-master/releases/tag/build-20260716015837-b0793f5
+- name: local-news-portal
+  language: PHP
+  date: '2026-07-12'
+  summary: A local news portal website for shared PHP hosting services.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/local-news-portal
+- name: ada-rocket-simulation
+  language: Ada
+  date: '2026-07-12'
+  summary: A rocket simulation and optimization workspace built in Ada Language.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/ada-rocket-simulation
+- name: stickman-soldier
+  language: JavaScript
+  date: '2026-07-12'
+  summary: A simple mock stickman soldier game.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/stickman-soldier
+- name: zevy
+  language: HTML
+  date: '2026-06-07'
+  summary: Simple Messenger
+  repo_url: https://github.com/Mr-Kumar-Abhishek/zevy
+  release_label: Release v1.0.0
+  release_url: https://github.com/Mr-Kumar-Abhishek/zevy/releases/tag/v1.0.0
+- name: context-board
+  language: PHP
+  date: '2026-06-07'
+  summary: A simple text board for federated discussions
+  repo_url: https://github.com/Mr-Kumar-Abhishek/context-board
+- name: shambala
+  language: Rust
+  date: '2026-05-25'
+  summary: A test development of  a rust lang based game.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/shambala
+- name: pythonics
+  language: JavaScript
+  date: '2026-05-25'
+  summary: Interactive Python learning and coding web project.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/pythonics
+- name: simple-personality-test
+  language: JavaScript
+  date: '2026-05-22'
+  summary: The most simple personality test
+  repo_url: https://github.com/Mr-Kumar-Abhishek/simple-personality-test
+  live_url: https://simple-personality-test.netlify.app
+- name: smartphone-OS
+  language: Rust
+  date: '2026-03-23'
+  summary: A wild tinker attempt on smartphones.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/smartphone-OS
+- name: email-mail-merger
+  language: Python
+  date: '2026-03-08'
+  summary: A simple email mail merger in python.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/email-mail-merger
+- name: brain-beats-blog
+  language: HTML
+  date: '2026-02-02'
+  summary: Blog and documentation site for Brain Beats experiments.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/brain-beats-blog
+- name: spipa-circle-wallpaper
+  language: JavaScript
+  date: '2025-08-18'
+  summary: spipa circle wallpaper of lively wallpaper application
+  repo_url: https://github.com/Mr-Kumar-Abhishek/spipa-circle-wallpaper
+  live_url: https://mr-kumar-abhishek.github.io/spipa-circle-wallpaper/
+- name: hexagonal-grid-JS-wallpaper
+  language: CSS
+  date: '2025-08-18'
+  summary: An animated wallpaper for Lively wallpaper application
+  repo_url: https://github.com/Mr-Kumar-Abhishek/hexagonal-grid-JS-wallpaper
+  live_url: https://mr-kumar-abhishek.github.io/hexagonal-grid-JS-wallpaper/
+- name: ash-fall
+  language: HTML
+  date: '2025-08-18'
+  summary: A webpage for animated JS wallpaper for desktops (to be used in lively wallpaper application)
+  repo_url: https://github.com/Mr-Kumar-Abhishek/ash-fall
+  live_url: https://mr-kumar-abhishek.github.io/ash-fall/
+- name: splash-test
+  language: Ren'Py
+  date: '2024-11-30'
+  summary: Renpy Issue demo of splashscreen
+  repo_url: https://github.com/Mr-Kumar-Abhishek/splash-test
+- name: computer-repair-POS
+  language: JavaScript
+  date: '2023-07-21'
+  summary: Computer Repair shop POS
+  repo_url: https://github.com/Mr-Kumar-Abhishek/computer-repair-POS
+- name: DSA-C-plus-plus
+  language: C++
+  date: '2023-01-05'
+  summary: Data Structures and Algorithms implementations in C++.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/DSA-C-plus-plus
+- name: qt-5-practice-yt
+  language: Makefile
+  date: '2022-12-30'
+  summary: A qt practice repository for my youtube videos
+  repo_url: https://github.com/Mr-Kumar-Abhishek/qt-5-practice-yt
+- name: test-repo
+  language: Misc
+  date: '2022-12-30'
+  summary: A test repository to test git commands
+  repo_url: https://github.com/Mr-Kumar-Abhishek/test-repo
+- name: random-quote-machine
+  language: CSS
+  date: '2022-12-14'
+  summary: A random quote machine giving quotes from famous people
+  repo_url: https://github.com/Mr-Kumar-Abhishek/random-quote-machine
+  live_url: https://mr-kumar-abhishek.github.io/random-quote-machine/
+- name: debugging-test
+  language: Kotlin
+  date: '2022-06-21'
+  summary: Kotlin Android debugging practice project.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/debugging-test
+- name: Dice-Roller
+  language: Kotlin
+  date: '2022-06-17'
+  summary: Kotlin Android Dice Roller app.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/Dice-Roller
+- name: happy-birthday
+  language: Kotlin
+  date: '2022-06-13'
+  summary: Kotlin Android greeting card app.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/happy-birthday
+- name: 2048-cubix-app
+  language: JavaScript
+  date: '2022-05-06'
+  summary: A cordova wrap up for 2048-cubix game
+  repo_url: https://github.com/Mr-Kumar-Abhishek/2048-cubix-app
+- name: localhostSSL
+  language: Misc
+  date: '2022-04-30'
+  summary: Local HTTPS / self-signed SSL certificate setup helpers.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/localhostSSL
+- name: tilde.club-mrkumar
+  language: HTML
+  date: '2021-10-08'
+  summary: Personal static homepage archive for tilde.club.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/tilde.club-mrkumar
+- name: tutorial-repo
+  language: Misc
+  date: '2021-10-01'
+  summary: A repository to learn git
+  repo_url: https://github.com/Mr-Kumar-Abhishek/tutorial-repo
+- name: html-5-cdn-boilerplate
+  language: HTML
+  date: '2021-03-25'
+  summary: HTML 5 boilerplate with CDNs
+  repo_url: https://github.com/Mr-Kumar-Abhishek/html-5-cdn-boilerplate
+- name: Mr-Kumar-Abhishek
+  language: Markdown
+  date: '2020-10-11'
+  summary: A simple introduction for my Github profile
+  repo_url: https://github.com/Mr-Kumar-Abhishek/Mr-Kumar-Abhishek
+- name: questerica
+  language: JavaScript
+  date: '2020-09-04'
+  summary: JavaScript interactive web project.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/questerica
+- name: fcc-product-landing
+  language: HTML
+  date: '2020-05-21'
+  summary: Responsive HTML/CSS product landing page.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/fcc-product-landing
+  live_url: https://product-landing-fcc.netlify.app/
+- name: FCC-survey-form
+  language: HTML
+  date: '2020-05-07'
+  summary: Responsive HTML/CSS survey form page.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/FCC-survey-form
+  live_url: https://survey-form-for-fcc.netlify.app/
+- name: tribute-to-john-mccarthy
+  language: HTML
+  date: '2020-05-07'
+  summary: 'A simple tribute page for Uncle John :smile:'
+  repo_url: https://github.com/Mr-Kumar-Abhishek/tribute-to-john-mccarthy
+  live_url: https://mr-kumar-abhishek.github.io/tribute-to-john-mccarthy/
+- name: js-calculator
+  language: JavaScript
+  date: '2019-12-19'
+  summary: A js Calculator
+  repo_url: https://github.com/Mr-Kumar-Abhishek/js-calculator
+  live_url: https://mr-kumar-abhishek.github.io/js-calculator/
+- name: mr-android
+  language: C
+  date: '2019-08-19'
+  summary: Early C / Android native experimentation repository.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/mr-android
+- name: scaling-dollop-android
+  language: Misc
+  date: '2019-04-19'
+  summary: android app for scaling dollop
+  repo_url: https://github.com/Mr-Kumar-Abhishek/scaling-dollop-android
+- name: anxietyirc-homepage
+  language: HTML
+  date: '2019-04-13'
+  summary: keeping record of anxietyirc-homepage
+  repo_url: https://github.com/Mr-Kumar-Abhishek/anxietyirc-homepage
+- name: writer-s-desk
+  language: PHP
+  date: '2018-02-26'
+  summary: Writer's desk - simple blogging tool
+  repo_url: https://github.com/Mr-Kumar-Abhishek/writer-s-desk
+- name: simon-game
+  language: CSS
+  date: '2017-10-14'
+  summary: Simon Game in development
+  repo_url: https://github.com/Mr-Kumar-Abhishek/simon-game
+  live_url: https://mr-kumar-abhishek.github.io/simon-game/
+- name: tic-tac-toe
+  language: JavaScript
+  date: '2017-06-14'
+  summary: Play tic tac toe (more UI and game enhancements are on the way)
+  repo_url: https://github.com/Mr-Kumar-Abhishek/tic-tac-toe
+  live_url: https://mr-kumar-abhishek.github.io/tic-tac-toe/
+- name: react-playground
+  language: HTML
+  date: '2016-12-22'
+  summary: A place for me to try out react stuff ... you don't want to look at this move on..
+  repo_url: https://github.com/Mr-Kumar-Abhishek/react-playground
+- name: pomodoro-clock
+  language: JavaScript
+  date: '2016-12-21'
+  summary: Pomodoro Clock (web app)
+  repo_url: https://github.com/Mr-Kumar-Abhishek/pomodoro-clock
+  live_url: https://pomodoro-clock-it.netlify.app/
+- name: observe-twitch-tv
+  language: HTML
+  date: '2016-12-18'
+  summary: Observe status of some specific channels in twitch tv
+  repo_url: https://github.com/Mr-Kumar-Abhishek/observe-twitch-tv
+  live_url: https://mr-kumar-abhishek.github.io/observe-twitch-tv/
+- name: wikipedia-viewer
+  language: CSS
+  date: '2016-12-16'
+  summary: 'Web App: Wikipedia Viewer'
+  repo_url: https://github.com/Mr-Kumar-Abhishek/wikipedia-viewer
+  live_url: https://mr-kumar-abhishek.github.io/wikipedia-viewer/
+- name: git-it
+  language: Misc
+  date: '2016-12-12'
+  summary: A lame repo to pass through git-it challenge in FCC (I know it is dumb for me to keep this )
+  repo_url: https://github.com/Mr-Kumar-Abhishek/git-it
+- name: weather
+  language: JavaScript
+  date: '2016-12-12'
+  summary: A web app showing the weather of your location
+  repo_url: https://github.com/Mr-Kumar-Abhishek/weather
+  live_url: https://mr-kumar-abhishek.github.io/weather/
+- name: airport-code-dump
+  language: Misc
+  date: '2016-11-14'
+  summary: Airport code dump in different formats.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/airport-code-dump
+- name: dining-philosophers-deadlock
+  language: Rust
+  date: '2016-06-09'
+  summary: solution for classic dining philosophers problem
+  repo_url: https://github.com/Mr-Kumar-Abhishek/dining-philosophers-deadlock
+  release_label: Release v0.1.0
+  release_url: https://github.com/Mr-Kumar-Abhishek/dining-philosophers-deadlock/releases/tag/v0.1.0
+- name: ms-scratch
+  language: C#
+  date: '2016-05-19'
+  summary: a demo project via msbuild (through CLI only)
+  repo_url: https://github.com/Mr-Kumar-Abhishek/ms-scratch
+  release_label: Release v0.0.2
+  release_url: https://github.com/Mr-Kumar-Abhishek/ms-scratch/releases/tag/v0.0.2
+- name: SIMS
+  language: Visual Basic
+  date: '2016-05-19'
+  summary: Student Information management system ( Discontinued due to lack of resources )
+  repo_url: https://github.com/Mr-Kumar-Abhishek/SIMS
+- name: guessplay
+  language: Rust
+  date: '2016-05-17'
+  summary: guesswork ?? no, guessplay ;)
+  repo_url: https://github.com/Mr-Kumar-Abhishek/guessplay
+  release_label: Release v0.1.0
+  release_url: https://github.com/Mr-Kumar-Abhishek/guessplay/releases/tag/v0.1.0
+- name: set-my-dns
+  language: Shell
+  date: '2016-02-17'
+  summary: set my dns, and check whether it is changed.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/set-my-dns
+- name: simple-dancing-robot
+  language: C
+  date: '2015-12-21'
+  summary: Not for public use. For keeping various temporary test scripts
+  repo_url: https://github.com/Mr-Kumar-Abhishek/simple-dancing-robot
+- name: G-SQLite-browser
+  language: C
+  date: '2015-11-06'
+  summary: Sandbox for testing methods in c with sqlite and gtk (forked)
+  repo_url: https://github.com/Mr-Kumar-Abhishek/G-SQLite-browser
+- name: hi-cargo
+  language: Rust
+  date: '2015-08-18'
+  summary: continuing my play with rust....
+  repo_url: https://github.com/Mr-Kumar-Abhishek/hi-cargo
+  release_label: Release v0.0.1
+  release_url: https://github.com/Mr-Kumar-Abhishek/hi-cargo/releases/tag/v0.0.1
+- name: didi-wiki
+  language: C
+  date: '2015-08-12'
+  summary: Personal wiki
+  repo_url: https://github.com/Mr-Kumar-Abhishek/didi-wiki
+- name: hi-swing
+  language: Java
+  date: '2015-07-30'
+  summary: A demo project showing use of swing
+  repo_url: https://github.com/Mr-Kumar-Abhishek/hi-swing
+  release_label: Release v0.0.1
+  release_url: https://github.com/Mr-Kumar-Abhishek/hi-swing/releases/tag/v0.0.1
+- name: hi-swt
+  language: Java
+  date: '2015-07-30'
+  summary: A sample stub for SWT project in Eclipse
+  repo_url: https://github.com/Mr-Kumar-Abhishek/hi-swt
+  release_label: Release v0.0.1
+  release_url: https://github.com/Mr-Kumar-Abhishek/hi-swt/releases/tag/v0.0.1
+- name: dummy-controllers
+  language: PHP
+  date: '2015-07-25'
+  summary: Just a experiment to develop things faster
+  repo_url: https://github.com/Mr-Kumar-Abhishek/dummy-controllers
+- name: hi-boot
+  language: Assembly
+  date: '2015-07-24'
+  summary: A demo project for basic kernel
+  repo_url: https://github.com/Mr-Kumar-Abhishek/hi-boot
+  release_label: Release v0.0.1
+  release_url: https://github.com/Mr-Kumar-Abhishek/hi-boot/releases/tag/v0.0.1
+- name: hi-make-cpp
+  language: Makefile
+  date: '2015-07-13'
+  summary: A demo project in c plus plus using make
+  repo_url: https://github.com/Mr-Kumar-Abhishek/hi-make-cpp
+  release_label: Release v0.0.4
+  release_url: https://github.com/Mr-Kumar-Abhishek/hi-make-cpp/releases/tag/v0.0.4
+- name: hi-make
+  language: C
+  date: '2015-07-09'
+  summary: A demo project in C using make
+  repo_url: https://github.com/Mr-Kumar-Abhishek/hi-make
+  release_label: Release v0.0.5
+  release_url: https://github.com/Mr-Kumar-Abhishek/hi-make/releases/tag/v0.0.5
+- name: hi-c
+  language: C
+  date: '2015-07-04'
+  summary: A proper example of "hello world" in C
+  repo_url: https://github.com/Mr-Kumar-Abhishek/hi-c
+  release_label: Release v0.0.1
+  release_url: https://github.com/Mr-Kumar-Abhishek/hi-c/releases/tag/v0.0.1
+- name: utopian-tree
+  language: C++
+  date: '2015-07-02'
+  summary: A solution for utopian tree problem
+  repo_url: https://github.com/Mr-Kumar-Abhishek/utopian-tree
+  live_url: https://www.hackerrank.com/challenges/utopian-tree
+  release_label: Release v0.0.1
+  release_url: https://github.com/Mr-Kumar-Abhishek/utopian-tree/releases/tag/v0.0.1
+- name: maximizing-xor
+  language: C
+  date: '2015-07-02'
+  summary: A solution for Maximizing xor problem
+  repo_url: https://github.com/Mr-Kumar-Abhishek/maximizing-xor
+  live_url: https://www.hackerrank.com/challenges/maximizing-xor
+  release_label: Release v0.0.1
+  release_url: https://github.com/Mr-Kumar-Abhishek/maximizing-xor/releases/tag/v0.0.1
+- name: halloween-party
+  language: C
+  date: '2015-07-02'
+  summary: A solution for Halloween Party
+  repo_url: https://github.com/Mr-Kumar-Abhishek/halloween-party
+  live_url: https://www.hackerrank.com/challenges/halloween-party
+  release_label: Release v0.0.1
+  release_url: https://github.com/Mr-Kumar-Abhishek/halloween-party/releases/tag/v0.0.1
+- name: angry-professor
+  language: C
+  date: '2015-07-02'
+  summary: A solution for Angry Professor in c99
+  repo_url: https://github.com/Mr-Kumar-Abhishek/angry-professor
+  live_url: https://www.hackerrank.com/challenges/angry-professor
+  release_label: Release v0.0.1
+  release_url: https://github.com/Mr-Kumar-Abhishek/angry-professor/releases/tag/v0.0.1
 forks:
-  - name: brain-beats-pro
-    language: HTML
-    date: "2026-11-23"
-    summary: "Experimental brainwave audio generation web application."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/brain-beats-pro"
-    live_url: "https://brain-beats-pro.netlify.app"
-
-  - name: OpenMAIC
-    language: TypeScript
-    date: "2026-11-22"
-    summary: "Open Multi-Agent Interactive Classroom — immersive multi-agent learning experience."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/OpenMAIC"
-
-  - name: Cubyz
-    language: Zig
-    date: "2026-11-22"
-    summary: "Voxel sandbox game with large render distance and procedurally generated content."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/Cubyz"
-
-  - name: inochi-creator
-    language: D
-    date: "2026-11-19"
-    summary: "Inochi2D Rigging Application."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/inochi-creator"
-
-  - name: mpc
-    language: C
-    date: "2026-11-19"
-    summary: "A Parser Combinator library for C (reference for mpc-rs)."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/mpc"
-
-  - name: Celestia
-    language: C++
-    date: "2026-11-18"
-    summary: "Real-time 3D visualization of space (upstream reference for Alestia)."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/Celestia"
-
-  - name: airi
-    language: TypeScript
-    date: "2026-11-11"
-    summary: "Self-hosted realtime voice chat and game-playing AI companion."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/airi"
-    live_url: "https://airi.moeru.ai/docs/"
-
-  - name: BitNet
-    language: C++
-    date: "2026-11-11"
-    summary: "Official inference framework for 1-bit LLMs."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/BitNet"
-
-  - name: Apollo-11
-    language: Assembly
-    date: "2026-10-29"
-    summary: "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/Apollo-11"
-
-  - name: antigravity-sdk-python
-    language: Python
-    date: "2026-10-28"
-    summary: "Python library for building AI agents with Google Antigravity."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/antigravity-sdk-python"
-    live_url: "https://antigravity.google/product/antigravity-sdk"
-
-  - name: redox
-    language: Rust
-    date: "2026-09-22"
-    summary: "Mirror of Redox OS — microkernel operating system written in Rust."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/redox"
-
-  - name: accel-brain-code
-    language: Python
-    date: "2026-09-18"
-    summary: "PoC prototypes for Natural Language Processing, Statistical Machine Learning, and Deep Reinforcement Learning."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/accel-brain-code"
-    live_url: "https://accel-brain.com"
-
-  - name: logseq
-    language: Clojure
-    date: "2026-06-07"
-    summary: "Privacy-first, open-source platform for knowledge management and collaboration."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/logseq"
-    live_url: "https://logseq.com"
-
-  - name: openrocket
-    language: Java
-    date: "2026-06-07"
-    summary: "Model-rocketry aerodynamics and trajectory simulation software."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/openrocket"
-    live_url: "https://openrocket.info/"
-
-  - name: ghidra
-    language: Java
-    date: "2026-06-07"
-    summary: "Software reverse engineering (SRE) framework."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/ghidra"
-    live_url: "https://www.nsa.gov/ghidra"
-
-  - name: all-is-cubes
-    language: Rust
-    date: "2026-05-27"
-    summary: "Recursive voxel game engine running in browsers on WebGPU + WebAssembly."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/all-is-cubes"
-    live_url: "https://kpreid.dreamwidth.org/tag/all+is+cubes"
-
-  - name: Brain-BioAmp-Arduino-Firmware
-    language: C++
-    date: "2026-05-27"
-    summary: "Firmware for Brain-BioAmp hardware from Upside Down Labs."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/Brain-BioAmp-Arduino-Firmware"
-
-  - name: inochi-session
-    language: D
-    date: "2025-11-08"
-    summary: "Application for streaming with Inochi2D puppets."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/inochi-session"
-    live_url: "https://inochi2d.com"
-
-  - name: BioAmp-EXG-Pill
-    language: HTML
-    date: "2024-08-23"
-    summary: "Small Analog Front End (AFE) board for BioPotential signal acquisition."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/BioAmp-EXG-Pill"
-    live_url: "https://www.crowdsupply.com/upside-down-labs/bioamp-exg-pill"
-
-  - name: Livingstone-2
-    language: Java
-    date: "2020-04-08"
-    summary: "NASA Livingstone-2 Oliver and L2 model-based diagnosis engine in Java and C++."
-    repo_url: "https://github.com/Mr-Kumar-Abhishek/Livingstone-2"
+- name: brain-beats-pro
+  language: HTML
+  date: '2026-11-23'
+  summary: This "probably" will induce desired brainwaves in future.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/brain-beats-pro
+  live_url: https://brain-beats-pro.netlify.app
+- name: OpenMAIC
+  language: TypeScript
+  date: '2026-11-22'
+  summary: Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one
+    click
+  repo_url: https://github.com/Mr-Kumar-Abhishek/OpenMAIC
+- name: Cubyz
+  language: Zig
+  date: '2026-11-22'
+  summary: Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical
+    effects.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/Cubyz
+- name: inochi-creator
+  language: D
+  date: '2026-11-19'
+  summary: Inochi2D Rigging Application
+  repo_url: https://github.com/Mr-Kumar-Abhishek/inochi-creator
+- name: mpc
+  language: C
+  date: '2026-11-19'
+  summary: A Parser Combinator library for C
+  repo_url: https://github.com/Mr-Kumar-Abhishek/mpc
+- name: Celestia
+  language: C++
+  date: '2026-11-18'
+  summary: Real-time 3D visualization of space.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/Celestia
+- name: airi
+  language: TypeScript
+  date: '2026-11-11'
+  summary: 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them
+    into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio
+    playing. Web / macOS / Windows supported.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/airi
+  live_url: https://airi.moeru.ai/docs/
+- name: BitNet
+  language: C++
+  date: '2026-11-11'
+  summary: Official inference framework for 1-bit LLMs
+  repo_url: https://github.com/Mr-Kumar-Abhishek/BitNet
+- name: Apollo-11
+  language: Assembly
+  date: '2026-10-29'
+  summary: Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/Apollo-11
+- name: antigravity-sdk-python
+  language: Python
+  date: '2026-10-28'
+  summary: A Python library for building AI agents that leverage the full power of Google Antigravity.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/antigravity-sdk-python
+  live_url: https://antigravity.google/product/antigravity-sdk
+- name: redox
+  language: Rust
+  date: '2026-09-22'
+  summary: Mirror of https://gitlab.redox-os.org/redox-os/redox
+  repo_url: https://github.com/Mr-Kumar-Abhishek/redox
+- name: accel-brain-code
+  language: Python
+  date: '2026-09-18'
+  summary: The purpose of this repository is to make prototypes as case study in the context of proof of concept(PoC)
+    that I have written in my website. Especially, Natural Language Processing, Statistical Machine Learning, and
+    Deep Reinforcement Learning are main topics.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/accel-brain-code
+  live_url: https://accel-brain.com
+- name: logseq
+  language: Clojure
+  date: '2026-06-07'
+  summary: 'A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases.
+    roadmap: http://trello.com/b/8txSM12G/roadmap'
+  repo_url: https://github.com/Mr-Kumar-Abhishek/logseq
+  live_url: https://logseq.com
+- name: openrocket
+  language: Java
+  date: '2026-06-07'
+  summary: Model-rocketry aerodynamics and trajectory simulation software
+  repo_url: https://github.com/Mr-Kumar-Abhishek/openrocket
+  live_url: https://openrocket.info/
+- name: ghidra
+  language: Java
+  date: '2026-06-07'
+  summary: Ghidra is a software reverse engineering (SRE) framework
+  repo_url: https://github.com/Mr-Kumar-Abhishek/ghidra
+  live_url: https://www.nsa.gov/ghidra
+- name: all-is-cubes
+  language: Rust
+  date: '2026-05-27'
+  summary: Yet another block/voxel game; in this one the blocks are made out of blocks. Runs in browsers on WebGPU+WebAssembly.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/all-is-cubes
+  live_url: https://kpreid.dreamwidth.org/tag/all+is+cubes
+- name: Brain-BioAmp-Arduino-Firmware
+  language: C++
+  date: '2026-05-27'
+  summary: Firmware for Brain-BioAmp hardware from Upside Down Labs
+  repo_url: https://github.com/Mr-Kumar-Abhishek/Brain-BioAmp-Arduino-Firmware
+- name: inochi-session
+  language: D
+  date: '2025-11-08'
+  summary: Application that allows streaming with Inochi2D puppets
+  repo_url: https://github.com/Mr-Kumar-Abhishek/inochi-session
+  live_url: https://inochi2d.com
+- name: BioAmp-EXG-Pill
+  language: HTML
+  date: '2024-08-23'
+  summary: BioAmp EXG Pill is a small and elegant Analog Front End (AFE) board for BioPotential signal acquisition.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/BioAmp-EXG-Pill
+  live_url: https://www.crowdsupply.com/upside-down-labs/bioamp-exg-pill
+- name: Livingstone-2
+  language: Java
+  date: '2020-04-08'
+  summary: NASA Livingstone-2 Oliver and L2 engine in Java and C++
+  repo_url: https://github.com/Mr-Kumar-Abhishek/Livingstone-2
