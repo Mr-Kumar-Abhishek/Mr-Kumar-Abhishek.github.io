@@ -58,13 +58,16 @@ layout: compress
 				  <div class="collapse navbar-collapse" id="navbarSupportedContent">
 					<ul class="navbar-nav me-auto mb-2 mb-lg-0">
 					  <li class="nav-item">
-						<a class="nav-link active" aria-current="page" href="/">Home</a>
+						<a class="nav-link{% if page.url == '/' or page.url == '/index.html' %} active{% endif %}"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %} href="/">Home</a>
 					  </li>
 					  <li class="nav-item">
-						<a class="nav-link" href="/blog">Blog</a>
+						<a class="nav-link{% if page.url contains '/blog' %} active{% endif %}"{% if page.url contains '/blog' %} aria-current="page"{% endif %} href="/blog">Blog</a>
 					  </li>
 					  <li class="nav-item">
-						<a class="nav-link" href="/search">Search</a>
+						<a class="nav-link{% if page.url contains '/projects' %} active{% endif %}"{% if page.url contains '/projects' %} aria-current="page"{% endif %} href="/projects/">Projects</a>
+					  </li>
+					  <li class="nav-item">
+						<a class="nav-link{% if page.url contains '/search' %} active{% endif %}"{% if page.url contains '/search' %} aria-current="page"{% endif %} href="/search">Search</a>
 					  </li>
 					  <li class="nav-item">
 						<a class="nav-link" href="https://ko-fi.com/mrabhishekkumar">Donations and Store</a>

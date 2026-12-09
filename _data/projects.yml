@@ -1,0 +1,75 @@
+- name: Alestia
+  subtitle: Memory-Safe Rust & WebAssembly Port of Celestia v1.7.0
+  date: "2026-12-09"
+  stack:
+    - Rust (Edition 2024)
+    - WebAssembly
+    - wgpu / WGSL
+    - Lua (piccolo)
+  summary: >-
+    A clean, modular, Test-Driven Development (TDD) Rust re-engineering of the Celestia v1.7.0
+    real-time 3D astronomical visualization and space simulation engine across a 14-crate Cargo
+    workspace with Tier-1 #![forbid(unsafe_code)] crates, double-precision astrodynamics
+    (VSOP87, TASS17, JPL DE, 128-bit R128), wgpu/WGSL shaders, sandboxed .cel/.celx scripting,
+    CLI asset compilers, and live WebAssembly browser bindings.
+  highlights:
+    - "14-crate acyclic Cargo workspace with #![forbid(unsafe_code)] across Tier-1 domain crates"
+    - "17 WGSL shaders (PBR planets, atmospheres, rings, irradiance PSF stars, DSOs, warp mesh)"
+    - "87.09% workspace line coverage verified via cargo llvm-cov across Linux, Windows, macOS & wasm32"
+    - "Full Basic/Intermediate COCOMO-81 & COCOMO II.2000 report (42.984 KSLOC, 117.97 PM / 92.33 PM)"
+  metrics: "42.984 KSLOC · 87.09% CI Coverage · 117.97 PM (C81-I) / 92.33 PM (COCOMO II)"
+  repo_url: "https://github.com/Mr-Kumar-Abhishek/Alestia"
+  live_url: "https://mr-kumar-abhishek.github.io/Alestia/"
+  cocomo_url: "https://mr-kumar-abhishek.github.io/Alestia/cocomo.html"
+  extra_label: "Markdown COCOMO"
+  extra_url: "https://github.com/Mr-Kumar-Abhishek/Alestia/blob/master/docs/developer/07-COCOMO-REPORT.md"
+
+- name: alpine-tui-desktop (os-desktop)
+  subtitle: Native C11 ncursesw/panelw Full-OS Terminal Desktop Environment
+  date: "2026-12-08"
+  stack:
+    - C11
+    - libncursesw / libpanelw
+    - POSIX PTY
+    - Alpine Linux
+  summary: >-
+    A native C11 full-OS terminal desktop environment for Alpine Linux compiled directly against
+    ncurses-dev (Full RELRO, Stack Canary, NX, PIE). Features 8 integrated workspaces, a floating
+    libpanelw [ Choose App ] launcher, full mouse & keyboard navigation, and an embedded POSIX
+    PTY terminal emulator — documented via os-desktop(1), desktop-tui(1), and os-desktop.conf(5).
+  highlights:
+    - "8 workspaces: Overview, two-pane File Manager (CRUD + ClamAV/rootkit scan), SecTools, ManPages, Services, Packages, System, and PTY Terminal"
+    - "Embedded POSIX PTY terminal with ANSI color rendering, 600-line scrollback (Ctrl+]), and File Manager shell-here handoff"
+    - "Interactive man-db browser with section filters (All, Custom/Local, 1, 5, 7, 8) and live rendered preview"
+    - "Full keyboard/mouse navigation with fast 25ms Escape handling and floating [ Choose App ] Open-With modal"
+  metrics: "4,067 Code/Build SLOC (4,609 Total) · 14.44 PM (C81 Semi-Detached) / 13.75 PM (COCOMO II)"
+  repo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop"
+  live_url: "https://mr-kumar-abhishek.github.io/alpine-tui-desktop/"
+  cocomo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop/blob/main/COCOMO_REPORT.md"
+  extra_label: "os-desktop(1) Manpage"
+  extra_url: "https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop/blob/main/man/os-desktop.1"
+
+- name: alpine-os-ss-ranked
+  subtitle: Hardened Alpine Linux 3.24.4 (aarch64) Cybersecurity & Engineering OS
+  date: "2026-12-08"
+  stack:
+    - Alpine Linux 3.24.4
+    - OpenRC
+    - Shell / Python / Roff
+    - UEFI aarch64 ISO
+  summary: >-
+    A complete sanitized, reproducible copy of a heavily customized Alpine Linux 3.24.4
+    (aarch64/musl) cybersecurity and polyglot engineering workstation — published both as a
+    reproducible Git + Git LFS repository and as a 3.32 GiB bootable UEFI ARM64 live ISO
+    (v2.0-iso) with 995 APK packages, defense-in-depth hardening, and 95+ custom man pages.
+  highlights:
+    - "Hardened baseline: umask 027, disabled core dumps, blacklisted kernel modules, AIDE SHA-256/512 FIM, Lynis, Trivy, ClamAV, rkhunter & chkrootkit"
+    - "Always-on file-watch-scanner OpenRC daemon (inotifywait) + offline loopback Gitea forge (127.0.0.1:3000)"
+    - "4-layer Kali/Parrot CLI security toolkit (/opt/sectools) with automated 90-sectools-upgrade APK commit hook"
+    - "3.32 GiB bootable UEFI ARM64 ISO (v2.0-iso) + 95+ custom offline man pages (sectools(7), file-watch-scanner(8), gitea(8))"
+  metrics: "3,554 Unique Code/Config SLOC (10,175 w/ Manpages) · 12.41 PM (C81) · 3.32 GiB ISO v2.0"
+  repo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked"
+  live_url: "https://mr-kumar-abhishek.github.io/alpine-os-ss-ranked/"
+  cocomo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/blob/main/COCOMO_REPORT.md"
+  extra_label: "Release v2.0-iso"
+  extra_url: "https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/releases/tag/v2.0-iso"

@@ -1,0 +1,61 @@
+---
+layout: default
+title: Projects | Abhishek Kumar
+description: Recent open-source systems, Rust, WebAssembly, C11 TUI, and hardened Alpine Linux OS projects by Abhishek Kumar.
+subject: Open-Source Software Projects
+apple-title: Projects | Abhishek Kumar
+app-name: Abhishek Kumar — Projects
+tweet-title: Recent Projects | Abhishek Kumar
+tweet-description: Alestia (Rust & WebAssembly Celestia port), alpine-tui-desktop (C11 ncursesw OS desktop), and alpine-os-ss-ranked (hardened Alpine Linux 3.24.4 ISO).
+og-title: Projects | Abhishek Kumar
+og-url: /projects/
+canonical-url: /projects/
+keywords: Alestia, Celestia Rust port, WebAssembly, alpine-tui-desktop, os-desktop, ncursesw, alpine-os-ss-ranked, Alpine Linux, COCOMO, Abhishek Kumar projects
+---
+<main>
+	<h1>Recent Projects</h1>
+	<p>My latest open-source systems and engineering projects on <a href="https://github.com/Mr-Kumar-Abhishek">GitHub</a> — spanning memory-safe Rust &amp; WebAssembly simulation, native C11 terminal desktop software, and reproducible hardened Linux distributions.</p>
+
+	{% for project in site.data.projects %}
+	<article class="card project-card mb-4">
+		<div class="card-body">
+			<div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+				<h2 class="card-title h4 mb-0">
+					<a href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">{{ project.name }}</a>
+				</h2>
+				<span class="text-muted small">{{ project.date }}</span>
+			</div>
+			<h3 class="card-subtitle h6 text-muted mb-2">{{ project.subtitle }}</h3>
+
+			<div class="project-badges mb-3">
+				{% for tech in project.stack %}
+				<span class="badge text-bg-light border text-dark me-1 mb-1">{{ tech }}</span>
+				{% endfor %}
+			</div>
+
+			<p class="card-text">{{ project.summary }}</p>
+
+			<ul class="project-highlights mb-3">
+				{% for item in project.highlights %}
+				<li>{{ item }}</li>
+				{% endfor %}
+			</ul>
+
+			<p class="small text-muted mb-3"><strong>Engineering Metrics:</strong> {{ project.metrics }}</p>
+
+			<div class="d-flex flex-wrap gap-2">
+				<a class="btn btn-sm btn-outline-primary" href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+				{% if project.live_url %}
+				<a class="btn btn-sm btn-outline-dark" href="{{ project.live_url }}" target="_blank" rel="noopener noreferrer">Live Site</a>
+				{% endif %}
+				{% if project.cocomo_url %}
+				<a class="btn btn-sm btn-outline-secondary" href="{{ project.cocomo_url }}" target="_blank" rel="noopener noreferrer">COCOMO Report</a>
+				{% endif %}
+				{% if project.extra_url %}
+				<a class="btn btn-sm btn-outline-secondary" href="{{ project.extra_url }}" target="_blank" rel="noopener noreferrer">{{ project.extra_label }}</a>
+				{% endif %}
+			</div>
+		</div>
+	</article>
+	{% endfor %}
+</main>
