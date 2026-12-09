@@ -1,75 +1,276 @@
-- name: Alestia
-  subtitle: Memory-Safe Rust & WebAssembly Port of Celestia v1.7.0
-  date: "2026-12-09"
-  stack:
-    - Rust (Edition 2024)
-    - WebAssembly
-    - wgpu / WGSL
-    - Lua (piccolo)
-  summary: >-
-    A clean, modular, Test-Driven Development (TDD) Rust re-engineering of the Celestia v1.7.0
-    real-time 3D astronomical visualization and space simulation engine across a 14-crate Cargo
-    workspace with Tier-1 #![forbid(unsafe_code)] crates, double-precision astrodynamics
-    (VSOP87, TASS17, JPL DE, 128-bit R128), wgpu/WGSL shaders, sandboxed .cel/.celx scripting,
-    CLI asset compilers, and live WebAssembly browser bindings.
-  highlights:
-    - "14-crate acyclic Cargo workspace with #![forbid(unsafe_code)] across Tier-1 domain crates"
-    - "17 WGSL shaders (PBR planets, atmospheres, rings, irradiance PSF stars, DSOs, warp mesh)"
-    - "87.09% workspace line coverage verified via cargo llvm-cov across Linux, Windows, macOS & wasm32"
-    - "Full Basic/Intermediate COCOMO-81 & COCOMO II.2000 report (42.984 KSLOC, 117.97 PM / 92.33 PM)"
-  metrics: "42.984 KSLOC · 87.09% CI Coverage · 117.97 PM (C81-I) / 92.33 PM (COCOMO II)"
-  repo_url: "https://github.com/Mr-Kumar-Abhishek/Alestia"
-  live_url: "https://mr-kumar-abhishek.github.io/Alestia/"
-  cocomo_url: "https://mr-kumar-abhishek.github.io/Alestia/cocomo.html"
-  extra_label: "Markdown COCOMO"
-  extra_url: "https://github.com/Mr-Kumar-Abhishek/Alestia/blob/master/docs/developer/07-COCOMO-REPORT.md"
+featured:
+  - name: Alestia
+    subtitle: Memory-Safe Rust & WebAssembly Port of Celestia v1.7.0
+    date: "2026-12-09"
+    stack:
+      - Rust (Edition 2024)
+      - WebAssembly
+      - wgpu / WGSL
+      - Lua (piccolo)
+    summary: >-
+      A clean, modular, Test-Driven Development (TDD) Rust re-engineering of the Celestia v1.7.0
+      real-time 3D astronomical visualization and space simulation engine across a 14-crate Cargo
+      workspace with Tier-1 #![forbid(unsafe_code)] crates, double-precision astrodynamics
+      (VSOP87, TASS17, JPL DE, 128-bit R128), wgpu/WGSL shaders, sandboxed .cel/.celx scripting,
+      CLI asset compilers, and live WebAssembly browser bindings.
+    highlights:
+      - "14-crate acyclic Cargo workspace with #![forbid(unsafe_code)] across Tier-1 domain crates"
+      - "17 WGSL shaders (PBR planets, atmospheres, rings, irradiance PSF stars, DSOs, warp mesh)"
+      - "87.09% workspace line coverage verified via cargo llvm-cov across Linux, Windows, macOS & wasm32"
+      - "Full Basic/Intermediate COCOMO-81 & COCOMO II.2000 report (42.984 KSLOC, 117.97 PM / 92.33 PM)"
+    metrics: "42.984 KSLOC · 87.09% CI Coverage · 117.97 PM (C81-I) / 92.33 PM (COCOMO II)"
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/Alestia"
+    live_url: "https://mr-kumar-abhishek.github.io/Alestia/"
+    cocomo_url: "https://mr-kumar-abhishek.github.io/Alestia/cocomo.html"
+    extra_label: "Markdown COCOMO"
+    extra_url: "https://github.com/Mr-Kumar-Abhishek/Alestia/blob/master/docs/developer/07-COCOMO-REPORT.md"
 
-- name: alpine-tui-desktop (os-desktop)
-  subtitle: Native C11 ncursesw/panelw Full-OS Terminal Desktop Environment
-  date: "2026-12-08"
-  stack:
-    - C11
-    - libncursesw / libpanelw
-    - POSIX PTY
-    - Alpine Linux
-  summary: >-
-    A native C11 full-OS terminal desktop environment for Alpine Linux compiled directly against
-    ncurses-dev (Full RELRO, Stack Canary, NX, PIE). Features 8 integrated workspaces, a floating
-    libpanelw [ Choose App ] launcher, full mouse & keyboard navigation, and an embedded POSIX
-    PTY terminal emulator — documented via os-desktop(1), desktop-tui(1), and os-desktop.conf(5).
-  highlights:
-    - "8 workspaces: Overview, two-pane File Manager (CRUD + ClamAV/rootkit scan), SecTools, ManPages, Services, Packages, System, and PTY Terminal"
-    - "Embedded POSIX PTY terminal with ANSI color rendering, 600-line scrollback (Ctrl+]), and File Manager shell-here handoff"
-    - "Interactive man-db browser with section filters (All, Custom/Local, 1, 5, 7, 8) and live rendered preview"
-    - "Full keyboard/mouse navigation with fast 25ms Escape handling and floating [ Choose App ] Open-With modal"
-  metrics: "4,067 Code/Build SLOC (4,609 Total) · 14.44 PM (C81 Semi-Detached) / 13.75 PM (COCOMO II)"
-  repo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop"
-  live_url: "https://mr-kumar-abhishek.github.io/alpine-tui-desktop/"
-  cocomo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop/blob/main/COCOMO_REPORT.md"
-  extra_label: "os-desktop(1) Manpage"
-  extra_url: "https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop/blob/main/man/os-desktop.1"
+  - name: alpine-tui-desktop (os-desktop)
+    subtitle: Native C11 ncursesw/panelw Full-OS Terminal Desktop Environment
+    date: "2026-12-08"
+    stack:
+      - C11
+      - libncursesw / libpanelw
+      - POSIX PTY
+      - Alpine Linux
+    summary: >-
+      A native C11 full-OS terminal desktop environment for Alpine Linux compiled directly against
+      ncurses-dev (Full RELRO, Stack Canary, NX, PIE). Features 8 integrated workspaces, a floating
+      libpanelw [ Choose App ] launcher, full mouse & keyboard navigation, and an embedded POSIX
+      PTY terminal emulator — documented via os-desktop(1), desktop-tui(1), and os-desktop.conf(5).
+    highlights:
+      - "8 workspaces: Overview, two-pane File Manager (CRUD + ClamAV/rootkit scan), SecTools, ManPages, Services, Packages, System, and PTY Terminal"
+      - "Embedded POSIX PTY terminal with ANSI color rendering, 600-line scrollback (Ctrl+]), and File Manager shell-here handoff"
+      - "Interactive man-db browser with section filters (All, Custom/Local, 1, 5, 7, 8) and live rendered preview"
+      - "Full keyboard/mouse navigation with fast 25ms Escape handling and floating [ Choose App ] Open-With modal"
+    metrics: "4,067 Code/Build SLOC (4,609 Total) · 14.44 PM (C81 Semi-Detached) / 13.75 PM (COCOMO II)"
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop"
+    live_url: "https://mr-kumar-abhishek.github.io/alpine-tui-desktop/"
+    cocomo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop/blob/main/COCOMO_REPORT.md"
+    extra_label: "os-desktop(1) Manpage"
+    extra_url: "https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop/blob/main/man/os-desktop.1"
 
-- name: alpine-os-ss-ranked
-  subtitle: Hardened Alpine Linux 3.24.4 (aarch64) Cybersecurity & Engineering OS
-  date: "2026-12-08"
-  stack:
-    - Alpine Linux 3.24.4
-    - OpenRC
-    - Shell / Python / Roff
-    - UEFI aarch64 ISO
-  summary: >-
-    A complete sanitized, reproducible copy of a heavily customized Alpine Linux 3.24.4
-    (aarch64/musl) cybersecurity and polyglot engineering workstation — published both as a
-    reproducible Git + Git LFS repository and as a 3.32 GiB bootable UEFI ARM64 live ISO
-    (v2.0-iso) with 995 APK packages, defense-in-depth hardening, and 95+ custom man pages.
-  highlights:
-    - "Hardened baseline: umask 027, disabled core dumps, blacklisted kernel modules, AIDE SHA-256/512 FIM, Lynis, Trivy, ClamAV, rkhunter & chkrootkit"
-    - "Always-on file-watch-scanner OpenRC daemon (inotifywait) + offline loopback Gitea forge (127.0.0.1:3000)"
-    - "4-layer Kali/Parrot CLI security toolkit (/opt/sectools) with automated 90-sectools-upgrade APK commit hook"
-    - "3.32 GiB bootable UEFI ARM64 ISO (v2.0-iso) + 95+ custom offline man pages (sectools(7), file-watch-scanner(8), gitea(8))"
-  metrics: "3,554 Unique Code/Config SLOC (10,175 w/ Manpages) · 12.41 PM (C81) · 3.32 GiB ISO v2.0"
-  repo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked"
-  live_url: "https://mr-kumar-abhishek.github.io/alpine-os-ss-ranked/"
-  cocomo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/blob/main/COCOMO_REPORT.md"
-  extra_label: "Release v2.0-iso"
-  extra_url: "https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/releases/tag/v2.0-iso"
+  - name: alpine-os-ss-ranked
+    subtitle: Hardened Alpine Linux 3.24.4 (aarch64) Cybersecurity & Engineering OS
+    date: "2026-12-08"
+    stack:
+      - Alpine Linux 3.24.4
+      - OpenRC
+      - Shell / Python / Roff
+      - UEFI aarch64 ISO
+    summary: >-
+      A complete sanitized, reproducible copy of a heavily customized Alpine Linux 3.24.4
+      (aarch64/musl) cybersecurity and polyglot engineering workstation — published both as a
+      reproducible Git + Git LFS repository and as a 3.32 GiB bootable UEFI ARM64 live ISO
+      (v2.0-iso) with 995 APK packages, defense-in-depth hardening, and 95+ custom man pages.
+    highlights:
+      - "Hardened baseline: umask 027, disabled core dumps, blacklisted kernel modules, AIDE SHA-256/512 FIM, Lynis, Trivy, ClamAV, rkhunter & chkrootkit"
+      - "Always-on file-watch-scanner OpenRC daemon (inotifywait) + offline loopback Gitea forge (127.0.0.1:3000)"
+      - "4-layer Kali/Parrot CLI security toolkit (/opt/sectools) with automated 90-sectools-upgrade APK commit hook"
+      - "3.32 GiB bootable UEFI ARM64 ISO (v2.0-iso) + 95+ custom offline man pages (sectools(7), file-watch-scanner(8), gitea(8))"
+    metrics: "3,554 Unique Code/Config SLOC (10,175 w/ Manpages) · 12.41 PM (C81) · 3.32 GiB ISO v2.0"
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked"
+    live_url: "https://mr-kumar-abhishek.github.io/alpine-os-ss-ranked/"
+    cocomo_url: "https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/blob/main/COCOMO_REPORT.md"
+    extra_label: "Release v2.0-iso"
+    extra_url: "https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/releases/tag/v2.0-iso"
+
+original:
+  - name: mpc-rs
+    language: Rust
+    date: "2026-11-22"
+    summary: "A Rust port of the Micro Parser Combinators (MPC) library."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/mpc-rs"
+
+  - name: speedcoding
+    language: Rust
+    date: "2026-11-22"
+    summary: "Rust implementation of the 1953 IBM 701 Speedcoding System (SpeedCo I)."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/speedcoding"
+    live_url: "https://mr-kumar-abhishek.github.io/speedcoding/"
+    release_label: "Release v0.1.0"
+    release_url: "https://github.com/Mr-Kumar-Abhishek/speedcoding/releases/tag/v0.1.0"
+
+  - name: Relativistic-Particle-Accelerator-Simulator
+    language: Rust
+    date: "2026-11-19"
+    summary: "High-accuracy double-precision relativistic particle accelerator simulator in Rust with WebAssembly and GitHub Pages builder."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/Relativistic-Particle-Accelerator-Simulator"
+    live_url: "https://mr-kumar-abhishek.github.io/Relativistic-Particle-Accelerator-Simulator/"
+
+  - name: mhq-reports
+    language: JavaScript
+    date: "2026-11-18"
+    summary: "Offline-First Mental Health Quotient (MHQ) Report Generation PWA with IEEE SRS & SDLC."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/mhq-reports"
+    live_url: "https://mr-kumar-abhishek.github.io/mhq-reports/"
+
+  - name: long-lat-clock
+    language: JavaScript
+    date: "2026-11-17"
+    summary: "Offline-capable Longitude & Latitude Based Astronomical Clock PWA."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/long-lat-clock"
+    live_url: "https://mr-kumar-abhishek.github.io/long-lat-clock/"
+
+  - name: federated-rocket
+    language: Rust
+    date: "2026-08-10"
+    summary: "A federated rocket simulation and optimization workspace built in Rust."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/federated-rocket"
+
+  - name: personal-portfolio-fcc
+    language: CSS
+    date: "2026-08-03"
+    summary: "Personal developer portfolio web application deployed on Netlify."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/personal-portfolio-fcc"
+    live_url: "https://abhishek-kumar-portfolio.netlify.app/"
+
+  - name: context-board
+    language: PHP
+    date: "2026-06-07"
+    summary: "A simple text board for federated discussions."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/context-board"
+
+  - name: Mr-Kumar-Abhishek.github.io
+    language: HTML / Jekyll
+    date: "2026-12-09"
+    summary: "Personal website, projects showcase, and technical software engineering blog powered by Jekyll & Bootstrap."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/Mr-Kumar-Abhishek.github.io"
+    live_url: "https://mr-kumar-abhishek.github.io/"
+
+  - name: Mr-Kumar-Abhishek
+    language: Markdown
+    date: "2020-10-11"
+    summary: "GitHub profile README and introduction."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/Mr-Kumar-Abhishek"
+
+forks:
+  - name: brain-beats-pro
+    language: HTML
+    date: "2026-11-23"
+    summary: "Experimental brainwave audio generation web application."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/brain-beats-pro"
+    live_url: "https://brain-beats-pro.netlify.app"
+
+  - name: OpenMAIC
+    language: TypeScript
+    date: "2026-11-22"
+    summary: "Open Multi-Agent Interactive Classroom — immersive multi-agent learning experience."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/OpenMAIC"
+
+  - name: Cubyz
+    language: Zig
+    date: "2026-11-22"
+    summary: "Voxel sandbox game with large render distance and procedurally generated content."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/Cubyz"
+
+  - name: inochi-creator
+    language: D
+    date: "2026-11-19"
+    summary: "Inochi2D Rigging Application."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/inochi-creator"
+
+  - name: mpc
+    language: C
+    date: "2026-11-19"
+    summary: "A Parser Combinator library for C (reference for mpc-rs)."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/mpc"
+
+  - name: Celestia
+    language: C++
+    date: "2026-11-18"
+    summary: "Real-time 3D visualization of space (upstream reference for Alestia)."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/Celestia"
+
+  - name: airi
+    language: TypeScript
+    date: "2026-11-11"
+    summary: "Self-hosted realtime voice chat and game-playing AI companion."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/airi"
+    live_url: "https://airi.moeru.ai/docs/"
+
+  - name: BitNet
+    language: C++
+    date: "2026-11-11"
+    summary: "Official inference framework for 1-bit LLMs."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/BitNet"
+
+  - name: Apollo-11
+    language: Assembly
+    date: "2026-10-29"
+    summary: "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/Apollo-11"
+
+  - name: antigravity-sdk-python
+    language: Python
+    date: "2026-10-28"
+    summary: "Python library for building AI agents with Google Antigravity."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/antigravity-sdk-python"
+    live_url: "https://antigravity.google/product/antigravity-sdk"
+
+  - name: redox
+    language: Rust
+    date: "2026-09-22"
+    summary: "Mirror of Redox OS — microkernel operating system written in Rust."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/redox"
+
+  - name: accel-brain-code
+    language: Python
+    date: "2026-09-18"
+    summary: "PoC prototypes for Natural Language Processing, Statistical Machine Learning, and Deep Reinforcement Learning."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/accel-brain-code"
+    live_url: "https://accel-brain.com"
+
+  - name: logseq
+    language: Clojure
+    date: "2026-06-07"
+    summary: "Privacy-first, open-source platform for knowledge management and collaboration."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/logseq"
+    live_url: "https://logseq.com"
+
+  - name: openrocket
+    language: Java
+    date: "2026-06-07"
+    summary: "Model-rocketry aerodynamics and trajectory simulation software."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/openrocket"
+    live_url: "https://openrocket.info/"
+
+  - name: ghidra
+    language: Java
+    date: "2026-06-07"
+    summary: "Software reverse engineering (SRE) framework."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/ghidra"
+    live_url: "https://www.nsa.gov/ghidra"
+
+  - name: all-is-cubes
+    language: Rust
+    date: "2026-05-27"
+    summary: "Recursive voxel game engine running in browsers on WebGPU + WebAssembly."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/all-is-cubes"
+    live_url: "https://kpreid.dreamwidth.org/tag/all+is+cubes"
+
+  - name: Brain-BioAmp-Arduino-Firmware
+    language: C++
+    date: "2026-05-27"
+    summary: "Firmware for Brain-BioAmp hardware from Upside Down Labs."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/Brain-BioAmp-Arduino-Firmware"
+
+  - name: inochi-session
+    language: D
+    date: "2025-11-08"
+    summary: "Application for streaming with Inochi2D puppets."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/inochi-session"
+    live_url: "https://inochi2d.com"
+
+  - name: BioAmp-EXG-Pill
+    language: HTML
+    date: "2024-08-23"
+    summary: "Small Analog Front End (AFE) board for BioPotential signal acquisition."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/BioAmp-EXG-Pill"
+    live_url: "https://www.crowdsupply.com/upside-down-labs/bioamp-exg-pill"
+
+  - name: Livingstone-2
+    language: Java
+    date: "2020-04-08"
+    summary: "NASA Livingstone-2 Oliver and L2 model-based diagnosis engine in Java and C++."
+    repo_url: "https://github.com/Mr-Kumar-Abhishek/Livingstone-2"
