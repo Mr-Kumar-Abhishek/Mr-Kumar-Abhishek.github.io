@@ -90,6 +90,28 @@ time {
 
 .post {
   border-bottom: 1px solid #D5D5D5;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.post mjx-container {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.post mjx-container[display="true"] {
+  display: block;
+  padding: 0.25rem 0;
+}
+
+.post table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 footer {
@@ -147,7 +169,7 @@ pre.highlight > button:focus {
 }
 
 .container {
-  padding-top: 8rem;
+  padding-top: 5.5rem;
 }
 
 .header-bar {
@@ -194,7 +216,8 @@ blockquote .small {
 }
 
 img {
-  width: 99%;
+  max-width: 100%;
+  height: auto;
   text-align: center;
 }
 
@@ -246,6 +269,22 @@ tr:nth-child(even) {
 /* Hover Effect */
 tr:hover {
   background-color: #eaeaea;
+}
+
+.project-card {
+  border: 1px solid #d5d5d5;
+  border-radius: 6px;
+}
+
+.project-card p,
+.project-highlights li {
+  text-align: left;
+  font-size: 0.95rem;
+  line-height: 1.45rem;
+}
+
+.project-highlights {
+  padding-left: 1.2rem;
 }
 
 @media print {

@@ -1,40 +1,62 @@
-name: Abhishek Kumar, Software Developer
+title: Abhishek Kumar, Software Developer
+description: Personal website and technical software engineering blog of Abhishek Kumar — Indie Software Developer, AI/ML Engineer, Quantum Computing Software Engineer, and Systems Builder.
+lang: en_US
+url: "https://mr-kumar-abhishek.github.io"
+repository: Mr-Kumar-Abhishek/Mr-Kumar-Abhishek.github.io
+logo: /img/apple-touch-icon.png
+
+author:
+  name: Abhishek Kumar
+  email: mr.kumar.abhishek@outlook.in
+  url: https://mr-kumar-abhishek.github.io
+  job_title: Software Developer, AI/ML & Quantum Computing Software Engineer
+  twitter: Mr_Kumar_
+
+twitter:
+  username: Mr_Kumar_
+  card: summary_large_image
+
+social:
+  name: Abhishek Kumar
+  links:
+    - https://github.com/Mr-Kumar-Abhishek
+    - https://x.com/mr_kumar_
+    - https://www.linkedin.com/in/mr-kumar-abhishek/
+    - https://www.youtube.com/channel/UCwgo_qfoD9j4SfphPLJ0rkQ
+
 markdown: kramdown
 kramdown:
   math_engine: mathjax
   parse_block_html: true
   input: GFM
   syntax_highlighter_opts:
-    disable : true
+    disable: true
 permalink: /blog/:year/:month/:day/:title
-url: "https://mr-kumar-abhishek.github.io"
-repository: Mr-Kumar-Abhishek/Mr-Kumar-Abhishek.github.io
 
 paginate_path: "/blog/page:num/"
 paginate: 5
 
-
 plugins:
-  - jekyll-mentions
-  - jemoji
-  - jekyll-redirect-from
-  - jekyll-sitemap
-  - jekyll-feed
-  - jekyll-coffeescript
-  - jekyll-gist
-  - jekyll-github-metadata
-  - jekyll-paginate
-  - jekyll-relative-links
-  - jekyll-optional-front-matter
-  - jekyll-readme-index
-  - jekyll-titles-from-headings
-  - jekyll-feed
-  - jekyll-redirect-from
-  - jekyll-sitemap
   - jekyll-avatar
-  - jekyll-mentions
+  - jekyll-feed
+  - jekyll-github-metadata
   - jekyll-include-cache
-  - jekyll-coffeescript
+  - jekyll-mentions
+  - jekyll-optional-front-matter
+  - jekyll-paginate
+  - jekyll-readme-index
+  - jekyll-redirect-from
+  - jekyll-relative-links
   - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-titles-from-headings
+  - jemoji
 
-
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - .gitpod.Dockerfile
+  - .gitpod.yml
+  - scripts/
+  - vendor/

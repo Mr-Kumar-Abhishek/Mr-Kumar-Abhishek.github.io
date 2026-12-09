@@ -18,7 +18,7 @@ keywords: Abhishek Kumar Indie Software Developer, Mr Kumar Abhishek, Mr Kumar, 
                                 <div class="header-bar text-center">
                                         <h1>Abhishek Kumar</h1>
                                         <h2>Hi there !</h2>
-                                        <hr>				`
+                                        <hr>
 					<br>
 
                                         <a href="https://gitranks.com/profile/Mr-Kumar-Abhishek">
@@ -49,6 +49,57 @@ keywords: Abhishek Kumar Indie Software Developer, Mr Kumar Abhishek, Mr Kumar, 
                                         <section>
                                                 <h3>What I am doing on <a href="https://github.com/mr-kumar-abhishek">github</a> these days....</h3>
                                                 <p>These days on <a href="https://github.com/mr-kumar-abhishek">github</a> I am mostly making, what you call it "software toys", its not prototype just tinkering over various languages and build tools and finding right fits for some various development work.</p>
+                                        </section>
+                                        {% assign total_orig = site.data.projects.featured.size | plus: site.data.projects.original.size %}
+                                        {% assign total_pub = total_orig | plus: site.data.projects.forks.size %}
+                                        <section class="mt-4">
+                                                <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2">
+                                                        <h3 class="mb-0">Latest Projects</h3>
+                                                        <a href="/projects/">Browse all {{ total_pub }} profile repositories &raquo;</a>
+                                                </div>
+                                                {% for project in site.data.projects.featured %}
+                                                <article class="card project-card mb-3">
+                                                        <div class="card-body">
+                                                                <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                                                                        <h4 class="card-title h5 mb-0">
+                                                                                <a href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">{{ project.name }}</a>
+                                                                        </h4>
+                                                                        <span class="text-muted small">{{ project.date }}</span>
+                                                                </div>
+                                                                <p class="text-muted small mb-2">{{ project.subtitle }}</p>
+                                                                <div class="project-badges mb-2">
+                                                                        {% for tech in project.stack %}
+                                                                        <span class="badge text-bg-light border text-dark me-1 mb-1">{{ tech }}</span>
+                                                                        {% endfor %}
+                                                                </div>
+                                                                <p class="card-text mb-2">{{ project.summary }}</p>
+                                                                <p class="small text-muted mb-2"><strong>Metrics:</strong> {{ project.metrics }}</p>
+                                                                <div class="d-flex flex-wrap gap-2">
+                                                                        <a class="btn btn-sm btn-outline-primary" href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                                                        {% if project.live_url %}
+                                                                        <a class="btn btn-sm btn-outline-dark" href="{{ project.live_url }}" target="_blank" rel="noopener noreferrer">Live Site</a>
+                                                                        {% endif %}
+                                                                        {% if project.cocomo_url %}
+                                                                        <a class="btn btn-sm btn-outline-secondary" href="{{ project.cocomo_url }}" target="_blank" rel="noopener noreferrer">COCOMO</a>
+                                                                        {% endif %}
+                                                                        {% if project.extra_url %}
+                                                                        <a class="btn btn-sm btn-outline-secondary" href="{{ project.extra_url }}" target="_blank" rel="noopener noreferrer">{{ project.extra_label }}</a>
+                                                                        {% endif %}
+                                                                </div>
+                                                        </div>
+                                                </article>
+                                                {% endfor %}
+                                                <div class="card project-card mb-3">
+                                                        <div class="card-body">
+                                                                <h4 class="h6 mb-2">More Recent Original Repositories</h4>
+                                                                <div class="d-flex flex-wrap gap-2 mb-2">
+                                                                        {% for project in site.data.projects.original limit:12 %}
+                                                                        <a class="badge text-bg-light border text-dark text-decoration-none p-2" href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">{{ project.name }} <span class="text-muted">({{ project.language }})</span></a>
+                                                                        {% endfor %}
+                                                                </div>
+                                                                <a class="small" href="/projects/">See all {{ total_orig }} original projects &amp; {{ site.data.projects.forks.size }} tracked forks ({{ total_pub }} public repos total) &raquo;</a>
+                                                        </div>
+                                                </div>
                                         </section>
                         </div>
                 </main>

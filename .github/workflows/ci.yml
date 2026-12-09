@@ -1,0 +1,44 @@
+name: Jekyll CI Build & Verification
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jekyll-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby & Bundler cache
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+
+      - name: Verify Gemfile and Bundler environment
+        run: |
+          ruby -v
+          bundle -v
+          bundle exec jekyll -v
+
+      - name: Build Jekyll site (strict front matter)
+        env:
+          JEKYLL_ENV: production
+          JEKYLL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PAGES_REPO_NWO: ${{ github.repository }}
+        run: bundle exec jekyll build --strict_front_matter --trace
+
+      - name: Verify rendered HTML, YAML, JSON-LD, XML feeds, projects & internal links
+        run: ruby scripts/verify_site.rb

@@ -1,0 +1,170 @@
+---
+layout: default
+title: Projects | Abhishek Kumar
+description: Complete catalog of all 101 public open-source repositories on Abhishek Kumar's GitHub profile — Rust, WebAssembly, C11, Ada, Alpine Linux, Python, JavaScript, PWAs, simulations, and upstream research forks.
+subject: Open-Source Software Projects
+apple-title: Projects | Abhishek Kumar
+app-name: Abhishek Kumar — Projects
+tweet-title: All Projects | Abhishek Kumar
+tweet-description: Complete catalog of all 101 public repositories on Mr-Kumar-Abhishek's GitHub profile, including Alestia, alpine-tui-desktop, alpine-os-ss-ranked, SpeedCo I, ada-rocket-simulation, shambala, and research forks.
+og-title: Projects | Abhishek Kumar
+og-url: /projects/
+canonical-url: /projects/
+keywords: Alestia, alpine-tui-desktop, alpine-os-ss-ranked, speedcoding, mpc-rs, Relativistic-Particle-Accelerator-Simulator, ada-rocket-simulation, shambala, smartphone-OS, mhq-reports, long-lat-clock, federated-rocket, Abhishek Kumar GitHub projects
+---
+{% assign featured_count = site.data.projects.featured | size %}
+{% assign original_extra_count = site.data.projects.original | size %}
+{% assign original_total = featured_count | plus: original_extra_count %}
+{% assign forks_count = site.data.projects.forks | size %}
+{% assign total_public = original_total | plus: forks_count %}
+
+<main>
+	<h1>All Projects</h1>
+	<p>Complete public repository catalog from <a href="https://github.com/Mr-Kumar-Abhishek" target="_blank" rel="noopener noreferrer">@Mr-Kumar-Abhishek</a> — spanning memory-safe Rust &amp; WebAssembly simulations, native C11 terminal desktop software, hardened Linux OS engineering, Ada/C/Python utilities, offline-first PWAs, and upstream research forks.</p>
+
+	<div class="project-summary-bar d-flex flex-wrap gap-2 mb-3">
+		<a class="badge text-bg-primary text-decoration-none p-2" href="#featured">{{ featured_count }} Featured</a>
+		<a class="badge text-bg-dark text-decoration-none p-2" href="#original">{{ original_total }} Original Projects</a>
+		<a class="badge text-bg-secondary text-decoration-none p-2" href="#forks">{{ forks_count }} Forks &amp; Research</a>
+		<span class="badge text-bg-light border text-dark p-2">{{ total_public }} Public Repos Total</span>
+	</div>
+
+	<div class="mb-4">
+		<label class="form-label small text-muted mb-1" for="project-filter">Filter all {{ total_public }} repositories</label>
+		<input id="project-filter" type="search" class="form-control form-control-sm" placeholder="Search by repository name, language (Rust, C, Ada, Python, JS...), or description..." autocomplete="off">
+		<div id="project-filter-count" class="form-text">Showing all {{ total_public }} repositories.</div>
+	</div>
+
+	<section id="featured" class="mb-5">
+		<h2 class="h3 mb-3">Featured Flagship Projects</h2>
+		{% for project in site.data.projects.featured %}
+		<article class="card project-card mb-4 project-item" data-search="{{ project.name | downcase }} {{ project.subtitle | downcase }} {{ project.stack | join: ' ' | downcase }} {{ project.summary | downcase }}">
+			<div class="card-body">
+				<div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+					<h3 class="card-title h4 mb-0">
+						<a href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">{{ project.name }}</a>
+					</h3>
+					<span class="text-muted small">{{ project.date }}</span>
+				</div>
+				<h4 class="card-subtitle h6 text-muted mb-2">{{ project.subtitle }}</h4>
+
+				<div class="project-badges mb-3">
+					{% for tech in project.stack %}
+					<span class="badge text-bg-light border text-dark me-1 mb-1">{{ tech }}</span>
+					{% endfor %}
+				</div>
+
+				<p class="card-text">{{ project.summary }}</p>
+
+				<ul class="project-highlights mb-3">
+					{% for item in project.highlights %}
+					<li>{{ item }}</li>
+					{% endfor %}
+				</ul>
+
+				<p class="small text-muted mb-3"><strong>Engineering Metrics:</strong> {{ project.metrics }}</p>
+
+				<div class="d-flex flex-wrap gap-2">
+					<a class="btn btn-sm btn-outline-primary" href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+					{% if project.live_url %}
+					<a class="btn btn-sm btn-outline-dark" href="{{ project.live_url }}" target="_blank" rel="noopener noreferrer">Live Site</a>
+					{% endif %}
+					{% if project.cocomo_url %}
+					<a class="btn btn-sm btn-outline-secondary" href="{{ project.cocomo_url }}" target="_blank" rel="noopener noreferrer">COCOMO Report</a>
+					{% endif %}
+					{% if project.extra_url %}
+					<a class="btn btn-sm btn-outline-secondary" href="{{ project.extra_url }}" target="_blank" rel="noopener noreferrer">{{ project.extra_label }}</a>
+					{% endif %}
+				</div>
+			</div>
+		</article>
+		{% endfor %}
+	</section>
+
+	<section id="original" class="mb-5">
+		<h2 class="h3 mb-3">More Original Projects ({{ original_extra_count }})</h2>
+		<div class="row g-3">
+			{% for project in site.data.projects.original %}
+			<div class="col-md-6 project-item" data-search="{{ project.name | downcase }} {{ project.language | downcase }} {{ project.summary | downcase }}">
+				<article class="card project-card h-100">
+					<div class="card-body d-flex flex-column">
+						<div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+							<h3 class="card-title h5 mb-0">
+								<a href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">{{ project.name }}</a>
+							</h3>
+							<span class="text-muted small">{{ project.date }}</span>
+						</div>
+						<div class="mb-2">
+							<span class="badge text-bg-light border text-dark">{{ project.language }}</span>
+						</div>
+						<p class="card-text flex-grow-1 mb-3">{{ project.summary }}</p>
+						<div class="d-flex flex-wrap gap-2">
+							<a class="btn btn-sm btn-outline-primary" href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+							{% if project.live_url %}
+							<a class="btn btn-sm btn-outline-dark" href="{{ project.live_url }}" target="_blank" rel="noopener noreferrer">Live Site</a>
+							{% endif %}
+							{% if project.release_url %}
+							<a class="btn btn-sm btn-outline-secondary" href="{{ project.release_url }}" target="_blank" rel="noopener noreferrer">{{ project.release_label }}</a>
+							{% endif %}
+						</div>
+					</div>
+				</article>
+			</div>
+			{% endfor %}
+		</div>
+	</section>
+
+	<section id="forks" class="mb-4">
+		<h2 class="h3 mb-2">Forks &amp; Tracked Upstream Research ({{ forks_count }})</h2>
+		<p class="text-muted small mb-3">Open-source forks and upstream references explored for systems research, simulation, reverse engineering, AI agents, and biosignal hardware.</p>
+		<div class="row g-3">
+			{% for project in site.data.projects.forks %}
+			<div class="col-md-6 project-item" data-search="{{ project.name | downcase }} {{ project.language | downcase }} {{ project.summary | downcase }} fork">
+				<article class="card project-card h-100">
+					<div class="card-body d-flex flex-column">
+						<div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+							<h3 class="card-title h6 mb-0">
+								<a href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">{{ project.name }}</a>
+							</h3>
+							<span class="text-muted small">{{ project.date }}</span>
+						</div>
+						<div class="mb-2">
+							<span class="badge text-bg-light border text-dark me-1">{{ project.language }}</span>
+							<span class="badge text-bg-secondary">Fork</span>
+						</div>
+						<p class="card-text small flex-grow-1 mb-2">{{ project.summary }}</p>
+						<div class="d-flex flex-wrap gap-2">
+							<a class="btn btn-sm btn-outline-primary" href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">Fork Repo</a>
+							{% if project.live_url %}
+							<a class="btn btn-sm btn-outline-secondary" href="{{ project.live_url }}" target="_blank" rel="noopener noreferrer">Website</a>
+							{% endif %}
+						</div>
+					</div>
+				</article>
+			</div>
+			{% endfor %}
+		</div>
+	</section>
+</main>
+
+<script>
+(function () {
+	var input = document.getElementById('project-filter');
+	var counter = document.getElementById('project-filter-count');
+	if (!input || !counter) return;
+	var items = Array.prototype.slice.call(document.querySelectorAll('.project-item'));
+	var total = items.length;
+	input.addEventListener('input', function () {
+		var q = input.value.trim().toLowerCase();
+		var shown = 0;
+		for (var i = 0; i < items.length; i++) {
+			var match = !q || (items[i].getAttribute('data-search') || '').indexOf(q) !== -1;
+			items[i].style.display = match ? '' : 'none';
+			if (match) shown++;
+		}
+		counter.textContent = q
+			? ('Showing ' + shown + ' of ' + total + ' repositories matching "' + input.value.trim() + '".')
+			: ('Showing all ' + total + ' repositories.');
+	});
+})();
+</script>
