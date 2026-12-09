@@ -58,4 +58,5 @@ exclude:
   - README.md
   - .gitpod.Dockerfile
   - .gitpod.yml
+  - scripts/
   - vendor/
