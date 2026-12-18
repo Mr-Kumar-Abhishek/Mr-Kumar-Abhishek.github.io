@@ -1,4 +1,21 @@
 featured:
+- name: c350
+  subtitle: Freestanding Bare-Metal Rust OS for the Motorola C350
+  date: '2026-12-18'
+  stack:
+  - Rust (#![no_std] / #![no_main])
+  - AArch64 & ARMv4T (Neptune)
+  - Bare-Metal RTOS
+  - GitHub Actions CI/CD
+  summary: 'A freestanding, zero-dependency bare-metal Rust operating system kernel and flashable firmware image modeled on the Motorola C350 hardware specifications (96x65 4,096-color CSTN LCD, 1 MB internal NOR flash, 2G GSM/GPRS Class 8, 16-voice polyphonic audio, Mini-USB AT interface, and 600 mAh Li-Ion PMU) across a 4-crate #![no_std] workspace with zero heap allocation.'
+  highlights:
+  - '4-crate #![no_std] workspace (c350-arch, c350-drivers, c350-kernel, c350-os) with zero external crates and custom linker scripts for AArch64 and Motorola Neptune ARM7TDMI-S (ARMv4T)'
+  - 'Static freestanding firmware image: 44,072 bytes raw binary strictly within the C350 1 MB internal NOR flash budget'
+  - 'RTOS microkernel (16-slot priority scheduler, lock-free EventQueue<32>, 1 kHz SysTimer) and CRC32 P2kFs flash store enforcing exact C350 quotas (100 contacts, 10/5/5 call logs, 25 voice tags)'
+  - 'Built-in 96x65 CSTN UI, iTAP predictive text, Mini-USB AT parser, SMS/EMS 5.0, WAP 1.2.1 browser, Organizer, 16-voice composer, and MotoGP / AstroSmash / Snood21'
+  metrics: 44,072 B / 1 MB Flash · 14 Unit Tests · Dual AArch64 & ARMv4T CI/CD
+  repo_url: https://github.com/Mr-Kumar-Abhishek/c350
+  live_url: https://mr-kumar-abhishek.github.io/c350/
 - name: Alestia
   subtitle: Memory-Safe Rust & WebAssembly Port of Celestia v1.7.0
   date: '2026-12-09'
