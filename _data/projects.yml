@@ -59,29 +59,6 @@ featured:
   cocomo_url: https://mr-kumar-abhishek.github.io/c300/cocomo.html
   extra_label: Markdown COCOMO
   extra_url: https://github.com/Mr-Kumar-Abhishek/c300/blob/main/docs/COCOMO-2000-REPORT.md
-- name: Alestia
-  subtitle: Memory-Safe Rust & WebAssembly Port of Celestia v1.7.0
-  date: '2026-12-09'
-  stack:
-  - Rust (Edition 2024)
-  - WebAssembly
-  - wgpu / WGSL
-  - Lua (piccolo)
-  summary: 'A clean, modular, Test-Driven Development (TDD) Rust re-engineering of the Celestia v1.7.0 real-time
-    3D astronomical visualization and space simulation engine across a 14-crate Cargo workspace with Tier-1 #![forbid(unsafe_code)]
-    crates, double-precision astrodynamics (VSOP87, TASS17, JPL DE, 128-bit R128), wgpu/WGSL shaders, sandboxed
-    .cel/.celx scripting, CLI asset compilers, and live WebAssembly browser bindings.'
-  highlights:
-  - '14-crate acyclic Cargo workspace with #![forbid(unsafe_code)] across Tier-1 domain crates'
-  - 17 WGSL shaders (PBR planets, atmospheres, rings, irradiance PSF stars, DSOs, warp mesh)
-  - 87.09% workspace line coverage verified via cargo llvm-cov across Linux, Windows, macOS & wasm32
-  - Full Basic/Intermediate COCOMO-81 & COCOMO II.2000 report (42.984 KSLOC, 117.97 PM / 92.33 PM)
-  metrics: 42.984 KSLOC · 87.09% CI Coverage · 117.97 PM (C81-I) / 92.33 PM (COCOMO II)
-  repo_url: https://github.com/Mr-Kumar-Abhishek/Alestia
-  live_url: https://mr-kumar-abhishek.github.io/Alestia/
-  cocomo_url: https://mr-kumar-abhishek.github.io/Alestia/cocomo.html
-  extra_label: Markdown COCOMO
-  extra_url: https://github.com/Mr-Kumar-Abhishek/Alestia/blob/master/docs/developer/07-COCOMO-REPORT.md
 - name: alpine-tui-desktop (os-desktop)
   subtitle: Native C11 ncursesw/panelw Full-OS Terminal Desktop Environment
   date: '2026-12-08'
