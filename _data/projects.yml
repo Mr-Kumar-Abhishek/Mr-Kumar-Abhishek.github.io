@@ -16,6 +16,26 @@ featured:
   metrics: 44,072 B / 1 MB Flash · 14 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/c350
   live_url: https://mr-kumar-abhishek.github.io/c350/
+- name: c300
+  subtitle: Rust #![no_std] OS & WebAssembly/Terminal Simulator for the Motorola C300
+  date: '2026-12-18'
+  stack:
+  - Rust (Edition 2024, #![no_std])
+  - WebAssembly (wasm32)
+  - ARMv4T / Thumbv4T CI
+  - GitHub Pages
+  summary: 'A 6-crate #![no_std] Rust operating system and interactive simulator modeled on the 2002 Motorola C300 (98x64 monochrome LCD, dual-band GSM 900/1800, i-Melody buzzer + VibraCall, 600 mAh Li-Ion battery, iTAP/multi-tap input, and 100-entry phonebook), featuring a terminal simulator, live browser WebAssembly port, and COCOMO-2000 analysis.'
+  highlights:
+  - '6-crate Cargo workspace (c300-hal, c300-kernel, c300-ui, c300-apps, c300-sim, c300-wasm) with #![deny(clippy::unwrap_used, clippy::expect_used)]'
+  - '8 built-in apps (Phonebook, Recent Calls, Messages/iTAP, Ring Styles, Games, Tools, WAP 2.0, Settings)'
+  - '25 TDD unit tests across all crates enforced in GitHub Actions CI alongside armv4t-none-eabi and thumbv4t-none-eabi cross-builds'
+  - 'Live WebAssembly browser port, Rust API docs, and COCOMO-2000 report deployed to GitHub Pages'
+  metrics: 6 Crates · 25 TDD Unit Tests · WASM + ARMv4T/Thumbv4T CI
+  repo_url: https://github.com/Mr-Kumar-Abhishek/c300
+  live_url: https://mr-kumar-abhishek.github.io/c300/
+  cocomo_url: https://mr-kumar-abhishek.github.io/c300/cocomo.html
+  extra_label: Markdown COCOMO
+  extra_url: https://github.com/Mr-Kumar-Abhishek/c300/blob/main/docs/COCOMO-2000-REPORT.md
 - name: Alestia
   subtitle: Memory-Safe Rust & WebAssembly Port of Celestia v1.7.0
   date: '2026-12-09'
