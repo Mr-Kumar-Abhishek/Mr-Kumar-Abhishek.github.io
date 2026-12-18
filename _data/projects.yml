@@ -142,6 +142,48 @@ featured:
   extra_label: Release v2.0-iso
   extra_url: https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/releases/tag/v2.0-iso
 original:
+- name: wasm-spider-solitaire
+  language: Rust / WebAssembly
+  date: '2026-12-19'
+  summary: Spider Solitaire (1-suit, 2-suit, and 4-suit) built in Rust and WebAssembly with mobile-friendly responsive controls, TDD suite, GDD, SDLC, and COCOMO 2000 report.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/wasm-spider-solitaire
+  live_url: https://mr-kumar-abhishek.github.io/wasm-spider-solitaire/
+- name: wasm-solitaire
+  language: Rust / WebAssembly
+  date: '2026-12-19'
+  summary: Klondike Solitaire built in Rust and WebAssembly with mobile-friendly responsive touch/click controls, TDD suite, GDD, SDLC, and COCOMO 2000 report.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/wasm-solitaire
+  live_url: https://mr-kumar-abhishek.github.io/wasm-solitaire/
+- name: wasm-pingpong
+  language: Rust / WebAssembly
+  date: '2026-12-19'
+  summary: Two-player simultaneous ping pong game in Rust and WebAssembly with dual Web Gamepad API controller support, keyboard fallback, and TDD suite.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/wasm-pingpong
+  live_url: https://mr-kumar-abhishek.github.io/wasm-pingpong/
+- name: wasm-football
+  language: Rust / WebAssembly
+  date: '2026-12-19'
+  summary: Two-player simultaneous arcade football game in Rust and WebAssembly with dual Web Gamepad API controller support, keyboard fallback, and TDD suite.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/wasm-football
+  live_url: https://mr-kumar-abhishek.github.io/wasm-football/
+- name: penta-chess
+  language: Rust / WebAssembly
+  date: '2026-12-19'
+  summary: Five-player 160-square pentagonal chess variant in Rust and WebAssembly with shareable PvP invite links, mobile-friendly UI, TDD suite, and COCOMO 2000 report.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/penta-chess
+  live_url: https://mr-kumar-abhishek.github.io/penta-chess/
+- name: quad-chess
+  language: Rust / WebAssembly
+  date: '2026-12-19'
+  summary: Four-player 160-square cross-board chess variant in Rust and WebAssembly with shareable PvP invite links, mobile-friendly UI, TDD suite, and COCOMO 2000 report.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/quad-chess
+  live_url: https://mr-kumar-abhishek.github.io/quad-chess/
+- name: tri-chess
+  language: Rust / WebAssembly
+  date: '2026-12-19'
+  summary: Three-player hexagonal chess variant in Rust and WebAssembly with shareable PvP invite links, mobile-friendly UI, TDD suite, GDD, SDLC, and COCOMO 2000 report.
+  repo_url: https://github.com/Mr-Kumar-Abhishek/tri-chess
+  live_url: https://mr-kumar-abhishek.github.io/tri-chess/
 - name: Mr-Kumar-Abhishek.github.io
   language: HTML / Jekyll
   date: '2026-12-09'
