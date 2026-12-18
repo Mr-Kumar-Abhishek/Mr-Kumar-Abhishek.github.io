@@ -1,4 +1,19 @@
 featured:
+- name: nokia1100
+  subtitle: Freestanding Bare-Metal Rust OS for the Nokia 1100 (DCT-4 Series 30)
+  date: '2026-12-19'
+  stack:
+  - Rust (no_std)
+  - ARM7TDMI / AArch64
+  - Bare-Metal
+  - CI/CD
+  summary: Freestanding bare-metal Rust operating system targeting the Nokia 1100 (RH-18 DCT-4 Series 30) hardware, with a 96x65 monochrome LCD driver, 4x4+Nav keypad matrix, piezoelectric buzzer/flasher/vibra HAL, dual-target AArch64 & ARMv4T builds, and 18 unit tests.
+  highlights:
+  - Real hardware-targeted bare-metal Rust kernel with MMIO drivers for PCD8548 96x65 LCD, keypad matrix, piezo tone synth, and dual-LED flashlight
+  - Compact 30,648 B / 2 MB Flash footprint with 18 unit tests and dual AArch64 + ARMv4T CI/CD workflows
+  metrics: 30,648 B / 2 MB Flash · 18 Unit Tests · Dual AArch64 & ARMv4T CI/CD
+  repo_url: https://github.com/Mr-Kumar-Abhishek/nokia1100
+  live_url: https://mr-kumar-abhishek.github.io/nokia1100/
 - name: nokia-6800
   subtitle: Freestanding Bare-Metal Rust OS for the Nokia 6800 (DCT-4)
   date: '2026-12-18'
