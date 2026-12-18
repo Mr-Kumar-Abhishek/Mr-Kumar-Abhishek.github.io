@@ -1,4 +1,24 @@
 featured:
+- name: nokia-6800
+  subtitle: Freestanding Bare-Metal Rust OS for the Nokia 6800 (DCT-4)
+  date: '2026-12-18'
+  stack:
+  - Rust (#![no_std] / #![no_main])
+  - AArch64 & ARMv4T (DCT-4)
+  - Bare-Metal RTOS + J2ME VM
+  - GitHub Actions CI/CD
+  summary: 'A freestanding, zero-dependency bare-metal Rust operating system kernel and flashable firmware image modeled on the Nokia 6800 (128x128 4,096-color CSTN LCD with 90-degree auto-rotation, fold-out butterfly QWERTY keyboard, 5 MB internal NOR flash, 2G GSM/GPRS Class 4, Stereo FM Radio, IrDA, Java MIDP 1.0 VM, Pop-Port AT interface, and 1000 mAh BLC-2 battery) across a 4-crate #![no_std] workspace.'
+  highlights:
+  - '4-crate #![no_std] workspace (n6800-arch, n6800-drivers, n6800-kernel, n6800-os) with zero external crates and linker scripts for AArch64 and Nokia DCT-4 UPP8M (ARMv4T)'
+  - 'Static freestanding firmware image: 70,464 bytes raw binary (1.34% of 5 MB internal NOR flash) with 19 passing unit tests'
+  - 'Butterfly QWERTY hinge driver with 90-degree Landscape LCD auto-rotation, 8 Series 40 Color Schemes, Stereo FM Radio (Pop-Port headset antenna), IrDA SIR, and Java MIDP 1.0 stack VM'
+  - 'COCOMO II.2000 Post-Architecture report: 3,612 SLOC · 12.07 PM (Nominal) / 18.10 PM (Embedded Bare-Metal)'
+  metrics: 70,464 B / 5 MB Flash · 19 Unit Tests · 12.07 PM / 18.10 PM (COCOMO II)
+  repo_url: https://github.com/Mr-Kumar-Abhishek/nokia-6800
+  live_url: https://mr-kumar-abhishek.github.io/nokia-6800/
+  cocomo_url: https://mr-kumar-abhishek.github.io/nokia-6800/cocomo.html
+  extra_label: Markdown COCOMO
+  extra_url: https://github.com/Mr-Kumar-Abhishek/nokia-6800/blob/main/docs/COCOMO-2000-REPORT.md
 - name: c350
   subtitle: Freestanding Bare-Metal Rust OS for the Motorola C350
   date: '2026-12-18'
@@ -16,6 +36,9 @@ featured:
   metrics: 44,072 B / 1 MB Flash · 14 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/c350
   live_url: https://mr-kumar-abhishek.github.io/c350/
+  cocomo_url: https://mr-kumar-abhishek.github.io/c350/cocomo.html
+  extra_label: Markdown COCOMO
+  extra_url: https://github.com/Mr-Kumar-Abhishek/c350/blob/main/docs/COCOMO-2000-REPORT.md
 - name: c300
   subtitle: Rust #![no_std] OS & WebAssembly/Terminal Simulator for the Motorola C300
   date: '2026-12-18'
