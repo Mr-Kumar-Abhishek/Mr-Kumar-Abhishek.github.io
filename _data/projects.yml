@@ -1,27 +1,81 @@
 featured:
-- name: Alestia
-  subtitle: Memory-Safe Rust & WebAssembly Port of Celestia v1.7.0
-  date: '2026-12-09'
+- name: nokia-6800
+  subtitle: Freestanding Bare-Metal Rust OS for the Nokia 6800 (DCT-4)
+  date: '2026-12-18'
   stack:
-  - Rust (Edition 2024)
-  - WebAssembly
-  - wgpu / WGSL
-  - Lua (piccolo)
-  summary: 'A clean, modular, Test-Driven Development (TDD) Rust re-engineering of the Celestia v1.7.0 real-time
-    3D astronomical visualization and space simulation engine across a 14-crate Cargo workspace with Tier-1 #![forbid(unsafe_code)]
-    crates, double-precision astrodynamics (VSOP87, TASS17, JPL DE, 128-bit R128), wgpu/WGSL shaders, sandboxed
-    .cel/.celx scripting, CLI asset compilers, and live WebAssembly browser bindings.'
+  - Rust (#![no_std] / #![no_main])
+  - AArch64 & ARMv4T (DCT-4)
+  - Bare-Metal RTOS + J2ME VM
+  - GitHub Actions CI/CD
+  summary: 'A freestanding, zero-dependency bare-metal Rust operating system kernel and flashable firmware image modeled on the Nokia 6800 (128x128 4,096-color CSTN LCD with 90-degree auto-rotation, fold-out butterfly QWERTY keyboard, 5 MB internal NOR flash, 2G GSM/GPRS Class 4, Stereo FM Radio, IrDA, Java MIDP 1.0 VM, Pop-Port AT interface, and 1000 mAh BLC-2 battery) across a 4-crate #![no_std] workspace.'
   highlights:
-  - '14-crate acyclic Cargo workspace with #![forbid(unsafe_code)] across Tier-1 domain crates'
-  - 17 WGSL shaders (PBR planets, atmospheres, rings, irradiance PSF stars, DSOs, warp mesh)
-  - 87.09% workspace line coverage verified via cargo llvm-cov across Linux, Windows, macOS & wasm32
-  - Full Basic/Intermediate COCOMO-81 & COCOMO II.2000 report (42.984 KSLOC, 117.97 PM / 92.33 PM)
-  metrics: 42.984 KSLOC · 87.09% CI Coverage · 117.97 PM (C81-I) / 92.33 PM (COCOMO II)
-  repo_url: https://github.com/Mr-Kumar-Abhishek/Alestia
-  live_url: https://mr-kumar-abhishek.github.io/Alestia/
-  cocomo_url: https://mr-kumar-abhishek.github.io/Alestia/cocomo.html
+  - '4-crate #![no_std] workspace (n6800-arch, n6800-drivers, n6800-kernel, n6800-os) with zero external crates and linker scripts for AArch64 and Nokia DCT-4 UPP8M (ARMv4T)'
+  - 'Static freestanding firmware image: 70,464 bytes raw binary (1.34% of 5 MB internal NOR flash) with 19 passing unit tests'
+  - 'Butterfly QWERTY hinge driver with 90-degree Landscape LCD auto-rotation, 8 Series 40 Color Schemes, Stereo FM Radio (Pop-Port headset antenna), IrDA SIR, and Java MIDP 1.0 stack VM'
+  - 'COCOMO II.2000 Post-Architecture report: 3,612 SLOC · 12.07 PM (Nominal) / 18.10 PM (Embedded Bare-Metal)'
+  metrics: 70,464 B / 5 MB Flash · 19 Unit Tests · 12.07 PM / 18.10 PM (COCOMO II)
+  repo_url: https://github.com/Mr-Kumar-Abhishek/nokia-6800
+  live_url: https://mr-kumar-abhishek.github.io/nokia-6800/
+  cocomo_url: https://mr-kumar-abhishek.github.io/nokia-6800/cocomo.html
   extra_label: Markdown COCOMO
-  extra_url: https://github.com/Mr-Kumar-Abhishek/Alestia/blob/master/docs/developer/07-COCOMO-REPORT.md
+  extra_url: https://github.com/Mr-Kumar-Abhishek/nokia-6800/blob/main/docs/COCOMO-2000-REPORT.md
+- name: c350
+  subtitle: Freestanding Bare-Metal Rust OS for the Motorola C350
+  date: '2026-12-18'
+  stack:
+  - Rust (#![no_std] / #![no_main])
+  - AArch64 & ARMv4T (Neptune)
+  - Bare-Metal RTOS
+  - GitHub Actions CI/CD
+  summary: 'A freestanding, zero-dependency bare-metal Rust operating system kernel and flashable firmware image modeled on the Motorola C350 hardware specifications (96x65 4,096-color CSTN LCD, 1 MB internal NOR flash, 2G GSM/GPRS Class 8, 16-voice polyphonic audio, Mini-USB AT interface, and 600 mAh Li-Ion PMU) across a 4-crate #![no_std] workspace with zero heap allocation.'
+  highlights:
+  - '4-crate #![no_std] workspace (c350-arch, c350-drivers, c350-kernel, c350-os) with zero external crates and custom linker scripts for AArch64 and Motorola Neptune ARM7TDMI-S (ARMv4T)'
+  - 'Static freestanding firmware image: 44,072 bytes raw binary strictly within the C350 1 MB internal NOR flash budget'
+  - 'RTOS microkernel (16-slot priority scheduler, lock-free EventQueue<32>, 1 kHz SysTimer) and CRC32 P2kFs flash store enforcing exact C350 quotas (100 contacts, 10/5/5 call logs, 25 voice tags)'
+  - 'Built-in 96x65 CSTN UI, iTAP predictive text, Mini-USB AT parser, SMS/EMS 5.0, WAP 1.2.1 browser, Organizer, 16-voice composer, and MotoGP / AstroSmash / Snood21'
+  metrics: 44,072 B / 1 MB Flash · 14 Unit Tests · Dual AArch64 & ARMv4T CI/CD
+  repo_url: https://github.com/Mr-Kumar-Abhishek/c350
+  live_url: https://mr-kumar-abhishek.github.io/c350/
+  cocomo_url: https://mr-kumar-abhishek.github.io/c350/cocomo.html
+  extra_label: Markdown COCOMO
+  extra_url: https://github.com/Mr-Kumar-Abhishek/c350/blob/main/docs/COCOMO-2000-REPORT.md
+- name: c300
+  subtitle: Rust #![no_std] OS & WebAssembly/Terminal Simulator for the Motorola C300
+  date: '2026-12-18'
+  stack:
+  - Rust (Edition 2024, #![no_std])
+  - WebAssembly (wasm32)
+  - ARMv4T / Thumbv4T CI
+  - GitHub Pages
+  summary: 'A 6-crate #![no_std] Rust operating system and interactive simulator modeled on the 2002 Motorola C300 (98x64 monochrome LCD, dual-band GSM 900/1800, i-Melody buzzer + VibraCall, 600 mAh Li-Ion battery, iTAP/multi-tap input, and 100-entry phonebook), featuring a terminal simulator, live browser WebAssembly port, and COCOMO-2000 analysis.'
+  highlights:
+  - '6-crate Cargo workspace (c300-hal, c300-kernel, c300-ui, c300-apps, c300-sim, c300-wasm) with #![deny(clippy::unwrap_used, clippy::expect_used)]'
+  - '8 built-in apps (Phonebook, Recent Calls, Messages/iTAP, Ring Styles, Games, Tools, WAP 2.0, Settings)'
+  - '25 TDD unit tests across all crates enforced in GitHub Actions CI alongside armv4t-none-eabi and thumbv4t-none-eabi cross-builds'
+  - 'Live WebAssembly browser port, Rust API docs, and COCOMO-2000 report deployed to GitHub Pages'
+  metrics: 6 Crates · 25 TDD Unit Tests · WASM + ARMv4T/Thumbv4T CI
+  repo_url: https://github.com/Mr-Kumar-Abhishek/c300
+  live_url: https://mr-kumar-abhishek.github.io/c300/
+  cocomo_url: https://mr-kumar-abhishek.github.io/c300/cocomo.html
+  extra_label: Markdown COCOMO
+  extra_url: https://github.com/Mr-Kumar-Abhishek/c300/blob/main/docs/COCOMO-2000-REPORT.md
+- name: speedcoding
+  subtitle: Rust Implementation of the 1953 IBM 701 Speedcoding System (SpeedCo I)
+  date: '2026-11-22'
+  stack:
+  - Rust
+  - IBM 701 Architecture
+  - Floating-Point Interpreter
+  - GitHub Pages
+  summary: 'A clean Rust implementation of John Backus’s historic 1953 IBM 701 Speedcoding System (SpeedCo I) — one of the earliest high-level floating-point programming systems created for scientific computing.'
+  highlights:
+  - 'Faithful Rust implementation of the 1953 IBM 701 Speedcoding I instruction set and floating-point execution model'
+  - 'Published release SpeedCo I v0.1.0 with interactive documentation on GitHub Pages'
+  metrics: Release v0.1.0 · IBM 701 SpeedCo I · Rust
+  repo_url: https://github.com/Mr-Kumar-Abhishek/speedcoding
+  live_url: https://mr-kumar-abhishek.github.io/speedcoding/
+  extra_label: Release v0.1.0
+  extra_url: https://github.com/Mr-Kumar-Abhishek/speedcoding/releases/tag/v0.1.0
 - name: alpine-tui-desktop (os-desktop)
   subtitle: Native C11 ncursesw/panelw Full-OS Terminal Desktop Environment
   date: '2026-12-08'
@@ -84,14 +138,6 @@ original:
   date: '2026-11-22'
   summary: A test port of MPC
   repo_url: https://github.com/Mr-Kumar-Abhishek/mpc-rs
-- name: speedcoding
-  language: Rust
-  date: '2026-11-22'
-  summary: Rust implementation of the 1953 IBM 701 Speedcoding System (SpeedCo I)
-  repo_url: https://github.com/Mr-Kumar-Abhishek/speedcoding
-  live_url: https://mr-kumar-abhishek.github.io/speedcoding/
-  release_label: Release v0.1.0
-  release_url: https://github.com/Mr-Kumar-Abhishek/speedcoding/releases/tag/v0.1.0
 - name: Relativistic-Particle-Accelerator-Simulator
   language: Rust
   date: '2026-11-19'
