@@ -59,6 +59,23 @@ featured:
   cocomo_url: https://mr-kumar-abhishek.github.io/c300/cocomo.html
   extra_label: Markdown COCOMO
   extra_url: https://github.com/Mr-Kumar-Abhishek/c300/blob/main/docs/COCOMO-2000-REPORT.md
+- name: speedcoding
+  subtitle: Rust Implementation of the 1953 IBM 701 Speedcoding System (SpeedCo I)
+  date: '2026-11-22'
+  stack:
+  - Rust
+  - IBM 701 Architecture
+  - Floating-Point Interpreter
+  - GitHub Pages
+  summary: 'A clean Rust implementation of John Backus’s historic 1953 IBM 701 Speedcoding System (SpeedCo I) — one of the earliest high-level floating-point programming systems created for scientific computing.'
+  highlights:
+  - 'Faithful Rust implementation of the 1953 IBM 701 Speedcoding I instruction set and floating-point execution model'
+  - 'Published release SpeedCo I v0.1.0 with interactive documentation on GitHub Pages'
+  metrics: Release v0.1.0 · IBM 701 SpeedCo I · Rust
+  repo_url: https://github.com/Mr-Kumar-Abhishek/speedcoding
+  live_url: https://mr-kumar-abhishek.github.io/speedcoding/
+  extra_label: Release v0.1.0
+  extra_url: https://github.com/Mr-Kumar-Abhishek/speedcoding/releases/tag/v0.1.0
 - name: alpine-tui-desktop (os-desktop)
   subtitle: Native C11 ncursesw/panelw Full-OS Terminal Desktop Environment
   date: '2026-12-08'
@@ -121,14 +138,6 @@ original:
   date: '2026-11-22'
   summary: A test port of MPC
   repo_url: https://github.com/Mr-Kumar-Abhishek/mpc-rs
-- name: speedcoding
-  language: Rust
-  date: '2026-11-22'
-  summary: Rust implementation of the 1953 IBM 701 Speedcoding System (SpeedCo I)
-  repo_url: https://github.com/Mr-Kumar-Abhishek/speedcoding
-  live_url: https://mr-kumar-abhishek.github.io/speedcoding/
-  release_label: Release v0.1.0
-  release_url: https://github.com/Mr-Kumar-Abhishek/speedcoding/releases/tag/v0.1.0
 - name: Relativistic-Particle-Accelerator-Simulator
   language: Rust
   date: '2026-11-19'
