@@ -182,6 +182,54 @@ featured:
   extra_label: Release v2.0-iso
   extra_url: https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/releases/tag/v2.0-iso
 original:
+- name: matarakan
+  language: Rust / WebAssembly
+  date: '2026-12-27'
+  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for Matara Kan (@MataraKan) under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000 report (1,180 Code SLOC).
+  repo_url: https://github.com/cyberia-org/matarakan
+  live_url: https://cyberia-org.github.io/matarakan/
+  release_url: https://cyberia-org.github.io/matarakan/cocomo.html
+  release_label: COCOMO Report
+- name: shabeltonya
+  language: Rust / WebAssembly
+  date: '2026-12-27'
+  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for Shabel Tonya (@ShabelTonya) under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000 report (1,181 Code SLOC).
+  repo_url: https://github.com/cyberia-org/shabeltonya
+  live_url: https://cyberia-org.github.io/shabeltonya/
+  release_url: https://cyberia-org.github.io/shabeltonya/cocomo.html
+  release_label: COCOMO Report
+- name: nahyunworld0
+  language: Rust / WebAssembly
+  date: '2026-12-27'
+  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for Nahyunworld (@nahyunworld0) under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000 report (1,130 Code SLOC).
+  repo_url: https://github.com/cyberia-org/nahyunworld0
+  live_url: https://cyberia-org.github.io/nahyunworld0/
+  release_url: https://cyberia-org.github.io/nahyunworld0/cocomo.html
+  release_label: COCOMO Report
+- name: embr
+  language: Rust / WebAssembly
+  date: '2026-12-27'
+  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for Embr (@Embr) under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000 report (1,155 Code SLOC).
+  repo_url: https://github.com/cyberia-org/embr
+  live_url: https://cyberia-org.github.io/embr/
+  release_url: https://cyberia-org.github.io/embr/cocomo.html
+  release_label: COCOMO Report
+- name: yuy-ix
+  language: Rust / WebAssembly
+  date: '2026-12-27'
+  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for YUY (@YUY_IX) under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000 report (1,161 Code SLOC).
+  repo_url: https://github.com/cyberia-org/yuy-ix
+  live_url: https://cyberia-org.github.io/yuy-ix/
+  release_url: https://cyberia-org.github.io/yuy-ix/cocomo.html
+  release_label: COCOMO Report
+- name: squchanvt
+  language: Rust / WebAssembly
+  date: '2026-12-27'
+  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for SquChanVT (@SquChanVT) under cyberia-org with Space Cat Nebula theme, searchable VODs, localStorage watchlist, and COCOMO II.2000 report (1,166 Code SLOC).
+  repo_url: https://github.com/cyberia-org/squchanvt
+  live_url: https://cyberia-org.github.io/squchanvt/
+  release_url: https://cyberia-org.github.io/squchanvt/cocomo.html
+  release_label: COCOMO Report
 - name: wasm-spider-solitaire
   language: Rust / WebAssembly
   date: '2026-12-19'
