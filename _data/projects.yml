@@ -1,4 +1,44 @@
 featured:
+- name: sony-ericsson-t68i
+  subtitle: Freestanding Micro-Kernel Rust OS for the Sony Ericsson T68i
+  date: '2026-12-27'
+  stack:
+  - Rust (#![no_std] / #![no_main])
+  - AArch64 & ARMv4T (Ericsson)
+  - Micro-Kernel OS
+  - GitHub Actions CI/CD
+  summary: 'A freestanding, zero-dependency micro-kernel operating system and bare-metal firmware image modeled on the 2002 Arctic Blue Sony Ericsson T68i (101x80 256-color STN LCD, 5-way joystick, optional clip-on MCA-25 CommuniCam VGA camera, 1 MB shared dynamic NOR flash, tri-band GSM/GPRS Class 4/HSCSD/MMS, Bluetooth 1.0b, IrDA, monophonic audio + Composer, and 700 mAh BST-14 battery) across a 4-crate #![no_std] workspace.'
+  highlights:
+  - '4-crate #![no_std] workspace (t68i-arch, t68i-kernel, t68i-drivers, t68i-os) with zero external crates, zero WASM, and linker scripts for AArch64 and Ericsson ARM7TDMI (ARMv4T)'
+  - 'Static freestanding firmware image: 4,124 bytes raw binary (0.39% of 1 MB internal NOR flash) with 19 passing unit & micro-kernel integration tests'
+  - 'Capability micro-kernel (128 KB SRAM budget, bounded FIFO IPC, 1 kHz timer, T68Fs enforcing 500x8 contacts, 10/10/10 call logs, 300 events, and 1,000s voice memo) with auto game pause/resume on incoming Photo Call'
+  - 'COCOMO II.2000 Post-Architecture report: 1,986 SLOC · 6.25 PM (Nominal) / 2.76 PM (Classical) / 1.17 PM (AI-Tools)'
+  metrics: 4,124 B / 1 MB Flash · 19 Unit Tests · Dual AArch64 & ARMv4T CI/CD
+  repo_url: https://github.com/Mr-Kumar-Abhishek/sony-ericsson-t68i
+  live_url: https://mr-kumar-abhishek.github.io/sony-ericsson-t68i/
+  cocomo_url: https://mr-kumar-abhishek.github.io/sony-ericsson-t68i/#cocomo
+  extra_label: Markdown COCOMO
+  extra_url: https://github.com/Mr-Kumar-Abhishek/sony-ericsson-t68i/blob/main/docs/COCOMO-2000-REPORT.md
+- name: moto-razr-v3
+  subtitle: Freestanding Micro-Kernel Rust OS for the Motorola RAZR V3
+  date: '2026-12-27'
+  stack:
+  - Rust (#![no_std] / #![no_main])
+  - AArch64 & ARMv4T (Neptune)
+  - Micro-Kernel OS
+  - GitHub Actions CI/CD
+  summary: 'A freestanding, zero-dependency micro-kernel operating system and bare-metal firmware image modeled on the 2004 Motorola RAZR V3 clamshell (176x220 262K TFT main LCD + 96x80 65K external CLI, 13.9 mm anodized aluminum chassis with blue EL etched keypad, rear VGA 0.3 MP 4x zoom camera with closed-lid selfie mirror, 5.5 MB NOR flash, quad-band GSM/GPRS Class 10, Bluetooth 1.2 OBEX, Mini-USB, 24-voice/MP3 audio, and 680 mAh BA700 PMU) across a 4-crate #![no_std] workspace.'
+  highlights:
+  - '4-crate #![no_std] workspace (razr-arch, razr-kernel, razr-drivers, razr-os) with zero external crates, zero WASM, and linker scripts for AArch64 and Motorola Neptune ARM7TDMI-S (ARMv4T)'
+  - 'Static freestanding firmware image: 9,616 bytes raw binary (0.17% of 5.5 MB internal NOR flash) with 19 passing unit & micro-kernel integration tests'
+  - 'Capability micro-kernel (256 KB SRAM budget, bounded FIFO IPC, IRQ ring, 1 kHz timer, P2kFs) isolating Compositor, Telephony, CameraMedia, Connectivity, and Apps servers'
+  - 'COCOMO II.2000 Post-Architecture report: 2,036 SLOC · 6.43 PM (Nominal) / 2.83 PM (Classical) / 1.20 PM (AI-Tools)'
+  metrics: 9,616 B / 5.5 MB Flash · 19 Unit Tests · Dual AArch64 & ARMv4T CI/CD
+  repo_url: https://github.com/Mr-Kumar-Abhishek/moto-razr-v3
+  live_url: https://mr-kumar-abhishek.github.io/moto-razr-v3/
+  cocomo_url: https://mr-kumar-abhishek.github.io/moto-razr-v3/#cocomo
+  extra_label: Markdown COCOMO
+  extra_url: https://github.com/Mr-Kumar-Abhishek/moto-razr-v3/blob/main/docs/COCOMO-2000-REPORT.md
 - name: nokia1100
   subtitle: Freestanding Bare-Metal Rust OS for the Nokia 1100 (DCT-4 Series 30)
   date: '2026-12-19'
