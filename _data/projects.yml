@@ -1,5 +1,35 @@
 ---
 featured:
+- name: samsung-n500
+  subtitle: Freestanding Bare-Metal & WASM Rust OS for the 2002 Samsung N500
+  date: '2026-12-29'
+  stack:
+  - Rust (#![no_std] / #![no_main])
+  - AArch64 & ARMv4T
+  - WebAssembly (wasm32)
+  - GitHub Actions CI/CD
+  summary: 'A freestanding, zero-dependency bare-metal operating system, interactive
+    128x64 terminal simulator, and WebAssembly browser emulator written in Rust modeled
+    strictly on the 2002 Samsung N500 (128x64 monochrome graphic LCD with blue backlighting,
+    5-color status LED, analog & digital clock, dynamic font size, dual-band GSM 900/1800
+    + CSD WAP 1.1, 1 MB NOR flash / 128 KB SRAM, 100-entry phonebook with speed dial,
+    10/10/10 call logs, 30 SMS with Picture Messaging & templates, T9 predictive text,
+    Organizer + Alarm, Space Dodger & Mole Whack games, monophonic audio + vibration,
+    and removable Li-Ion 120h/3.5h battery across Silver, Black, Dark Gray, and Sky
+    Blue casings).'
+  highlights:
+  - 6-crate zero-dependency workspace (n500-arch, n500-drivers, n500-kernel, n500-os,
+    n500-sim, n500-wasm) with AArch64 & ARMv4T bare-metal linker scripts
+  - 'Static bare-metal firmware image: 30,928 / 1,048,576 bytes (2.95% of 1 MB flash)
+    with 12 passing unit tests and interactive 128x64 terminal simulator (n500-sim)'
+  - 'Zero-CDN #![no_std] WebAssembly browser emulator with 5-color LED, analog/digital
+    clock, and Silver/Black/Dark Gray/Sky Blue casing themes'
+  - 'COCOMO II.2000 report: 3,492 measured SLOC (3.4920 KSLOC) · 11.63 PM Nominal
+    / 8.01 Months TDEV'
+  metrics: 30,928 B / 1 MB Flash · 12 Unit Tests · Bare-Metal + WASM CI/CD
+  repo_url: https://github.com/Mr-Kumar-Abhishek/samsung-n500
+  live_url: https://mr-kumar-abhishek.github.io/samsung-n500/
+  cocomo_url: https://mr-kumar-abhishek.github.io/samsung-n500/cocomo.html
 - name: siemens-c11
   subtitle: Freestanding Bare-Metal & WASM Rust OS for the 1998 Siemens C11
   date: '2026-12-29'
