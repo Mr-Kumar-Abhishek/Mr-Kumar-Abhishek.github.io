@@ -1,91 +1,92 @@
 ---
 featured:
 - name: samsung-n500
-  subtitle: Freestanding Bare-Metal & WASM Rust OS for the 2002 Samsung N500
+  subtitle: Freestanding Micro-Kernel Rust OS for the 2002 Samsung N500
   date: '2026-12-29'
   stack:
-  - Rust (#![no_std] / #![no_main])
+  - 'Rust (#![no_std] / #![no_main])'
   - AArch64 & ARMv4T
-  - WebAssembly (wasm32)
+  - Micro-Kernel OS
   - GitHub Actions CI/CD
-  summary: 'A freestanding, zero-dependency bare-metal operating system, interactive
-    128x64 terminal simulator, and WebAssembly browser emulator written in Rust modeled
-    strictly on the 2002 Samsung N500 (128x64 monochrome graphic LCD with blue backlighting,
-    5-color status LED, analog & digital clock, dynamic font size, dual-band GSM 900/1800
-    + CSD WAP 1.1, 1 MB NOR flash / 128 KB SRAM, 100-entry phonebook with speed dial,
-    10/10/10 call logs, 30 SMS with Picture Messaging & templates, T9 predictive text,
-    Organizer + Alarm, Space Dodger & Mole Whack games, monophonic audio + vibration,
-    and removable Li-Ion 120h/3.5h battery across Silver, Black, Dark Gray, and Sky
-    Blue casings).'
+  summary: A freestanding, zero-dependency micro-kernel operating system and bare-metal
+    firmware image modeled strictly on the 2002 Samsung N500 (128x64 monochrome graphic
+    LCD with blue backlighting, 5-color status LED, analog & digital clock, dynamic
+    font size, dual-band GSM 900/1800 + CSD WAP 1.1, 1 MB NOR flash / 128 KB SRAM,
+    100-entry phonebook with speed dial, 10/10/10 call logs, 30 SMS with Picture Messaging
+    & templates, T9 predictive text, Organizer + Alarm, Space Dodger & Mole Whack
+    games, monophonic audio + vibration, and removable Li-Ion 120h/3.5h battery).
   highlights:
-  - 6-crate zero-dependency workspace (n500-arch, n500-drivers, n500-kernel, n500-os,
-    n500-sim, n500-wasm) with AArch64 & ARMv4T bare-metal linker scripts
-  - 'Static bare-metal firmware image: 30,928 / 1,048,576 bytes (2.95% of 1 MB flash)
-    with 12 passing unit tests and interactive 128x64 terminal simulator (n500-sim)'
-  - 'Zero-CDN #![no_std] WebAssembly browser emulator with 5-color LED, analog/digital
-    clock, and Silver/Black/Dark Gray/Sky Blue casing themes'
-  - 'COCOMO II.2000 report: 3,492 measured SLOC (3.4920 KSLOC) · 11.63 PM Nominal
-    / 8.01 Months TDEV'
-  metrics: 30,928 B / 1 MB Flash · 12 Unit Tests · Bare-Metal + WASM CI/CD
+  - '4-crate #![no_std] workspace (n500-arch, n500-drivers, n500-kernel, n500-os)
+    with zero external crates, zero WASM, and AArch64 & ARMv4T linker scripts'
+  - 'Static freestanding firmware image: 31,296 / 1,048,576 bytes (2.98% of 1 MB flash)
+    with 15 passing unit & micro-kernel integration tests'
+  - Capability micro-kernel (128 KB SRAM budget, bounded FIFO IPC, IRQ ring, RTC/alarm
+    timer, N500Fs) with 5 isolated servers and auto game pause/resume on incoming
+    call
+  - 'COCOMO II.2000 report: 3,385 measured SLOC (3.3850 KSLOC) · 11.24 PM Nominal
+    / 7.92 Months TDEV'
+  metrics: 31,296 B / 1 MB Flash · 15 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/samsung-n500
   live_url: https://mr-kumar-abhishek.github.io/samsung-n500/
-  cocomo_url: https://mr-kumar-abhishek.github.io/samsung-n500/cocomo.html
+  cocomo_url: https://mr-kumar-abhishek.github.io/samsung-n500/#cocomo
 - name: siemens-c11
-  subtitle: Freestanding Bare-Metal & WASM Rust OS for the 1998 Siemens C11
+  subtitle: Freestanding Micro-Kernel Rust OS for the 1998 Siemens C11
   date: '2026-12-29'
   stack:
-  - Rust (#![no_std] / #![no_main])
+  - 'Rust (#![no_std] / #![no_main])'
   - AArch64 & ARMv4T
-  - WebAssembly (wasm32)
+  - Micro-Kernel OS
   - GitHub Actions CI/CD
-  summary: 'A freestanding, zero-dependency bare-metal operating system, interactive
-    terminal simulator, and WebAssembly browser emulator written in Rust modeled strictly
-    on the 1998 Siemens C11 (single-band 2G GSM 1800 / DCS 1800 MHz + Mini-SIM, 3x12
-    alphanumeric monochrome LCD with fixed status icons, 512 KB NOR flash / 64 KB
-    SRAM, 50-entry phonebook, 5 dialed / 4 received / 4 missed call logs, 15 SMS with
-    classic multi-tap, 20 languages, monophonic buzzer, removable 700 mAh Ni-MH 80h/5h
-    battery, Blue/Red/Grey casing, and no clock/alarm, vibration, or games).'
+  summary: A freestanding, zero-dependency micro-kernel operating system and bare-metal
+    firmware image modeled strictly on the 1998 Siemens C11 (single-band 2G GSM 1800
+    / DCS 1800 MHz + Mini-SIM, 3x12 alphanumeric monochrome LCD with fixed status
+    icons, 512 KB NOR flash / 64 KB SRAM, 50-entry phonebook, 5 dialed / 4 received
+    / 4 missed call logs, 15 SMS with classic multi-tap, 20 languages, monophonic
+    buzzer, removable 700 mAh Ni-MH 80h/5h battery, Blue/Red/Grey casing, and no clock/alarm,
+    vibration, or games).
   highlights:
-  - 6-crate zero-dependency workspace (c11-arch, c11-drivers, c11-kernel, c11-os,
-    c11-sim, c11-wasm) with AArch64 & ARMv4T bare-metal linker scripts
-  - 'Static bare-metal firmware image: 29,520 / 524,288 bytes (5.63% of 512 KB flash)
-    with 14 passing unit tests and interactive terminal simulator (c11-sim)'
-  - 'Zero-CDN #![no_std] WebAssembly browser emulator with Blue/Red/Grey casing themes
-    and live GitHub Pages deployment'
-  - 'COCOMO II.2000 report: 3,327 measured SLOC (3.3270 KSLOC) · 11.03 PM Nominal
-    / 7.87 Months TDEV'
-  metrics: 29,520 B / 512 KB Flash · 14 Unit Tests · Bare-Metal + WASM CI/CD
+  - '4-crate #![no_std] workspace (c11-arch, c11-drivers, c11-kernel, c11-os) with
+    zero external crates, zero WASM, and AArch64 & ARMv4T linker scripts'
+  - 'Static freestanding firmware image: 29,680 / 524,288 bytes (5.66% of 512 KB flash)
+    with 17 passing unit & micro-kernel integration tests'
+  - Capability micro-kernel (64 KB SRAM budget, bounded FIFO IPC, IRQ ring, monotonic
+    timer, C11Fs) isolating Display/Keypad, GSM 1800 Telephony, SMS, and Power/Storage
+    servers
+  - 'COCOMO II.2000 report: 3,110 measured SLOC (3.1100 KSLOC) · 10.24 PM Nominal
+    / 7.69 Months TDEV'
+  metrics: 29,680 B / 512 KB Flash · 17 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/siemens-c11
   live_url: https://mr-kumar-abhishek.github.io/siemens-c11/
-  cocomo_url: https://mr-kumar-abhishek.github.io/siemens-c11/cocomo.html
+  cocomo_url: https://mr-kumar-abhishek.github.io/siemens-c11/#cocomo
 - name: siemens-c10
-  subtitle: Freestanding Bare-Metal & WASM Rust OS for the 1998 Siemens C10
+  subtitle: Freestanding Micro-Kernel Rust OS for the 1998 Siemens C10
   date: '2026-12-29'
   stack:
-  - Rust (#![no_std] / #![no_main])
+  - 'Rust (#![no_std] / #![no_main])'
   - AArch64 & ARMv4T
-  - WebAssembly (wasm32)
+  - Micro-Kernel OS
   - GitHub Actions CI/CD
-  summary: 'A freestanding, zero-dependency bare-metal operating system, interactive
-    terminal simulator, and WebAssembly browser emulator written in Rust modeled strictly
-    on the 1998 Siemens C10 (3x12 alphanumeric monochrome LCD with fixed status icons,
-    single-band 2G GSM 900 + Mini-SIM, 512 KB NOR flash / 64 KB SRAM, 50-entry phonebook,
-    5 dialed / 4 received / 4 missed call logs, 15 SMS with classic multi-tap, 20 languages,
-    monophonic buzzer, removable 700 mAh Ni-MH 80h/5h battery, Blue/Red/Grey casing,
-    and no clock/alarm, vibration, or games).'
+  summary: A freestanding, zero-dependency micro-kernel operating system and bare-metal
+    firmware image modeled strictly on the 1998 Siemens C10 (single-band 2G GSM 900
+    + Mini-SIM, 3x12 alphanumeric monochrome LCD with fixed status icons, 512 KB NOR
+    flash / 64 KB SRAM, 50-entry phonebook, 5 dialed / 4 received / 4 missed call
+    logs, 15 SMS with classic multi-tap, 20 languages, monophonic buzzer, removable
+    700 mAh Ni-MH 80h/5h battery, Blue/Red/Grey casing, and no clock/alarm, vibration,
+    or games).
   highlights:
-  - 6-crate zero-dependency workspace (c10-arch, c10-drivers, c10-kernel, c10-os,
-    c10-sim, c10-wasm) with AArch64 & ARMv4T bare-metal linker scripts
-  - 'Static bare-metal firmware image: 29,512 / 524,288 bytes (5.63% of 512 KB flash)
-    with 14 passing unit tests and interactive terminal simulator (c10-sim)'
-  - 'Zero-CDN #![no_std] WebAssembly browser emulator with Blue/Red/Grey casing themes
-    and live GitHub Pages deployment'
-  - 'COCOMO II.2000 report: 3,320 measured SLOC (3.3200 KSLOC) · 11.00 PM Nominal
-    / 8.01 Months TDEV'
-  metrics: 29,512 B / 512 KB Flash · 14 Unit Tests · Bare-Metal + WASM CI/CD
+  - '4-crate #![no_std] workspace (c10-arch, c10-drivers, c10-kernel, c10-os) with
+    zero external crates, zero WASM, and AArch64 & ARMv4T linker scripts'
+  - 'Static freestanding firmware image: 29,672 / 524,288 bytes (5.66% of 512 KB flash)
+    with 17 passing unit & micro-kernel integration tests'
+  - Capability micro-kernel (64 KB SRAM budget, bounded FIFO IPC, IRQ ring, monotonic
+    timer, C10Fs) isolating Display/Keypad, GSM 900 Telephony, SMS, and Power/Storage
+    servers
+  - 'COCOMO II.2000 report: 3,103 measured SLOC (3.1030 KSLOC) · 10.21 PM Nominal
+    / 7.68 Months TDEV'
+  metrics: 29,672 B / 512 KB Flash · 17 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/siemens-c10
   live_url: https://mr-kumar-abhishek.github.io/siemens-c10/
-  cocomo_url: https://mr-kumar-Abhishek.github.io/siemens-c10/cocomo.html
+  cocomo_url: https://mr-kumar-abhishek.github.io/siemens-c10/#cocomo
 - name: blu-defender
   subtitle: Zero-CDN Offline-First PWA to Defend Against Bluetooth Classic & BLE Attacks
   date: '2026-12-29'
@@ -953,10 +954,10 @@ forks:
 - name: airi
   language: TypeScript
   date: '2026-11-11'
-  summary: "\U0001F496\U0001F9F8 Self hosted, you-owned Grok Companion, a container
-    of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve
-    Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing.
-    Web / macOS / Windows supported."
+  summary: 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu,
+    cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude.
+    Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows
+    supported.
   repo_url: https://github.com/Mr-Kumar-Abhishek/airi
   live_url: https://airi.moeru.ai/docs/
 - name: BitNet
