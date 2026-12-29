@@ -21,17 +21,16 @@ if (workbox) {
   while making sure they are updated in the background for the next use.
   */
     workbox.routing.registerRoute(
-    // cache js and css files
-        /.*\.(?:css|js)$/,
-        // use cache but update in the background ASAP
+        function (ctx) {
+            return ctx.url.origin === self.location.origin && /\.(?:css|js)$/.test(ctx.url.pathname);
+        },
         new workbox.strategies.StaleWhileRevalidate({
-            // use a custom cache name
             cacheName: "assets",
         })
     );
 // cache google fonts
     workbox.routing.registerRoute(
-        new RegExp("https://fonts.(?:googleapis|gstatic).com/(.*)"),
+        /^https:\/\/fonts\.(?:googleapis|gstatic)\.com\//,
         new workbox.strategies.CacheFirst({
             cacheName: "google-fonts",
             plugins: [

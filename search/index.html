@@ -42,7 +42,7 @@ keywords: abhishek kumar blog , abhishek's blog, kumar blog, software blogs, sof
                         var q = new URLSearchParams(window.location.search).get('q');
                         if (q && searchInputEl) {
                             searchInputEl.value = q;
-                            setTimeout(function () { searchInputEl.dispatchEvent(new Event('keyup')); }, 250);
+                            setTimeout(function () { searchInputEl.dispatchEvent(new Event('input')); }, 250);
                         }
                     })();
                 </script>
