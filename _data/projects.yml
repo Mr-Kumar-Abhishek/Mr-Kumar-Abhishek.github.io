@@ -1,5 +1,33 @@
 ---
 featured:
+- name: siemens-c10
+  subtitle: Freestanding Bare-Metal & WASM Rust OS for the 1998 Siemens C10
+  date: '2026-12-29'
+  stack:
+  - Rust (#![no_std] / #![no_main])
+  - AArch64 & ARMv4T
+  - WebAssembly (wasm32)
+  - GitHub Actions CI/CD
+  summary: 'A freestanding, zero-dependency bare-metal operating system, interactive
+    terminal simulator, and WebAssembly browser emulator written in Rust modeled strictly
+    on the 1998 Siemens C10 (3x12 alphanumeric monochrome LCD with fixed status icons,
+    single-band 2G GSM 900 + Mini-SIM, 512 KB NOR flash / 64 KB SRAM, 50-entry phonebook,
+    5 dialed / 4 received / 4 missed call logs, 15 SMS with classic multi-tap, 20 languages,
+    monophonic buzzer, removable 700 mAh Ni-MH 80h/5h battery, Blue/Red/Grey casing,
+    and no clock/alarm, vibration, or games).'
+  highlights:
+  - 6-crate zero-dependency workspace (c10-arch, c10-drivers, c10-kernel, c10-os,
+    c10-sim, c10-wasm) with AArch64 & ARMv4T bare-metal linker scripts
+  - 'Static bare-metal firmware image: 29,512 / 524,288 bytes (5.63% of 512 KB flash)
+    with 14 passing unit tests and interactive terminal simulator (c10-sim)'
+  - 'Zero-CDN #![no_std] WebAssembly browser emulator with Blue/Red/Grey casing themes
+    and live GitHub Pages deployment'
+  - 'COCOMO II.2000 report: 3,320 measured SLOC (3.3200 KSLOC) · 11.00 PM Nominal
+    / 8.01 Months TDEV'
+  metrics: 29,512 B / 512 KB Flash · 14 Unit Tests · Bare-Metal + WASM CI/CD
+  repo_url: https://github.com/Mr-Kumar-Abhishek/siemens-c10
+  live_url: https://mr-kumar-abhishek.github.io/siemens-c10/
+  cocomo_url: https://mr-kumar-Abhishek.github.io/siemens-c10/cocomo.html
 - name: blu-defender
   subtitle: Zero-CDN Offline-First PWA to Defend Against Bluetooth Classic & BLE Attacks
   date: '2026-12-29'
