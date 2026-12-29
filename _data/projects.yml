@@ -1,5 +1,33 @@
 ---
 featured:
+- name: siemens-c11
+  subtitle: Freestanding Bare-Metal & WASM Rust OS for the 1998 Siemens C11
+  date: '2026-12-29'
+  stack:
+  - Rust (#![no_std] / #![no_main])
+  - AArch64 & ARMv4T
+  - WebAssembly (wasm32)
+  - GitHub Actions CI/CD
+  summary: 'A freestanding, zero-dependency bare-metal operating system, interactive
+    terminal simulator, and WebAssembly browser emulator written in Rust modeled strictly
+    on the 1998 Siemens C11 (single-band 2G GSM 1800 / DCS 1800 MHz + Mini-SIM, 3x12
+    alphanumeric monochrome LCD with fixed status icons, 512 KB NOR flash / 64 KB
+    SRAM, 50-entry phonebook, 5 dialed / 4 received / 4 missed call logs, 15 SMS with
+    classic multi-tap, 20 languages, monophonic buzzer, removable 700 mAh Ni-MH 80h/5h
+    battery, Blue/Red/Grey casing, and no clock/alarm, vibration, or games).'
+  highlights:
+  - 6-crate zero-dependency workspace (c11-arch, c11-drivers, c11-kernel, c11-os,
+    c11-sim, c11-wasm) with AArch64 & ARMv4T bare-metal linker scripts
+  - 'Static bare-metal firmware image: 29,520 / 524,288 bytes (5.63% of 512 KB flash)
+    with 14 passing unit tests and interactive terminal simulator (c11-sim)'
+  - 'Zero-CDN #![no_std] WebAssembly browser emulator with Blue/Red/Grey casing themes
+    and live GitHub Pages deployment'
+  - 'COCOMO II.2000 report: 3,327 measured SLOC (3.3270 KSLOC) · 11.03 PM Nominal
+    / 7.87 Months TDEV'
+  metrics: 29,520 B / 512 KB Flash · 14 Unit Tests · Bare-Metal + WASM CI/CD
+  repo_url: https://github.com/Mr-Kumar-Abhishek/siemens-c11
+  live_url: https://mr-kumar-abhishek.github.io/siemens-c11/
+  cocomo_url: https://mr-kumar-abhishek.github.io/siemens-c11/cocomo.html
 - name: siemens-c10
   subtitle: Freestanding Bare-Metal & WASM Rust OS for the 1998 Siemens C10
   date: '2026-12-29'
