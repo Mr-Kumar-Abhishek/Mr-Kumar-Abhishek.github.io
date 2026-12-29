@@ -1,3 +1,4 @@
+---
 featured:
 - name: blu-defender
   subtitle: Zero-CDN Offline-First PWA to Defend Against Bluetooth Classic & BLE Attacks
@@ -7,12 +8,21 @@ featured:
   - Web Bluetooth API
   - HCI btsnoop Parser
   - Node 24 TDD & CI/CD
-  summary: 'A zero-CDN, offline-first Progressive Web App engineered to detect, analyze, simulate, and defend against Bluetooth Classic (BR/EDR) and Bluetooth Low Energy (BLE) attacks across five defense layers: Web Bluetooth GATT Auditor, BLE Advertisement Sentinel (Sour Apple, Swift Pair, Fast Pair, AirTag/Tile/SmartTag), offline RFC 1761 / Android btsnoop_hci.log binary forensics (KNOB, CVE-2023-45866 HID injection, BrakTooth/SweynTooth floods), 17-attack Threat Matrix, and OS Hardening Generator.'
+  summary: 'A zero-CDN, offline-first Progressive Web App engineered to detect, analyze,
+    simulate, and defend against Bluetooth Classic (BR/EDR) and Bluetooth Low Energy
+    (BLE) attacks across five defense layers: Web Bluetooth GATT Auditor, BLE Advertisement
+    Sentinel (Sour Apple, Swift Pair, Fast Pair, AirTag/Tile/SmartTag), offline RFC
+    1761 / Android btsnoop_hci.log binary forensics (KNOB, CVE-2023-45866 HID injection,
+    BrakTooth/SweynTooth floods), 17-attack Threat Matrix, and OS Hardening Generator.'
   highlights:
-  - 'Four pure zero-DOM ES modules (threat-db, ble-analyzer, btsnoop-parser, hardening) tested via Node 24 node:test'
-  - 'Offline btsnoop_hci.log binary parser detecting KNOB (CVE-2019-9506), unauthenticated HID injection (CVE-2023-45866), and HCI packet floods'
-  - 'Responsive dark security console verified in headless Chromium across 320px–1920px viewports with strict CSP and cache-first Service Worker'
-  - 'Full SDLC, IEEE 1016 SDD, Agile Sprints, and COCOMO II.2000 report (2,289 measured SLOC · 6.87 PM Nominal / 9.82 PM Security / 1.78 PM AI-Tools)'
+  - Four pure zero-DOM ES modules (threat-db, ble-analyzer, btsnoop-parser, hardening)
+    tested via Node 24 node:test
+  - Offline btsnoop_hci.log binary parser detecting KNOB (CVE-2019-9506), unauthenticated
+    HID injection (CVE-2023-45866), and HCI packet floods
+  - Responsive dark security console verified in headless Chromium across 320px–1920px
+    viewports with strict CSP and cache-first Service Worker
+  - Full SDLC, IEEE 1016 SDD, Agile Sprints, and COCOMO II.2000 report (2,289 measured
+    SLOC · 6.87 PM Nominal / 9.82 PM Security / 1.78 PM AI-Tools)
   metrics: 17 Attack Classes · Offline btsnoop_hci.log · Zero-CDN PWA · Node 24 CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/blu-defender
   live_url: https://mr-kumar-abhishek.github.io/blu-defender/
@@ -21,42 +31,60 @@ featured:
   subtitle: Freestanding Micro-Kernel Rust OS for the Sony Ericsson T68i
   date: '2026-12-27'
   stack:
-  - Rust (#![no_std] / #![no_main])
+  - Rust (#![no_std] /
   - AArch64 & ARMv4T (Ericsson)
   - Micro-Kernel OS
   - GitHub Actions CI/CD
-  summary: 'A freestanding, zero-dependency micro-kernel operating system and bare-metal firmware image modeled on the 2002 Arctic Blue Sony Ericsson T68i (101x80 256-color STN LCD, 5-way joystick, optional clip-on MCA-25 CommuniCam VGA camera, 1 MB shared dynamic NOR flash, tri-band GSM/GPRS Class 4/HSCSD/MMS, Bluetooth 1.0b, IrDA, monophonic audio + Composer, and 700 mAh BST-14 battery) across a 4-crate #![no_std] workspace.'
+  summary: 'A freestanding, zero-dependency micro-kernel operating system and bare-metal
+    firmware image modeled on the 2002 Arctic Blue Sony Ericsson T68i (101x80 256-color
+    STN LCD, 5-way joystick, optional clip-on MCA-25 CommuniCam VGA camera, 1 MB shared
+    dynamic NOR flash, tri-band GSM/GPRS Class 4/HSCSD/MMS, Bluetooth 1.0b, IrDA,
+    monophonic audio + Composer, and 700 mAh BST-14 battery) across a 4-crate #![no_std]
+    workspace.'
   highlights:
-  - '4-crate #![no_std] workspace (t68i-arch, t68i-kernel, t68i-drivers, t68i-os) with zero external crates, zero WASM, and linker scripts for AArch64 and Ericsson ARM7TDMI (ARMv4T)'
-  - 'Static freestanding firmware image: 4,124 bytes raw binary (0.39% of 1 MB internal NOR flash) with 19 passing unit & micro-kernel integration tests'
-  - 'Capability micro-kernel (128 KB SRAM budget, bounded FIFO IPC, 1 kHz timer, T68Fs enforcing 500x8 contacts, 10/10/10 call logs, 300 events, and 1,000s voice memo) with auto game pause/resume on incoming Photo Call'
-  - 'COCOMO II.2000 Post-Architecture report: 1,986 SLOC · 6.25 PM (Nominal) / 2.76 PM (Classical) / 1.17 PM (AI-Tools)'
+  - '4-crate #![no_std] workspace (t68i-arch, t68i-kernel, t68i-drivers, t68i-os)
+    with zero external crates, zero WASM, and linker scripts for AArch64 and Ericsson
+    ARM7TDMI (ARMv4T)'
+  - 'Static freestanding firmware image: 4,124 bytes raw binary (0.39% of 1 MB internal
+    NOR flash) with 19 passing unit & micro-kernel integration tests'
+  - Capability micro-kernel (128 KB SRAM budget, bounded FIFO IPC, 1 kHz timer, T68Fs
+    enforcing 500x8 contacts, 10/10/10 call logs, 300 events, and 1,000s voice memo)
+    with auto game pause/resume on incoming Photo Call
+  - 'COCOMO II.2000 Post-Architecture report: 1,986 SLOC · 6.25 PM (Nominal) / 2.76
+    PM (Classical) / 1.17 PM (AI-Tools)'
   metrics: 4,124 B / 1 MB Flash · 19 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/sony-ericsson-t68i
   live_url: https://mr-kumar-abhishek.github.io/sony-ericsson-t68i/
   cocomo_url: https://mr-kumar-abhishek.github.io/sony-ericsson-t68i/#cocomo
-  extra_label: Markdown COCOMO
-  extra_url: https://github.com/Mr-Kumar-Abhishek/sony-ericsson-t68i/blob/main/docs/COCOMO-2000-REPORT.md
 - name: moto-razr-v3
   subtitle: Freestanding Micro-Kernel Rust OS for the Motorola RAZR V3
   date: '2026-12-27'
   stack:
-  - Rust (#![no_std] / #![no_main])
+  - Rust (#![no_std] /
   - AArch64 & ARMv4T (Neptune)
   - Micro-Kernel OS
   - GitHub Actions CI/CD
-  summary: 'A freestanding, zero-dependency micro-kernel operating system and bare-metal firmware image modeled on the 2004 Motorola RAZR V3 clamshell (176x220 262K TFT main LCD + 96x80 65K external CLI, 13.9 mm anodized aluminum chassis with blue EL etched keypad, rear VGA 0.3 MP 4x zoom camera with closed-lid selfie mirror, 5.5 MB NOR flash, quad-band GSM/GPRS Class 10, Bluetooth 1.2 OBEX, Mini-USB, 24-voice/MP3 audio, and 680 mAh BA700 PMU) across a 4-crate #![no_std] workspace.'
+  summary: 'A freestanding, zero-dependency micro-kernel operating system and bare-metal
+    firmware image modeled on the 2004 Motorola RAZR V3 clamshell (176x220 262K TFT
+    main LCD + 96x80 65K external CLI, 13.9 mm anodized aluminum chassis with blue
+    EL etched keypad, rear VGA 0.3 MP 4x zoom camera with closed-lid selfie mirror,
+    5.5 MB NOR flash, quad-band GSM/GPRS Class 10, Bluetooth 1.2 OBEX, Mini-USB, 24-voice/MP3
+    audio, and 680 mAh BA700 PMU) across a 4-crate #![no_std] workspace.'
   highlights:
-  - '4-crate #![no_std] workspace (razr-arch, razr-kernel, razr-drivers, razr-os) with zero external crates, zero WASM, and linker scripts for AArch64 and Motorola Neptune ARM7TDMI-S (ARMv4T)'
-  - 'Static freestanding firmware image: 9,616 bytes raw binary (0.17% of 5.5 MB internal NOR flash) with 19 passing unit & micro-kernel integration tests'
-  - 'Capability micro-kernel (256 KB SRAM budget, bounded FIFO IPC, IRQ ring, 1 kHz timer, P2kFs) isolating Compositor, Telephony, CameraMedia, Connectivity, and Apps servers'
-  - 'COCOMO II.2000 Post-Architecture report: 2,036 SLOC · 6.43 PM (Nominal) / 2.83 PM (Classical) / 1.20 PM (AI-Tools)'
+  - '4-crate #![no_std] workspace (razr-arch, razr-kernel, razr-drivers, razr-os)
+    with zero external crates, zero WASM, and linker scripts for AArch64 and Motorola
+    Neptune ARM7TDMI-S (ARMv4T)'
+  - 'Static freestanding firmware image: 9,616 bytes raw binary (0.17% of 5.5 MB internal
+    NOR flash) with 19 passing unit & micro-kernel integration tests'
+  - Capability micro-kernel (256 KB SRAM budget, bounded FIFO IPC, IRQ ring, 1 kHz
+    timer, P2kFs) isolating Compositor, Telephony, CameraMedia, Connectivity, and
+    Apps servers
+  - 'COCOMO II.2000 Post-Architecture report: 2,036 SLOC · 6.43 PM (Nominal) / 2.83
+    PM (Classical) / 1.20 PM (AI-Tools)'
   metrics: 9,616 B / 5.5 MB Flash · 19 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/moto-razr-v3
   live_url: https://mr-kumar-abhishek.github.io/moto-razr-v3/
   cocomo_url: https://mr-kumar-abhishek.github.io/moto-razr-v3/#cocomo
-  extra_label: Markdown COCOMO
-  extra_url: https://github.com/Mr-Kumar-Abhishek/moto-razr-v3/blob/main/docs/COCOMO-2000-REPORT.md
 - name: nokia1100
   subtitle: Freestanding Bare-Metal Rust OS for the Nokia 1100 (DCT-4 Series 30)
   date: '2026-12-19'
@@ -65,73 +93,102 @@ featured:
   - ARM7TDMI / AArch64
   - Bare-Metal
   - CI/CD
-  summary: Freestanding bare-metal Rust operating system targeting the Nokia 1100 (RH-18 DCT-4 Series 30) hardware, with a 96x65 monochrome LCD driver, 4x4+Nav keypad matrix, piezoelectric buzzer/flasher/vibra HAL, dual-target AArch64 & ARMv4T builds, and 18 unit tests.
+  summary: Freestanding bare-metal Rust operating system targeting the Nokia 1100
+    (RH-18 DCT-4 Series 30) hardware, with a 96x65 monochrome LCD driver, 4x4+Nav
+    keypad matrix, piezoelectric buzzer/flasher/vibra HAL, dual-target AArch64 & ARMv4T
+    builds, and 18 unit tests.
   highlights:
-  - Real hardware-targeted bare-metal Rust kernel with MMIO drivers for PCD8548 96x65 LCD, keypad matrix, piezo tone synth, and dual-LED flashlight
-  - Compact 30,648 B / 2 MB Flash footprint with 18 unit tests and dual AArch64 + ARMv4T CI/CD workflows
+  - Real hardware-targeted bare-metal Rust kernel with MMIO drivers for PCD8548 96x65
+    LCD, keypad matrix, piezo tone synth, and dual-LED flashlight
+  - Compact 30,648 B / 2 MB Flash footprint with 18 unit tests and dual AArch64 +
+    ARMv4T CI/CD workflows
   metrics: 30,648 B / 2 MB Flash · 18 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/nokia1100
   live_url: https://mr-kumar-abhishek.github.io/nokia1100/
+  cocomo_url: https://mr-kumar-abhishek.github.io/nokia1100/cocomo.html
 - name: nokia-6800
   subtitle: Freestanding Bare-Metal Rust OS for the Nokia 6800 (DCT-4)
   date: '2026-12-18'
   stack:
-  - Rust (#![no_std] / #![no_main])
+  - Rust (#![no_std] /
   - AArch64 & ARMv4T (DCT-4)
   - Bare-Metal RTOS + J2ME VM
   - GitHub Actions CI/CD
-  summary: 'A freestanding, zero-dependency bare-metal Rust operating system kernel and flashable firmware image modeled on the Nokia 6800 (128x128 4,096-color CSTN LCD with 90-degree auto-rotation, fold-out butterfly QWERTY keyboard, 5 MB internal NOR flash, 2G GSM/GPRS Class 4, Stereo FM Radio, IrDA, Java MIDP 1.0 VM, Pop-Port AT interface, and 1000 mAh BLC-2 battery) across a 4-crate #![no_std] workspace.'
+  summary: 'A freestanding, zero-dependency bare-metal Rust operating system kernel
+    and flashable firmware image modeled on the Nokia 6800 (128x128 4,096-color CSTN
+    LCD with 90-degree auto-rotation, fold-out butterfly QWERTY keyboard, 5 MB internal
+    NOR flash, 2G GSM/GPRS Class 4, Stereo FM Radio, IrDA, Java MIDP 1.0 VM, Pop-Port
+    AT interface, and 1000 mAh BLC-2 battery) across a 4-crate #![no_std] workspace.'
   highlights:
-  - '4-crate #![no_std] workspace (n6800-arch, n6800-drivers, n6800-kernel, n6800-os) with zero external crates and linker scripts for AArch64 and Nokia DCT-4 UPP8M (ARMv4T)'
-  - 'Static freestanding firmware image: 70,464 bytes raw binary (1.34% of 5 MB internal NOR flash) with 19 passing unit tests'
-  - 'Butterfly QWERTY hinge driver with 90-degree Landscape LCD auto-rotation, 8 Series 40 Color Schemes, Stereo FM Radio (Pop-Port headset antenna), IrDA SIR, and Java MIDP 1.0 stack VM'
-  - 'COCOMO II.2000 Post-Architecture report: 3,612 SLOC · 12.07 PM (Nominal) / 18.10 PM (Embedded Bare-Metal)'
+  - '4-crate #![no_std] workspace (n6800-arch, n6800-drivers, n6800-kernel, n6800-os)
+    with zero external crates and linker scripts for AArch64 and Nokia DCT-4 UPP8M
+    (ARMv4T)'
+  - 'Static freestanding firmware image: 70,464 bytes raw binary (1.34% of 5 MB internal
+    NOR flash) with 19 passing unit tests'
+  - Butterfly QWERTY hinge driver with 90-degree Landscape LCD auto-rotation, 8 Series
+    40 Color Schemes, Stereo FM Radio (Pop-Port headset antenna), IrDA SIR, and Java
+    MIDP 1.0 stack VM
+  - 'COCOMO II.2000 Post-Architecture report: 3,612 SLOC · 12.07 PM (Nominal) / 18.10
+    PM (Embedded Bare-Metal)'
   metrics: 70,464 B / 5 MB Flash · 19 Unit Tests · 12.07 PM / 18.10 PM (COCOMO II)
   repo_url: https://github.com/Mr-Kumar-Abhishek/nokia-6800
   live_url: https://mr-kumar-abhishek.github.io/nokia-6800/
   cocomo_url: https://mr-kumar-abhishek.github.io/nokia-6800/cocomo.html
-  extra_label: Markdown COCOMO
-  extra_url: https://github.com/Mr-Kumar-Abhishek/nokia-6800/blob/main/docs/COCOMO-2000-REPORT.md
 - name: c350
   subtitle: Freestanding Bare-Metal Rust OS for the Motorola C350
   date: '2026-12-18'
   stack:
-  - Rust (#![no_std] / #![no_main])
+  - Rust (#![no_std] /
   - AArch64 & ARMv4T (Neptune)
   - Bare-Metal RTOS
   - GitHub Actions CI/CD
-  summary: 'A freestanding, zero-dependency bare-metal Rust operating system kernel and flashable firmware image modeled on the Motorola C350 hardware specifications (96x65 4,096-color CSTN LCD, 1 MB internal NOR flash, 2G GSM/GPRS Class 8, 16-voice polyphonic audio, Mini-USB AT interface, and 600 mAh Li-Ion PMU) across a 4-crate #![no_std] workspace with zero heap allocation.'
+  summary: 'A freestanding, zero-dependency bare-metal Rust operating system kernel
+    and flashable firmware image modeled on the Motorola C350 hardware specifications
+    (96x65 4,096-color CSTN LCD, 1 MB internal NOR flash, 2G GSM/GPRS Class 8, 16-voice
+    polyphonic audio, Mini-USB AT interface, and 600 mAh Li-Ion PMU) across a 4-crate
+    #![no_std] workspace with zero heap allocation.'
   highlights:
-  - '4-crate #![no_std] workspace (c350-arch, c350-drivers, c350-kernel, c350-os) with zero external crates and custom linker scripts for AArch64 and Motorola Neptune ARM7TDMI-S (ARMv4T)'
-  - 'Static freestanding firmware image: 44,072 bytes raw binary strictly within the C350 1 MB internal NOR flash budget'
-  - 'RTOS microkernel (16-slot priority scheduler, lock-free EventQueue<32>, 1 kHz SysTimer) and CRC32 P2kFs flash store enforcing exact C350 quotas (100 contacts, 10/5/5 call logs, 25 voice tags)'
-  - 'Built-in 96x65 CSTN UI, iTAP predictive text, Mini-USB AT parser, SMS/EMS 5.0, WAP 1.2.1 browser, Organizer, 16-voice composer, and MotoGP / AstroSmash / Snood21'
+  - '4-crate #![no_std] workspace (c350-arch, c350-drivers, c350-kernel, c350-os)
+    with zero external crates and custom linker scripts for AArch64 and Motorola Neptune
+    ARM7TDMI-S (ARMv4T)'
+  - 'Static freestanding firmware image: 44,072 bytes raw binary strictly within the
+    C350 1 MB internal NOR flash budget'
+  - RTOS microkernel (16-slot priority scheduler, lock-free EventQueue<32>, 1 kHz
+    SysTimer) and CRC32 P2kFs flash store enforcing exact C350 quotas (100 contacts,
+    10/5/5 call logs, 25 voice tags)
+  - Built-in 96x65 CSTN UI, iTAP predictive text, Mini-USB AT parser, SMS/EMS 5.0,
+    WAP 1.2.1 browser, Organizer, 16-voice composer, and MotoGP / AstroSmash / Snood21
   metrics: 44,072 B / 1 MB Flash · 14 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/c350
   live_url: https://mr-kumar-abhishek.github.io/c350/
   cocomo_url: https://mr-kumar-abhishek.github.io/c350/cocomo.html
-  extra_label: Markdown COCOMO
-  extra_url: https://github.com/Mr-Kumar-Abhishek/c350/blob/main/docs/COCOMO-2000-REPORT.md
 - name: c300
-  subtitle: Rust #![no_std] OS Simulator (WebAssembly & Terminal) with CI/CD for Motorola C300
+  subtitle: Rust
   date: '2026-12-18'
   stack:
-  - Rust (Edition 2024, #![no_std])
+  - Rust (Edition 2024,
   - WebAssembly (wasm32)
   - GitHub Actions CI/CD
   - ARMv4T / Thumbv4T Checks
-  summary: 'A 6-crate #![no_std] Rust OS simulation and interactive emulator modeled on the 2002 Motorola C300 (98x64 monochrome LCD, simulated GSM 900/1800, i-Melody buzzer + VibraCall, 600 mAh battery, iTAP/multi-tap input, and 100-entry phonebook). Runs via a VirtualHardware HAL on terminal and WebAssembly (not a bare-metal real-hardware firmware image), backed by a full GitHub Actions CI/CD pipeline and COCOMO-2000 report.'
+  summary: 'A 6-crate #![no_std] Rust OS simulation and interactive emulator modeled
+    on the 2002 Motorola C300 (98x64 monochrome LCD, simulated GSM 900/1800, i-Melody
+    buzzer + VibraCall, 600 mAh battery, iTAP/multi-tap input, and 100-entry phonebook).
+    Runs via a VirtualHardware HAL on terminal and WebAssembly (not a bare-metal real-hardware
+    firmware image), backed by a full GitHub Actions CI/CD pipeline and COCOMO-2000
+    report.'
   highlights:
-  - '6-crate Cargo workspace (c300-hal, c300-kernel, c300-ui, c300-apps, c300-sim, c300-wasm) with #![deny(clippy::unwrap_used, clippy::expect_used)]'
-  - '8 built-in apps (Phonebook, Recent Calls, Messages/iTAP, Ring Styles, Games, Tools, WAP 2.0, Settings)'
-  - '25 TDD unit tests across all crates enforced in GitHub Actions CI alongside armv4t-none-eabi and thumbv4t-none-eabi cross-builds'
-  - 'Live WebAssembly browser port, Rust API docs, and COCOMO-2000 report deployed to GitHub Pages'
+  - '6-crate Cargo workspace (c300-hal, c300-kernel, c300-ui, c300-apps, c300-sim,
+    c300-wasm) with #![deny(clippy::unwrap_used, clippy::expect_used)]'
+  - 8 built-in apps (Phonebook, Recent Calls, Messages/iTAP, Ring Styles, Games, Tools,
+    WAP 2.0, Settings)
+  - 25 TDD unit tests across all crates enforced in GitHub Actions CI alongside armv4t-none-eabi
+    and thumbv4t-none-eabi cross-builds
+  - Live WebAssembly browser port, Rust API docs, and COCOMO-2000 report deployed
+    to GitHub Pages
   metrics: 6 Crates · 25 TDD Unit Tests · 3.787 KSLOC · WASM + ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/c300
   live_url: https://mr-kumar-abhishek.github.io/c300/
   cocomo_url: https://mr-kumar-abhishek.github.io/c300/cocomo.html
-  extra_label: Markdown COCOMO
-  extra_url: https://github.com/Mr-Kumar-Abhishek/c300/blob/main/docs/COCOMO-2000-REPORT.md
 - name: speedcoding
   subtitle: Rust Implementation of the 1953 IBM 701 Speedcoding System (SpeedCo I)
   date: '2026-11-22'
@@ -140,15 +197,19 @@ featured:
   - IBM 701 Architecture
   - Floating-Point Interpreter
   - GitHub Pages
-  summary: 'A clean Rust implementation of John Backus’s historic 1953 IBM 701 Speedcoding System (SpeedCo I) — one of the earliest high-level floating-point programming systems created for scientific computing.'
+  summary: A clean Rust implementation of John Backus’s historic 1953 IBM 701 Speedcoding
+    System (SpeedCo I) — one of the earliest high-level floating-point programming
+    systems created for scientific computing.
   highlights:
-  - 'Faithful Rust implementation of the 1953 IBM 701 Speedcoding I instruction set and floating-point execution model'
-  - 'Published release SpeedCo I v0.1.0 with interactive documentation on GitHub Pages'
+  - Faithful Rust implementation of the 1953 IBM 701 Speedcoding I instruction set
+    and floating-point execution model
+  - Published release SpeedCo I v0.1.0 with interactive documentation on GitHub Pages
   metrics: Release v0.1.0 · IBM 701 SpeedCo I · Rust
   repo_url: https://github.com/Mr-Kumar-Abhishek/speedcoding
   live_url: https://mr-kumar-abhishek.github.io/speedcoding/
   extra_label: Release v0.1.0
   extra_url: https://github.com/Mr-Kumar-Abhishek/speedcoding/releases/tag/v0.1.0
+  cocomo_url: https://mr-kumar-abhishek.github.io/speedcoding/cocomo.html
 - name: alpine-tui-desktop (os-desktop)
   subtitle: Native C11 ncursesw/panelw Full-OS Terminal Desktop Environment
   date: '2026-12-08'
@@ -157,21 +218,25 @@ featured:
   - libncursesw / libpanelw
   - POSIX PTY
   - Alpine Linux
-  summary: A native C11 full-OS terminal desktop environment for Alpine Linux compiled directly against ncurses-dev
-    (Full RELRO, Stack Canary, NX, PIE). Features 8 integrated workspaces, a floating libpanelw [ Choose App ] launcher,
-    full mouse & keyboard navigation, and an embedded POSIX PTY terminal emulator — documented via os-desktop(1),
+  summary: A native C11 full-OS terminal desktop environment for Alpine Linux compiled
+    directly against ncurses-dev (Full RELRO, Stack Canary, NX, PIE). Features 8 integrated
+    workspaces, a floating libpanelw [ Choose App ] launcher, full mouse & keyboard
+    navigation, and an embedded POSIX PTY terminal emulator — documented via os-desktop(1),
     desktop-tui(1), and os-desktop.conf(5).
   highlights:
-  - '8 workspaces: Overview, two-pane File Manager (CRUD + ClamAV/rootkit scan), SecTools, ManPages, Services, Packages,
-    System, and PTY Terminal'
-  - Embedded POSIX PTY terminal with ANSI color rendering, 600-line scrollback (Ctrl+]), and File Manager shell-here
-    handoff
-  - Interactive man-db browser with section filters (All, Custom/Local, 1, 5, 7, 8) and live rendered preview
-  - Full keyboard/mouse navigation with fast 25ms Escape handling and floating [ Choose App ] Open-With modal
-  metrics: 4,067 Code/Build SLOC (4,609 Total) · 14.44 PM (C81 Semi-Detached) / 13.75 PM (COCOMO II)
+  - '8 workspaces: Overview, two-pane File Manager (CRUD + ClamAV/rootkit scan), SecTools,
+    ManPages, Services, Packages, System, and PTY Terminal'
+  - Embedded POSIX PTY terminal with ANSI color rendering, 600-line scrollback (Ctrl+]),
+    and File Manager shell-here handoff
+  - Interactive man-db browser with section filters (All, Custom/Local, 1, 5, 7, 8)
+    and live rendered preview
+  - Full keyboard/mouse navigation with fast 25ms Escape handling and floating [ Choose
+    App ] Open-With modal
+  metrics: 4,067 Code/Build SLOC (4,609 Total) · 14.44 PM (C81 Semi-Detached) / 13.75
+    PM (COCOMO II)
   repo_url: https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop
   live_url: https://mr-kumar-abhishek.github.io/alpine-tui-desktop/
-  cocomo_url: https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop/blob/main/COCOMO_REPORT.md
+  cocomo_url: https://mr-kumar-abhishek.github.io/alpine-tui-desktop/cocomo.html
   extra_label: os-desktop(1) Manpage
   extra_url: https://github.com/Mr-Kumar-Abhishek/alpine-tui-desktop/blob/main/man/os-desktop.1
 - name: alpine-os-ss-ranked
@@ -182,28 +247,34 @@ featured:
   - OpenRC
   - Shell / Python / Roff
   - UEFI aarch64 ISO
-  summary: A complete sanitized, reproducible copy of a heavily customized Alpine Linux 3.24.4 (aarch64/musl) cybersecurity
-    and polyglot engineering workstation — published both as a reproducible Git + Git LFS repository and as a 3.32
-    GiB bootable UEFI ARM64 live ISO (v2.0-iso) with 995 APK packages, defense-in-depth hardening, and 95+ custom
-    man pages.
+  summary: A complete sanitized, reproducible copy of a heavily customized Alpine
+    Linux 3.24.4 (aarch64/musl) cybersecurity and polyglot engineering workstation
+    — published both as a reproducible Git + Git LFS repository and as a 3.32 GiB
+    bootable UEFI ARM64 live ISO (v2.0-iso) with 995 APK packages, defense-in-depth
+    hardening, and 95+ custom man pages.
   highlights:
-  - 'Hardened baseline: umask 027, disabled core dumps, blacklisted kernel modules, AIDE SHA-256/512 FIM, Lynis,
-    Trivy, ClamAV, rkhunter & chkrootkit'
-  - Always-on file-watch-scanner OpenRC daemon (inotifywait) + offline loopback Gitea forge (127.0.0.1:3000)
-  - 4-layer Kali/Parrot CLI security toolkit (/opt/sectools) with automated 90-sectools-upgrade APK commit hook
-  - 3.32 GiB bootable UEFI ARM64 ISO (v2.0-iso) + 95+ custom offline man pages (sectools(7), file-watch-scanner(8),
-    gitea(8))
-  metrics: 3,554 Unique Code/Config SLOC (10,175 w/ Manpages) · 12.41 PM (C81) · 3.32 GiB ISO v2.0
+  - 'Hardened baseline: umask 027, disabled core dumps, blacklisted kernel modules,
+    AIDE SHA-256/512 FIM, Lynis, Trivy, ClamAV, rkhunter & chkrootkit'
+  - Always-on file-watch-scanner OpenRC daemon (inotifywait) + offline loopback Gitea
+    forge (127.0.0.1:3000)
+  - 4-layer Kali/Parrot CLI security toolkit (/opt/sectools) with automated 90-sectools-upgrade
+    APK commit hook
+  - 3.32 GiB bootable UEFI ARM64 ISO (v2.0-iso) + 95+ custom offline man pages (sectools(7),
+    file-watch-scanner(8), gitea(8))
+  metrics: 3,554 Unique Code/Config SLOC (10,175 w/ Manpages) · 12.41 PM (C81) · 3.32
+    GiB ISO v2.0
   repo_url: https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked
   live_url: https://mr-kumar-abhishek.github.io/alpine-os-ss-ranked/
-  cocomo_url: https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/blob/main/COCOMO_REPORT.md
+  cocomo_url: https://mr-kumar-abhishek.github.io/alpine-os-ss-ranked/cocomo.html
   extra_label: Release v2.0-iso
   extra_url: https://github.com/Mr-Kumar-Abhishek/alpine-os-ss-ranked/releases/tag/v2.0-iso
 original:
 - name: matarakan
   language: Rust / WebAssembly
   date: '2026-12-27'
-  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for Matara Kan (@MataraKan) under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000 report (1,180 Code SLOC).
+  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for Matara Kan (@MataraKan)
+    under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000
+    report (1,180 Code SLOC).
   repo_url: https://github.com/cyberia-org/matarakan
   live_url: https://cyberia-org.github.io/matarakan/
   release_url: https://cyberia-org.github.io/matarakan/cocomo.html
@@ -211,7 +282,9 @@ original:
 - name: shabeltonya
   language: Rust / WebAssembly
   date: '2026-12-27'
-  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for Shabel Tonya (@ShabelTonya) under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000 report (1,181 Code SLOC).
+  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for Shabel Tonya
+    (@ShabelTonya) under cyberia-org with searchable VODs, localStorage watchlist,
+    and COCOMO II.2000 report (1,181 Code SLOC).
   repo_url: https://github.com/cyberia-org/shabeltonya
   live_url: https://cyberia-org.github.io/shabeltonya/
   release_url: https://cyberia-org.github.io/shabeltonya/cocomo.html
@@ -219,7 +292,9 @@ original:
 - name: nahyunworld0
   language: Rust / WebAssembly
   date: '2026-12-27'
-  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for Nahyunworld (@nahyunworld0) under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000 report (1,130 Code SLOC).
+  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for Nahyunworld
+    (@nahyunworld0) under cyberia-org with searchable VODs, localStorage watchlist,
+    and COCOMO II.2000 report (1,130 Code SLOC).
   repo_url: https://github.com/cyberia-org/nahyunworld0
   live_url: https://cyberia-org.github.io/nahyunworld0/
   release_url: https://cyberia-org.github.io/nahyunworld0/cocomo.html
@@ -227,7 +302,9 @@ original:
 - name: embr
   language: Rust / WebAssembly
   date: '2026-12-27'
-  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for Embr (@Embr) under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000 report (1,155 Code SLOC).
+  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for Embr (@Embr)
+    under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000
+    report (1,155 Code SLOC).
   repo_url: https://github.com/cyberia-org/embr
   live_url: https://cyberia-org.github.io/embr/
   release_url: https://cyberia-org.github.io/embr/cocomo.html
@@ -235,7 +312,9 @@ original:
 - name: yuy-ix
   language: Rust / WebAssembly
   date: '2026-12-27'
-  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for YUY (@YUY_IX) under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000 report (1,161 Code SLOC).
+  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for YUY (@YUY_IX)
+    under cyberia-org with searchable VODs, localStorage watchlist, and COCOMO II.2000
+    report (1,161 Code SLOC).
   repo_url: https://github.com/cyberia-org/yuy-ix
   live_url: https://cyberia-org.github.io/yuy-ix/
   release_url: https://cyberia-org.github.io/yuy-ix/cocomo.html
@@ -243,7 +322,9 @@ original:
 - name: squchanvt
   language: Rust / WebAssembly
   date: '2026-12-27'
-  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for SquChanVT (@SquChanVT) under cyberia-org with Space Cat Nebula theme, searchable VODs, localStorage watchlist, and COCOMO II.2000 report (1,166 Code SLOC).
+  summary: Rust + WebAssembly (wasm-bindgen) creator landing page for SquChanVT (@SquChanVT)
+    under cyberia-org with Space Cat Nebula theme, searchable VODs, localStorage watchlist,
+    and COCOMO II.2000 report (1,166 Code SLOC).
   repo_url: https://github.com/cyberia-org/squchanvt
   live_url: https://cyberia-org.github.io/squchanvt/
   release_url: https://cyberia-org.github.io/squchanvt/cocomo.html
@@ -251,43 +332,53 @@ original:
 - name: wasm-spider-solitaire
   language: Rust / WebAssembly
   date: '2026-12-19'
-  summary: Spider Solitaire (1-suit, 2-suit, and 4-suit) built in Rust and WebAssembly with mobile-friendly responsive controls, TDD suite, GDD, SDLC, and COCOMO 2000 report.
+  summary: Spider Solitaire (1-suit, 2-suit, and 4-suit) built in Rust and WebAssembly
+    with mobile-friendly responsive controls, TDD suite, GDD, SDLC, and COCOMO 2000
+    report.
   repo_url: https://github.com/Mr-Kumar-Abhishek/wasm-spider-solitaire
   live_url: https://mr-kumar-abhishek.github.io/wasm-spider-solitaire/
 - name: wasm-solitaire
   language: Rust / WebAssembly
   date: '2026-12-19'
-  summary: Klondike Solitaire built in Rust and WebAssembly with mobile-friendly responsive touch/click controls, TDD suite, GDD, SDLC, and COCOMO 2000 report.
+  summary: Klondike Solitaire built in Rust and WebAssembly with mobile-friendly responsive
+    touch/click controls, TDD suite, GDD, SDLC, and COCOMO 2000 report.
   repo_url: https://github.com/Mr-Kumar-Abhishek/wasm-solitaire
   live_url: https://mr-kumar-abhishek.github.io/wasm-solitaire/
 - name: wasm-pingpong
   language: Rust / WebAssembly
   date: '2026-12-19'
-  summary: Two-player simultaneous ping pong game in Rust and WebAssembly with dual Web Gamepad API controller support, keyboard fallback, and TDD suite.
+  summary: Two-player simultaneous ping pong game in Rust and WebAssembly with dual
+    Web Gamepad API controller support, keyboard fallback, and TDD suite.
   repo_url: https://github.com/Mr-Kumar-Abhishek/wasm-pingpong
   live_url: https://mr-kumar-abhishek.github.io/wasm-pingpong/
 - name: wasm-football
   language: Rust / WebAssembly
   date: '2026-12-19'
-  summary: Two-player simultaneous arcade football game in Rust and WebAssembly with dual Web Gamepad API controller support, keyboard fallback, and TDD suite.
+  summary: Two-player simultaneous arcade football game in Rust and WebAssembly with
+    dual Web Gamepad API controller support, keyboard fallback, and TDD suite.
   repo_url: https://github.com/Mr-Kumar-Abhishek/wasm-football
   live_url: https://mr-kumar-abhishek.github.io/wasm-football/
 - name: penta-chess
   language: Rust / WebAssembly
   date: '2026-12-19'
-  summary: Five-player 160-square pentagonal chess variant in Rust and WebAssembly with shareable PvP invite links, mobile-friendly UI, TDD suite, and COCOMO 2000 report.
+  summary: Five-player 160-square pentagonal chess variant in Rust and WebAssembly
+    with shareable PvP invite links, mobile-friendly UI, TDD suite, and COCOMO 2000
+    report.
   repo_url: https://github.com/Mr-Kumar-Abhishek/penta-chess
   live_url: https://mr-kumar-abhishek.github.io/penta-chess/
 - name: quad-chess
   language: Rust / WebAssembly
   date: '2026-12-19'
-  summary: Four-player 160-square cross-board chess variant in Rust and WebAssembly with shareable PvP invite links, mobile-friendly UI, TDD suite, and COCOMO 2000 report.
+  summary: Four-player 160-square cross-board chess variant in Rust and WebAssembly
+    with shareable PvP invite links, mobile-friendly UI, TDD suite, and COCOMO 2000
+    report.
   repo_url: https://github.com/Mr-Kumar-Abhishek/quad-chess
   live_url: https://mr-kumar-abhishek.github.io/quad-chess/
 - name: tri-chess
   language: Rust / WebAssembly
   date: '2026-12-19'
-  summary: Three-player hexagonal chess variant in Rust and WebAssembly with shareable PvP invite links, mobile-friendly UI, TDD suite, GDD, SDLC, and COCOMO 2000 report.
+  summary: Three-player hexagonal chess variant in Rust and WebAssembly with shareable
+    PvP invite links, mobile-friendly UI, TDD suite, GDD, SDLC, and COCOMO 2000 report.
   repo_url: https://github.com/Mr-Kumar-Abhishek/tri-chess
   live_url: https://mr-kumar-abhishek.github.io/tri-chess/
 - name: Mr-Kumar-Abhishek.github.io
@@ -304,14 +395,15 @@ original:
 - name: Relativistic-Particle-Accelerator-Simulator
   language: Rust
   date: '2026-11-19'
-  summary: High-accuracy double-precision relativistic particle accelerator simulator in Rust with WebAssembly and
-    GitHub Pages builder
+  summary: High-accuracy double-precision relativistic particle accelerator simulator
+    in Rust with WebAssembly and GitHub Pages builder
   repo_url: https://github.com/Mr-Kumar-Abhishek/Relativistic-Particle-Accelerator-Simulator
   live_url: https://mr-kumar-abhishek.github.io/Relativistic-Particle-Accelerator-Simulator/
 - name: mhq-reports
   language: JavaScript
   date: '2026-11-18'
-  summary: Offline-First Mental Health Quotient (MHQ) Report Generation PWA with IEEE SRS & SDLC
+  summary: Offline-First Mental Health Quotient (MHQ) Report Generation PWA with IEEE
+    SRS & SDLC
   repo_url: https://github.com/Mr-Kumar-Abhishek/mhq-reports
   live_url: https://mr-kumar-abhishek.github.io/mhq-reports/
 - name: long-lat-clock
@@ -423,7 +515,8 @@ original:
 - name: ash-fall
   language: HTML
   date: '2025-08-18'
-  summary: A webpage for animated JS wallpaper for desktops (to be used in lively wallpaper application)
+  summary: A webpage for animated JS wallpaper for desktops (to be used in lively
+    wallpaper application)
   repo_url: https://github.com/Mr-Kumar-Abhishek/ash-fall
   live_url: https://mr-kumar-abhishek.github.io/ash-fall/
 - name: splash-test
@@ -566,7 +659,8 @@ original:
 - name: react-playground
   language: HTML
   date: '2016-12-22'
-  summary: A place for me to try out react stuff ... you don't want to look at this move on..
+  summary: A place for me to try out react stuff ... you don't want to look at this
+    move on..
   repo_url: https://github.com/Mr-Kumar-Abhishek/react-playground
 - name: pomodoro-clock
   language: JavaScript
@@ -589,7 +683,8 @@ original:
 - name: git-it
   language: Misc
   date: '2016-12-12'
-  summary: A lame repo to pass through git-it challenge in FCC (I know it is dumb for me to keep this )
+  summary: A lame repo to pass through git-it challenge in FCC (I know it is dumb
+    for me to keep this )
   repo_url: https://github.com/Mr-Kumar-Abhishek/git-it
 - name: weather
   language: JavaScript
@@ -619,7 +714,8 @@ original:
 - name: SIMS
   language: Visual Basic
   date: '2016-05-19'
-  summary: Student Information management system ( Discontinued due to lack of resources )
+  summary: Student Information management system ( Discontinued due to lack of resources
+    )
   repo_url: https://github.com/Mr-Kumar-Abhishek/SIMS
 - name: guessplay
   language: Rust
@@ -744,14 +840,14 @@ forks:
 - name: OpenMAIC
   language: TypeScript
   date: '2026-11-22'
-  summary: Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one
-    click
+  summary: Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent
+    learning experience in just one click
   repo_url: https://github.com/Mr-Kumar-Abhishek/OpenMAIC
 - name: Cubyz
   language: Zig
   date: '2026-11-22'
-  summary: Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical
-    effects.
+  summary: Voxel sandbox game with a large render distance, procedurally generated
+    content and some cool graphical effects.
   repo_url: https://github.com/Mr-Kumar-Abhishek/Cubyz
 - name: inochi-creator
   language: D
@@ -771,9 +867,10 @@ forks:
 - name: airi
   language: TypeScript
   date: '2026-11-11'
-  summary: 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them
-    into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio
-    playing. Web / macOS / Windows supported.
+  summary: "\U0001F496\U0001F9F8 Self hosted, you-owned Grok Companion, a container
+    of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve
+    Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing.
+    Web / macOS / Windows supported."
   repo_url: https://github.com/Mr-Kumar-Abhishek/airi
   live_url: https://airi.moeru.ai/docs/
 - name: BitNet
@@ -784,12 +881,14 @@ forks:
 - name: Apollo-11
   language: Assembly
   date: '2026-10-29'
-  summary: Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.
+  summary: Original Apollo 11 Guidance Computer (AGC) source code for the command
+    and lunar modules.
   repo_url: https://github.com/Mr-Kumar-Abhishek/Apollo-11
 - name: antigravity-sdk-python
   language: Python
   date: '2026-10-28'
-  summary: A Python library for building AI agents that leverage the full power of Google Antigravity.
+  summary: A Python library for building AI agents that leverage the full power of
+    Google Antigravity.
   repo_url: https://github.com/Mr-Kumar-Abhishek/antigravity-sdk-python
   live_url: https://antigravity.google/product/antigravity-sdk
 - name: redox
@@ -800,16 +899,17 @@ forks:
 - name: accel-brain-code
   language: Python
   date: '2026-09-18'
-  summary: The purpose of this repository is to make prototypes as case study in the context of proof of concept(PoC)
-    that I have written in my website. Especially, Natural Language Processing, Statistical Machine Learning, and
-    Deep Reinforcement Learning are main topics.
+  summary: The purpose of this repository is to make prototypes as case study in the
+    context of proof of concept(PoC) that I have written in my website. Especially,
+    Natural Language Processing, Statistical Machine Learning, and Deep Reinforcement
+    Learning are main topics.
   repo_url: https://github.com/Mr-Kumar-Abhishek/accel-brain-code
   live_url: https://accel-brain.com
 - name: logseq
   language: Clojure
   date: '2026-06-07'
-  summary: 'A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases.
-    roadmap: http://trello.com/b/8txSM12G/roadmap'
+  summary: 'A privacy-first, open-source platform for knowledge management and collaboration.
+    Download link:  http://github.com/logseq/logseq/releases. roadmap: http://trello.com/b/8txSM12G/roadmap'
   repo_url: https://github.com/Mr-Kumar-Abhishek/logseq
   live_url: https://logseq.com
 - name: openrocket
@@ -827,7 +927,8 @@ forks:
 - name: all-is-cubes
   language: Rust
   date: '2026-05-27'
-  summary: Yet another block/voxel game; in this one the blocks are made out of blocks. Runs in browsers on WebGPU+WebAssembly.
+  summary: Yet another block/voxel game; in this one the blocks are made out of blocks.
+    Runs in browsers on WebGPU+WebAssembly.
   repo_url: https://github.com/Mr-Kumar-Abhishek/all-is-cubes
   live_url: https://kpreid.dreamwidth.org/tag/all+is+cubes
 - name: Brain-BioAmp-Arduino-Firmware
@@ -844,7 +945,8 @@ forks:
 - name: BioAmp-EXG-Pill
   language: HTML
   date: '2024-08-23'
-  summary: BioAmp EXG Pill is a small and elegant Analog Front End (AFE) board for BioPotential signal acquisition.
+  summary: BioAmp EXG Pill is a small and elegant Analog Front End (AFE) board for
+    BioPotential signal acquisition.
   repo_url: https://github.com/Mr-Kumar-Abhishek/BioAmp-EXG-Pill
   live_url: https://www.crowdsupply.com/upside-down-labs/bioamp-exg-pill
 - name: Livingstone-2
