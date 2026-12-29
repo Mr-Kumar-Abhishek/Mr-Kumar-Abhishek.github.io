@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml">
+<wml>
+  <card id="home" title="Abhishek Kumar WAP">
+    <p><b>Abhishek Kumar</b><br/>Rust #![no_std] OS Portfolio</p>
+    <p>
+      <a href="/siemens-c10/index.wml">Siemens C10 OS</a><br/>
+      <a href="/siemens-c11/index.wml">Siemens C11 OS</a><br/>
+      <a href="/samsung-n500/index.wml">Samsung N500 OS</a><br/>
+      <a href="/c300/index.wml">Motorola C300 OS</a><br/>
+      <a href="/c350/index.wml">Motorola C350 OS</a>
+    </p>
+    <p>
+      <a href="/html3.html">HTML 3.2</a> | <a href="/html4.html">HTML 4.01</a>
+    </p>
+  </card>
+</wml>
