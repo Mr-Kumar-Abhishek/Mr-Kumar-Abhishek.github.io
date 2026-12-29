@@ -4,6 +4,9 @@
   <card id="home" title="Abhishek Kumar WAP">
     <p><b>Abhishek Kumar</b><br/>Rust #![no_std] OS Portfolio</p>
     <p>
+      <a href="/bcpl-compiler/index.wml">BCPL Compiler</a><br/>
+      <a href="/cpl-compiler/index.wml">CPL Compiler</a><br/>
+      <a href="/mpc-rs/index.wml">mpc-rs Combinators</a><br/>
       <a href="/siemens-c10/index.wml">Siemens C10 OS</a><br/>
       <a href="/siemens-c11/index.wml">Siemens C11 OS</a><br/>
       <a href="/samsung-n500/index.wml">Samsung N500 OS</a><br/>

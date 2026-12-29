@@ -1,5 +1,85 @@
 ---
 featured:
+- name: bcpl-compiler
+  subtitle: Pure-Rust Compiler, Word-Memory VM & C99 Backend for 1967 BCPL
+  date: '2026-12-30'
+  stack:
+  - Rust
+  - mpc-rs Lexer
+  - Word-Memory VM
+  - C99 Backend
+  - SDLC / IEEE SRS & SDD
+  summary: A pure-Rust compiler, word-addressed stack VM, and standalone C99 transpiler
+    for Martin Richards' 1967 BCPL, powered by mpc-rs (mpc_parse_prefix + mpc_trivia).
+    Supports LET/AND, BE, VEC allocation, v!i and !p indirection, @x addressing, VALOF/RESULTIS,
+    SWITCHON/CASE/DEFAULT, TEST/THEN/OR, FOR...TO...BY, and WRITEF.
+  highlights:
+  - Word-addressed VM (64-bit words, VEC heap, @x addressing, WRITEF %N/%S/%C) and
+    standalone C99 transpiler verified with cc -std=c99 -O2
+  - 8/8 integration & unit tests passing across lexer, parser, sema, VM, and C99 equivalence
+  - Full SDLC, IEEE 830 SRS, IEEE 1016 SDD, TDD, Agile Sprints, Developer Guide, and
+    HTML 1.0–5.0 + WAP 1.1/2.0 GitHub Pages
+  - 'COCOMO II.2000 report (USD): 2,820 SLOC · $103,494 Nominal (9.19 PM) / $44,480
+    Classical (3.95 PM)'
+  metrics: 2,820 SLOC · 8/8 VM & C99 Tests · HTML 1–5 & WML · GitHub Actions CI/CD
+  repo_url: https://github.com/Mr-Kumar-Abhishek/bcpl-compiler
+  live_url: https://mr-kumar-abhishek.github.io/bcpl-compiler/
+  cocomo_url: https://mr-kumar-abhishek.github.io/bcpl-compiler/cocomo.html
+- name: cpl-compiler
+  subtitle: Pure-Rust Compiler, Stack VM & C99 Backend for 1963 CPL
+  date: '2026-12-30'
+  stack:
+  - Rust
+  - mpc-rs Lexer
+  - Stack Bytecode VM
+  - C99 Backend
+  - SDLC / IEEE SRS & SDD
+  summary: A pure-Rust compiler, deterministic stack VM, and standalone C99 transpiler
+    for Christopher Strachey's 1963 Combined Programming Language (CPL), lexed with
+    mpc-rs. Supports valof/result is, postfix where clauses, let rec, rt...be, McCarthy
+    conditionals (b -> e1, e2), test/then/or, and section-sign (§) or $(/$) blocks.
+  highlights:
+  - 'Dual execution backends: deterministic stack bytecode VM and standalone C99 transpiler
+    verified with cc -std=c99 -O2'
+  - 9/9 integration & unit tests passing across lexer, parser, semantic analyzer,
+    VM, and C99 equivalence
+  - Full SDLC, IEEE 830 SRS, IEEE 1016 SDD, TDD, Agile Sprints, Developer Guide, and
+    HTML 1.0–5.0 + WAP 1.1/2.0 GitHub Pages
+  - 'COCOMO II.2000 report (USD): 2,700 SLOC · $98,662 Nominal (8.76 PM) / $42,539
+    Classical (3.78 PM)'
+  metrics: 2,700 SLOC · 9/9 VM & C99 Tests · HTML 1–5 & WML · GitHub Actions CI/CD
+  repo_url: https://github.com/Mr-Kumar-Abhishek/cpl-compiler
+  live_url: https://mr-kumar-abhishek.github.io/cpl-compiler/
+  cocomo_url: https://mr-kumar-abhishek.github.io/cpl-compiler/cocomo.html
+- name: mpc-rs
+  subtitle: Micro Parser Combinators for Rust (Recursive, Pratt, Typed & Streaming
+    API)
+  date: '2026-12-30'
+  stack:
+  - Rust
+  - Parser Combinators
+  - Pratt & BNF DSL
+  - Zero Dependencies
+  - GitHub Actions CI/CD
+  summary: A lightweight, zero-dependency parser combinator library for Rust ported
+    from Daniel Holden's C mpc and enhanced with recursive grammars (mpc_new/mpc_define),
+    declarative BNF DSL (mpca_lang), PrattParser<T>, TypedParser<T>, streaming cursors
+    (mpc_parse_prefix, mpc_parse_input), non-backtracking mpc_cut/mpc_expect, trivia/comment
+    combinators, case-insensitive keywords, custom-escape literals, and start..end
+    MpcAst spans.
+  highlights:
+  - All 13 enhancement issues (#1–#13) implemented and verified while building cpl-compiler
+    and bcpl-compiler
+  - 34 unit tests + 5 2,000-line performance scaling tests passing with zero external
+    crates
+  - Rustdoc API + responsive HTML 1.0–5.0, WAP 1.1/2.0, and timed text-browser CI
+    on GitHub Pages
+  - 'COCOMO II.2000 report (USD): 2,139 SLOC · $76,368 Nominal (6.78 PM) / $33,500
+    Classical (2.98 PM)'
+  metrics: '2,139 SLOC · 34 Unit + 5 Perf Tests · Issues #1–#13 Closed · Rust CI/CD'
+  repo_url: https://github.com/Mr-Kumar-Abhishek/mpc-rs
+  live_url: https://mr-kumar-abhishek.github.io/mpc-rs/
+  cocomo_url: https://mr-kumar-abhishek.github.io/mpc-rs/cocomo.html
 - name: samsung-n500
   subtitle: Freestanding Micro-Kernel Rust OS for the 2002 Samsung N500
   date: '2026-12-29'
@@ -474,11 +554,6 @@ original:
   summary: Personal website and blog.
   repo_url: https://github.com/Mr-Kumar-Abhishek/Mr-Kumar-Abhishek.github.io
   live_url: https://mr-kumar-abhishek.github.io/
-- name: mpc-rs
-  language: Rust
-  date: '2026-11-22'
-  summary: A test port of MPC
-  repo_url: https://github.com/Mr-Kumar-Abhishek/mpc-rs
 - name: Relativistic-Particle-Accelerator-Simulator
   language: Rust
   date: '2026-11-19'
