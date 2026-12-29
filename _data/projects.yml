@@ -12,10 +12,11 @@ featured:
   - 'Four pure zero-DOM ES modules (threat-db, ble-analyzer, btsnoop-parser, hardening) tested via Node 24 node:test'
   - 'Offline btsnoop_hci.log binary parser detecting KNOB (CVE-2019-9506), unauthenticated HID injection (CVE-2023-45866), and HCI packet floods'
   - 'Responsive dark security console verified in headless Chromium across 320px–1920px viewports with strict CSP and cache-first Service Worker'
-  - 'Full SDLC, IEEE 1016 SDD, Agile Sprints, and COCOMO II.2000 report (1,878 measured SLOC · 5.61 PM Nominal / 8.02 PM Security)'
+  - 'Full SDLC, IEEE 1016 SDD, Agile Sprints, and COCOMO II.2000 report (2,289 measured SLOC · 6.87 PM Nominal / 9.82 PM Security / 1.78 PM AI-Tools)'
   metrics: 17 Attack Classes · Offline btsnoop_hci.log · Zero-CDN PWA · Node 24 CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/blu-defender
   live_url: https://mr-kumar-abhishek.github.io/blu-defender/
+  cocomo_url: https://mr-kumar-abhishek.github.io/blu-defender/#cocomo
   extra_label: Markdown COCOMO
   extra_url: https://github.com/Mr-Kumar-Abhishek/blu-defender/blob/main/docs/cocomo-2000-report.md
 - name: sony-ericsson-t68i
