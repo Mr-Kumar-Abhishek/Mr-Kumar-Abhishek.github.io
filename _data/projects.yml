@@ -243,12 +243,12 @@ featured:
   - RTOS microkernel (16-slot priority scheduler, lock-free EventQueue<32>, 1 kHz
     SysTimer) and CRC32 P2kFs flash store enforcing exact C350 quotas (100 contacts,
     10/5/5 call logs, 25 voice tags)
-  - Built-in 96x65 CSTN UI, iTAP predictive text, Mini-USB AT parser, SMS/EMS 5.0,
-    WAP 1.2.1 browser, Organizer, 16-voice composer, and MotoGP / AstroSmash / Snood21
+  - 'COCOMO II.2000 report (USD): 3,765 SLOC · $142,215 Nominal (12.63 PM) / $59,826
+    Classical (5.31 PM)'
   metrics: 44,072 B / 1 MB Flash · 14 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/c350
   live_url: https://mr-kumar-abhishek.github.io/c350/
-  cocomo_url: https://mr-kumar-abhishek.github.io/c350/cocomo.html
+  cocomo_url: https://mr-kumar-abhishek.github.io/c350/#cocomo
 - name: c300
   subtitle: Rust
   date: '2026-12-18'
@@ -270,12 +270,12 @@ featured:
     WAP 2.0, Settings)
   - 25 TDD unit tests across all crates enforced in GitHub Actions CI alongside armv4t-none-eabi
     and thumbv4t-none-eabi cross-builds
-  - Live WebAssembly browser port, Rust API docs, and COCOMO-2000 report deployed
-    to GitHub Pages
+  - 'COCOMO II.2000 report (USD): 3,787 SLOC · $143,129 Nominal (12.71 PM) / $60,184
+    Classical (5.35 PM)'
   metrics: 6 Crates · 25 TDD Unit Tests · 3.787 KSLOC · WASM + ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/c300
   live_url: https://mr-kumar-abhishek.github.io/c300/
-  cocomo_url: https://mr-kumar-abhishek.github.io/c300/cocomo.html
+  cocomo_url: https://mr-kumar-Abhishek.github.io/c300/cocomo.html
 - name: speedcoding
   subtitle: Rust Implementation of the 1953 IBM 701 Speedcoding System (SpeedCo I)
   date: '2026-11-22'
