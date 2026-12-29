@@ -23,8 +23,8 @@ featured:
   - Capability micro-kernel (128 KB SRAM budget, bounded FIFO IPC, IRQ ring, RTC/alarm
     timer, N500Fs) with 5 isolated servers and auto game pause/resume on incoming
     call
-  - 'COCOMO II.2000 report: 3,385 measured SLOC (3.3850 KSLOC) · 11.24 PM Nominal
-    / 7.92 Months TDEV'
+  - 'COCOMO II.2000 report (USD): 3,385 SLOC · $126,512 Nominal (11.24 PM) / $53,641
+    Classical (4.77 PM) / $21,990 AI-Tools (1.95 PM)'
   metrics: 31,296 B / 1 MB Flash · 15 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/samsung-n500
   live_url: https://mr-kumar-abhishek.github.io/samsung-n500/
@@ -52,8 +52,8 @@ featured:
   - Capability micro-kernel (64 KB SRAM budget, bounded FIFO IPC, IRQ ring, monotonic
     timer, C11Fs) isolating Display/Keypad, GSM 1800 Telephony, SMS, and Power/Storage
     servers
-  - 'COCOMO II.2000 report: 3,110 measured SLOC (3.1100 KSLOC) · 10.24 PM Nominal
-    / 7.69 Months TDEV'
+  - 'COCOMO II.2000 report (USD): 3,110 SLOC · $115,257 Nominal (10.24 PM) / $49,177
+    Classical (4.37 PM) / $20,268 AI-Tools (1.80 PM)'
   metrics: 29,680 B / 512 KB Flash · 17 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/siemens-c11
   live_url: https://mr-kumar-abhishek.github.io/siemens-c11/
@@ -81,8 +81,8 @@ featured:
   - Capability micro-kernel (64 KB SRAM budget, bounded FIFO IPC, IRQ ring, monotonic
     timer, C10Fs) isolating Display/Keypad, GSM 900 Telephony, SMS, and Power/Storage
     servers
-  - 'COCOMO II.2000 report: 3,103 measured SLOC (3.1030 KSLOC) · 10.21 PM Nominal
-    / 7.68 Months TDEV'
+  - 'COCOMO II.2000 report (USD): 3,103 SLOC · $114,971 Nominal (10.21 PM) / $49,063
+    Classical (4.36 PM) / $20,224 AI-Tools (1.80 PM)'
   metrics: 29,672 B / 512 KB Flash · 17 Unit Tests · Dual AArch64 & ARMv4T CI/CD
   repo_url: https://github.com/Mr-Kumar-Abhishek/siemens-c10
   live_url: https://mr-kumar-abhishek.github.io/siemens-c10/
