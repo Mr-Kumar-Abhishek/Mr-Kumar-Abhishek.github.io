@@ -19,10 +19,10 @@ featured:
     with optional opt-in Camera PiP
   - Direct browser WHIP (RFC 9725) publishing + optional zero-dep Node.js WS-to-RTMPS multistream
     relay for Twitch, YouTube & Kick
-  - 60 FPS Canvas compositor (1080p/720p/480p, Starting Soon/BRB/Ending scenes, LIVE badge)
-    & 5/5 automated Node.js tests passing
-  - 'COCOMO II.2000 report (USD): 1,508 SLOC · $51,995 Nominal (4.62 PM) / $22,358 Classical (1.99 PM)'
-  metrics: 1,508 SLOC · 5/5 Node Tests · Offline PWA · BSD-3-Clause · Live GitHub Pages
+  - 60 FPS Canvas compositor (1080p/720p/480p, Starting Soon/BRB/Ending scenes, LIVE badge),
+    responsive 128px–1920px+ UI, display-capture permission preflight & 9/9 automated Node.js tests passing
+  - 'COCOMO II.2000 report (USD): 2,410 SLOC · $87,073 Nominal (7.73 PM) / $37,441 Classical (3.33 PM)'
+  metrics: 2,410 SLOC · 9/9 Node Tests · Offline PWA · BSD-3-Clause · Live GitHub Pages
   repo_url: https://github.com/Mr-Kumar-Abhishek/screen-stream-pwa
   live_url: https://mr-kumar-abhishek.github.io/screen-stream-pwa/
   cocomo_url: https://mr-kumar-abhishek.github.io/screen-stream-pwa/cocomo.html
