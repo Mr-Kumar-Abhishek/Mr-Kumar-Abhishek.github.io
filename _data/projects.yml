@@ -1,5 +1,31 @@
 ---
 featured:
+- name: screen-stream-pwa
+  subtitle: Offline-First Game & Screen Streaming Studio PWA (Twitch, YouTube, Kick — Zero Mandatory Camera)
+  date: '2027-01-02'
+  stack:
+  - JavaScript (ES Modules)
+  - WebRTC WHIP (RFC 9725)
+  - Web Audio API
+  - Canvas 60 FPS Compositor
+  - PWA / Service Worker
+  summary: Zero-dependency offline-first Progressive Web App for streaming games and screens
+    to Twitch, YouTube Live, Kick, and custom WHIP/RTMP endpoints without requesting camera
+    access (camera PiP is strictly opt-in). Includes a 60 FPS scene compositor, Web Audio
+    mixer with VU meters, direct browser WHIP publishing, optional Node+FFmpeg WS-to-RTMPS
+    multistream relay, and local .webm VOD recording.
+  highlights:
+  - Zero mandatory camera permissions — captures games, windows, or tabs via getDisplayMedia
+    with optional opt-in Camera PiP
+  - Direct browser WHIP (RFC 9725) publishing + optional zero-dep Node.js WS-to-RTMPS multistream
+    relay for Twitch, YouTube & Kick
+  - 60 FPS Canvas compositor (1080p/720p/480p, Starting Soon/BRB/Ending scenes, LIVE badge)
+    & 5/5 automated Node.js tests passing
+  - 'COCOMO II.2000 report (USD): 1,508 SLOC · $51,995 Nominal (4.62 PM) / $22,358 Classical (1.99 PM)'
+  metrics: 1,508 SLOC · 5/5 Node Tests · Offline PWA · BSD-3-Clause · Live GitHub Pages
+  repo_url: https://github.com/Mr-Kumar-Abhishek/screen-stream-pwa
+  live_url: https://mr-kumar-abhishek.github.io/screen-stream-pwa/
+  cocomo_url: https://mr-kumar-abhishek.github.io/screen-stream-pwa/cocomo.html
 - name: quantum-4qubit-simulator
   subtitle: 4-Qubit Quantum Computer Simulator in Rust + WebAssembly (Bloch Spheres, Grover, QFT, GHZ)
   date: '2027-01-02'
