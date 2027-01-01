@@ -1,5 +1,28 @@
 ---
 featured:
+- name: inu-creator
+  subtitle: Open-Source 2D Puppet Rigging & Real-Time Deformation Editor (D / OpenGL / SDL2 / ImGui)
+  date: '2027-01-02'
+  stack:
+  - D (LDC2 / DUB)
+  - OpenGL 3.2
+  - SDL2
+  - Dear ImGui
+  - Flatpak / MSI / GitHub Actions
+  summary: Open-source 2D puppet rigging studio for the Inochi2D (.inx / .inp) format,
+    built for VTubing, games, and real-time animation. Imports layered Photoshop (.psd)
+    and Krita (.kra) artwork with vertex-level mesh deformation, spline rigging, texture
+    atlassing, parameter keyframing, and automated multi-OS release packaging.
+  highlights:
+  - Automated GitHub Actions 3-OS & Flatpak release pipeline (Linux ZIP, Windows ZIP &
+    MSI installer, Flatpak bundle, and macOS Universal DMG)
+  - Fixed spline Y-parameter binding & clamped central-difference tangents, implemented
+    atlas bin-packer resize(), and wired vertex triangulation preview options
+  - 'COCOMO II.2000 report (USD): 29,963 SLOC · $1,391,806 Nominal (123.64 PM) / $598,476 Classical (53.16 PM)'
+  metrics: 29,963 SLOC · Linux / Windows / Flatpak Releases · BSD-2-Clause · Live GitHub Pages
+  repo_url: https://github.com/Mr-Kumar-Abhishek/inu-creator
+  live_url: https://mr-kumar-abhishek.github.io/inu-creator/
+  cocomo_url: https://mr-kumar-abhishek.github.io/inu-creator/cocomo.html
 - name: screen-stream-pwa
   subtitle: Offline-First Game & Screen Streaming Studio PWA (Twitch, YouTube, Kick — Zero Mandatory Camera)
   date: '2027-01-02'
