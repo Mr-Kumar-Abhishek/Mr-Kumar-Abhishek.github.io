@@ -1,5 +1,28 @@
 ---
 featured:
+- name: cycle-clock-theory-simulator
+  subtitle: Quantum Gravity Research (QGR) Cycle Clock Theory Simulator in Rust + WebAssembly
+  date: '2027-01-02'
+  stack:
+  - Rust
+  - WebAssembly (f64)
+  - Quasicrystalline Spin Network
+  - Hamiltonian 20-Group Cycle
+  - SDLC / SRS / SDD
+  summary: Zero-dependency double-precision (f64) Rust + WebAssembly simulator inspired
+    by Quantum Gravity Research (QGR) Cycle Clock Theory. Models a 60-node golden-ratio
+    Quasicrystalline Spin Network (QSN), closed 20-group Hamiltonian cycle hopping with
+    strict Object Saving conservation, relativistic cycle-clock time dilation, Compton
+    standing-wave harmonics, phason flips, and coupled multi-clock phase synchronization.
+  highlights:
+  - 60-node (3x20) golden-ratio QSN with Sturmian Fibonacci L/S bonds and live phason flips
+  - Exact closed Hamiltonian cycle with 20-group excitation hopping and strict Object Saving (dN = 0)
+  - Relativistic cycle clocks (|beta^2 + gamma^-2 - 1| <= 1.11e-16), Compton f_C, and Kuramoto coherence R
+  - 'COCOMO II.2000 report (USD): 1,724 SLOC · $60,242 Nominal (5.35 PM) / $25,904 Classical (2.30 PM)'
+  metrics: 1,724 SLOC · 8/8 TDD Tests · 5 QGR Modes · BSD-3-Clause · Live GitHub Pages
+  repo_url: https://github.com/Mr-Kumar-Abhishek/cycle-clock-theory-simulator
+  live_url: https://mr-kumar-abhishek.github.io/cycle-clock-theory-simulator/
+  cocomo_url: https://mr-kumar-abhishek.github.io/cycle-clock-theory-simulator/cocomo.html
 - name: large-hadron-collider-simulator
   subtitle: 27 km Dual-Beam Large Hadron Collider (LHC) Physics Simulator in Rust + WebAssembly
   date: '2027-01-02'
@@ -23,9 +46,11 @@ featured:
     display, betatron phase space, and 60-bin M_inv spectrum showing Z0 91.2 & H0 125.1 GeV peaks)
   - 13/13 TDD physics unit & integration tests passing with automated GitHub Actions WASM
     build and GitHub Pages deployment
+  - 'COCOMO II.2000 report (USD): 2,979 SLOC · $109,929 Nominal (9.77 PM) / $47,270 Classical (4.20 PM)'
   metrics: Zero-Dep Rust + WASM · 13/13 TDD Physics Tests · 5 LHC Modes · Live GitHub Pages
   repo_url: https://github.com/Mr-Kumar-Abhishek/large-hadron-collider-simulator
   live_url: https://mr-kumar-abhishek.github.io/large-hadron-collider-simulator/
+  cocomo_url: https://mr-kumar-abhishek.github.io/large-hadron-collider-simulator/cocomo.html
 - name: Relativistic-Particle-Accelerator-Simulator
   subtitle: Double-Precision Relativistic Synchrotron & Cyclotron Simulator in Rust + WebAssembly
   date: '2026-11-19'
@@ -46,9 +71,11 @@ featured:
   - Real-time Courant-Snyder Twiss diagnostics (beta*gamma - alpha^2 = 1), RMS envelopes,
     geometric/normalized emittance, and Lienard synchrotron radiation power
   - 5-Sprint TDD physics suite, custom wasm-builder CLI, and automated GitHub Pages deployment
+  - 'COCOMO II.2000 report (USD): 3,993 SLOC · $151,714 Nominal (13.48 PM) / $65,237 Classical (5.80 PM)'
   metrics: Zero-Dep Rust + WASM · 5-Sprint TDD Suite · 3 Accelerator Modes · Live GitHub Pages
   repo_url: https://github.com/Mr-Kumar-Abhishek/Relativistic-Particle-Accelerator-Simulator
   live_url: https://mr-kumar-abhishek.github.io/Relativistic-Particle-Accelerator-Simulator/
+  cocomo_url: https://mr-kumar-abhishek.github.io/Relativistic-Particle-Accelerator-Simulator/cocomo.html
 - name: bcpl-compiler
   subtitle: Pure-Rust Compiler, Word-Memory VM & C99 Backend for 1967 BCPL
   date: '2026-12-30'
