@@ -1,5 +1,31 @@
 ---
 featured:
+- name: quantum-4qubit-simulator
+  subtitle: 4-Qubit Quantum Computer Simulator in Rust + WebAssembly (Bloch Spheres, Grover, QFT, GHZ)
+  date: '2027-01-02'
+  stack:
+  - Rust
+  - WebAssembly (f64)
+  - 16-State Complex Statevector
+  - Grover / QFT / GHZ / Toffoli
+  - SDLC / SRS / SDD
+  summary: Zero-dependency double-precision (f64) 4-qubit quantum computer simulator in Rust
+    compiled to WebAssembly. Features an exact 16-amplitude statevector, universal gate
+    set (H, X, Y, Z, S, T, Rx/Ry/Rz, CNOT, CZ, SWAP, CPhase, Toffoli, MCZ), 5 built-in
+    quantum algorithms, interactive gate composer, Born-rule shot sampling, 4x projected
+    Bloch spheres, and per-qubit von Neumann entanglement entropy.
+  highlights:
+  - Unitarity preserved to |<psi|psi> - 1| < 1e-14 with exact reduced density matrices and
+    Bloch vectors (S = 1.0 bit for GHZ-4)
+  - 4-qubit Grover Search amplifies any target state to 90.8% in 2 iterations; QFT/IQFT
+    round-trip fidelity > 1 - 1e-14
+  - 4 live WASM canvases (Quantum Circuit, 16-State Histogram, 4x Bloch Spheres, Argand Wheel
+    & Entropy) plus 6/6 TDD tests passing
+  - 'COCOMO II.2000 report (USD): 1,914 SLOC · $67,582 Nominal (6.00 PM) / $29,060 Classical (2.58 PM)'
+  metrics: 1,914 SLOC · 6/6 TDD Tests · 5 Quantum Algorithms · BSD-3-Clause · Live GitHub Pages
+  repo_url: https://github.com/Mr-Kumar-Abhishek/quantum-4qubit-simulator
+  live_url: https://mr-kumar-abhishek.github.io/quantum-4qubit-simulator/
+  cocomo_url: https://mr-kumar-abhishek.github.io/quantum-4qubit-simulator/cocomo.html
 - name: cycle-clock-theory-simulator
   subtitle: Quantum Gravity Research (QGR) Cycle Clock Theory Simulator in Rust + WebAssembly
   date: '2027-01-02'
