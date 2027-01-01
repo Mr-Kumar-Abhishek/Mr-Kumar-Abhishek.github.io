@@ -1,5 +1,31 @@
 ---
 featured:
+- name: large-hadron-collider-simulator
+  subtitle: 27 km Dual-Beam Large Hadron Collider (LHC) Physics Simulator in Rust + WebAssembly
+  date: '2027-01-02'
+  stack:
+  - Rust
+  - WebAssembly (f64)
+  - Relativistic Boris & Yoshida
+  - ATLAS/CMS Event Display
+  - SDLC / SRS / SDD
+  summary: High-accuracy, zero-dependency double-precision (f64) Large Hadron Collider
+    simulator in Rust compiled to WebAssembly. Models the 27 km 8-octant superconducting
+    LHC ring with counter-rotating Beam 1 (CW) and Beam 2 (CCW), IP1 ATLAS / IP2 ALICE /
+    IP5 CMS / IP8 LHCb insertions, 400.8 MHz RF cavities, Point 6 MKD beam dump, live
+    luminosity & pile-up telemetry, and 4-momentum-balanced Monte Carlo collisions.
+  highlights:
+  - Cancellation-free ultra-relativistic kinematics (gamma ~ 7,460 at 7 TeV), Relativistic
+    Boris pusher (|dgamma/gamma0| < 1e-14), and 4th-order Yoshida symplectic optics
+  - 5 operating modes (Run 3 13.6 TeV, HL-LHC 14.0 TeV, 450 GeV -> 6.8 TeV Ramp, Pb82+
+    Heavy-Ion, and Point 6 MKD Beam Dump)
+  - Zero-copy C-ABI WASM driving 4 live canvases (27 km ring, ATLAS/CMS r-phi event
+    display, betatron phase space, and 60-bin M_inv spectrum showing Z0 91.2 & H0 125.1 GeV peaks)
+  - 13/13 TDD physics unit & integration tests passing with automated GitHub Actions WASM
+    build and GitHub Pages deployment
+  metrics: Zero-Dep Rust + WASM · 13/13 TDD Physics Tests · 5 LHC Modes · Live GitHub Pages
+  repo_url: https://github.com/Mr-Kumar-Abhishek/large-hadron-collider-simulator
+  live_url: https://mr-kumar-abhishek.github.io/large-hadron-collider-simulator/
 - name: bcpl-compiler
   subtitle: Pure-Rust Compiler, Word-Memory VM & C99 Backend for 1967 BCPL
   date: '2026-12-30'
